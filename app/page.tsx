@@ -121,7 +121,7 @@ export default function Home() {
 
           <div>
             <h3>Photographer</h3>
-            <p>Fashion, products and executive portraits.</p>
+            <p>Fashion editorials, product campaigns and executive portraits.</p>
           </div>
 
         </Link>
@@ -144,7 +144,7 @@ export default function Home() {
 
           <div>
             <h3>Model</h3>
-            <p>Editorial, commercial and lifestyle campaigns.</p>
+            <p>Fashion, beauty, lifestyle and commercial modelling.</p>
           </div>
 
         </Link>
@@ -169,7 +169,7 @@ export default function Home() {
 
           <div>
             <h3>Creative Direction</h3>
-            <p>From initial concepts to final campaign imagery.</p>
+            <p>Campaign concepts, moodboards, styling and visual execution.</p>
           </div>
 
         </a>
@@ -193,7 +193,7 @@ export default function Home() {
 
           <div>
             <h3>Based in Lagos</h3>
-            <p>Available for local and international projects.</p>
+            <p>Available for shoots across Nigeria and internationally.</p>
           </div>
 
         </a>
@@ -272,120 +272,16 @@ export default function Home() {
         <Process />
       </div>
 
-      {/* =========================================
-          PRICING
-      ========================================= */}
 
-      <section
-        id="pricing"
-        className="creative-section shell"
-      >
 
-        <p className="eyebrow">04 / Pricing</p>
+<Questions />
 
-        <h2>Invest in the right kind of work.</h2>
+<Enquiry />
 
-        <div className="creative-prices">
+{/* =========================================
+    HOMEPAGE HERO STYLING
+========================================= */}
 
-          <div>
-
-            <h3>Modelling</h3>
-
-            <p className="creative-price">
-              {site.rate}
-            </p>
-
-            <p>{site.rateNote}</p>
-
-            <Link
-              className="creative-link"
-              href="/modelling#booking"
-            >
-              Book modelling ↗
-            </Link>
-
-          </div>
-
-          <div>
-
-            <h3>Photography</h3>
-
-            <p className="creative-price">
-              Tailored quotes
-            </p>
-
-            <p>
-              Based on the creative brief, shoot duration,
-              deliverables and intended usage.
-            </p>
-
-            <Link
-              className="creative-link"
-              href="/photography#pricing"
-            >
-              Explore photography pricing ↗
-            </Link>
-
-          </div>
-
-        </div>
-
-      </section>
-
-      {/* =========================================
-          ABOUT
-      ========================================= */}
-
-      <section
-        id="about"
-        className="creative-section shell"
-      >
-
-        <p className="eyebrow">05 / About</p>
-
-        <div className="creative-about">
-
-          <Photo
-            photo={{
-              src: '/images/muizherophotographer.png',
-              alt: 'Muiz Thomas holding a camera',
-            }}
-          />
-
-          <div>
-
-            <h2>
-              On both sides of the lens.
-            </h2>
-
-            <p>
-              I’m Muiz Thomas, a model and photographer
-              based in Lagos. I bring an understanding
-              of expression, styling and composition
-              to both sides of the camera, with a focus
-              on fashion, commercial imagery and portraits.
-            </p>
-
-            <Link
-              className="creative-link"
-              href="/modelling#about"
-            >
-              View modelling profile ↗
-            </Link>
-
-          </div>
-
-        </div>
-
-      </section>
-
-      <Questions />
-
-      <Enquiry />
-
-      {/* =========================================
-          HOMEPAGE HERO STYLING
-      ========================================= */}
 
       <style>{`
 

@@ -2596,3 +2596,134 @@ body:has(.dual-home-hero) .footer {
 
 }
 
+
+
+
+/* =========================================
+   HOMEPAGE — CINEMATIC OVERLAY NAVIGATION
+========================================= */
+
+body:has(.dual-home-hero) {
+  --home-nav-height: 88px;
+  --home-nav-gutter: max(5%, calc((100% - 1460px) / 2));
+}
+
+/* Navigation sits over the hero images */
+
+body:has(.dual-home-hero) .header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+
+  height: var(--home-nav-height);
+  margin-bottom: calc(0px - var(--home-nav-height));
+
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 15, .48) 0%,
+    rgba(16, 16, 15, .18) 65%,
+    transparent 100%
+  );
+
+  border: none;
+  box-shadow: none;
+
+  transition: background .35s ease;
+}
+
+/* Subtle divider beneath the navigation */
+
+body:has(.dual-home-hero) .header::after {
+  content: "";
+  position: absolute;
+  left: var(--home-nav-gutter);
+  right: var(--home-nav-gutter);
+  bottom: 0;
+  height: 1px;
+
+  background: rgba(238, 233, 221, .25);
+
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+
+/* Keep navigation text readable over the images */
+
+body:has(.dual-home-hero) .header a {
+  color: var(--paper);
+  text-shadow: 0 1px 16px rgba(0, 0, 0, .35);
+}
+
+/* Preserve the existing hero height and spacing */
+
+body:has(.dual-home-hero) .dual-home-hero {
+  height: calc(
+    clamp(600px, 44vw, 820px) + var(--home-nav-height)
+  );
+
+  padding-top: var(--home-nav-height);
+}
+
+/* Solid navigation after scrolling past the hero */
+
+html[data-nav-solid="true"]
+body:has(.dual-home-hero) .header {
+  background: var(--ink);
+}
+
+html[data-nav-solid="true"]
+body:has(.dual-home-hero) .header::after {
+  opacity: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+
+  body:has(.dual-home-hero) .dual-home-hero {
+    height: calc(580px + var(--home-nav-height));
+  }
+
+}
+
+@media (max-width: 1000px) {
+
+  body:has(.dual-home-hero) {
+    --home-nav-height: 65px;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+  body:has(.dual-home-hero) .dual-home-hero {
+    height: auto;
+    min-height: 0;
+    padding-top: calc(260px + var(--home-nav-height));
+  }
+
+  body:has(.dual-home-hero) .dual-hero-portrait {
+    height: calc(330px + var(--home-nav-height));
+  }
+
+  body:has(.dual-home-hero) .dual-hero-shade {
+    background: linear-gradient(
+      to bottom,
+      transparent 140px,
+      #10100f calc(340px + var(--home-nav-height))
+    );
+  } 
+
+}
+
+@media (max-width: 700px) {
+
+  body:has(.dual-home-hero) {
+    --home-nav-height: 68px;
+    --home-nav-gutter: 20px;
+  }
+
+}
+
