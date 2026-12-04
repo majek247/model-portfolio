@@ -2727,3 +2727,110 @@ body:has(.dual-home-hero) .header::after {
 
 }
 
+
+/* =========================================
+   NUTZY — CINEMATIC OVERLAY NAVIGATION
+========================================= */
+
+body:has(#nutzy-campaign-hero) {
+  --campaign-nav-height: 88px;
+  --campaign-nav-gutter: max(5%, calc((100% - 1460px) / 2));
+}
+
+/* Overlay navigation */
+
+body:has(#nutzy-campaign-hero) .header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+
+  height: var(--campaign-nav-height);
+  margin-bottom: calc(0px - var(--campaign-nav-height));
+
+  background: linear-gradient(
+    180deg,
+    rgba(20, 14, 11, .55),
+    rgba(20, 14, 11, .15) 75%,
+    transparent
+  );
+
+  border: none;
+  box-shadow: none;
+  transition: background .35s ease;
+}
+
+/* Fine ivory divider */
+
+body:has(#nutzy-campaign-hero) .header::after {
+  content: "";
+  position: absolute;
+  left: var(--campaign-nav-gutter);
+  right: var(--campaign-nav-gutter);
+  bottom: 0;
+  height: 1px;
+  background: rgba(246, 240, 231, .30);
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+
+/* Navigation typography */
+
+body:has(#nutzy-campaign-hero) .header a {
+  color: #f6f0e7;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, .3);
+}
+
+/* Extend hero behind navigation */
+
+body:has(#nutzy-campaign-hero) #nutzy-campaign-hero {
+  min-height: calc(
+    clamp(390px, 35vw, 560px) + var(--campaign-nav-height)
+  );
+
+  padding-top: var(--campaign-nav-height);
+}
+
+/* Solid navigation when scrolling */
+
+html[data-nav-solid="true"]
+body:has(#nutzy-campaign-hero) .header {
+  background: #10100f !important;
+  background-image: none !important;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  opacity: 1;
+  box-shadow: 0 1px 0 rgba(238, 233, 221, .12);
+}
+
+html[data-nav-solid="true"]
+body:has(#nutzy-campaign-hero) .header::after {
+  opacity: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  body:has(#nutzy-campaign-hero) {
+    --campaign-nav-height: 65px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+  body:has(#nutzy-campaign-hero) #nutzy-campaign-hero {
+    min-height: 0;
+    padding-top: calc(210px + var(--campaign-nav-height));
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  body:has(#nutzy-campaign-hero) {
+    --campaign-nav-height: 68px;
+    --campaign-nav-gutter: 20px;
+  }
+
+}

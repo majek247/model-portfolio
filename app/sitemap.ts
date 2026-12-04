@@ -7,6 +7,7 @@ const base = (siteUrl || 'https://www.muizthomas.com').replace(/\/$/, '');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
+    '/photography/product-photography/nutzy-ayo',
     '',
     '/journal',
     '/modelling',

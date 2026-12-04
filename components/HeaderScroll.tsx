@@ -10,7 +10,9 @@ export default function HeaderScroll() {
 
   useEffect(() => {
     const root = document.documentElement;
-    const hero = document.querySelector('.dual-home-hero, .hero');
+    const hero = document.querySelector(
+  '.dual-home-hero, .hero, #nutzy-campaign-hero'
+);
     const header = document.querySelector('.header');
 
     const clear = () => {
@@ -32,7 +34,7 @@ export default function HeaderScroll() {
       const headerHeight = header.getBoundingClientRect().height;
 
       // Solid black bar once the hero has scrolled out of view.
-      if (hero.getBoundingClientRect().bottom <= headerHeight) {
+      if (hero.getBoundingClientRect().bottom <= headerHeight + 24) {
         root.setAttribute('data-nav-solid', 'true');
       } else {
         root.removeAttribute('data-nav-solid');

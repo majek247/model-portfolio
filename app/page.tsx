@@ -235,7 +235,7 @@ export default function Home() {
         </p>
 
         <Link
-          href="/photography/product-photography#nutzy-ayo"
+          href="/photography/product-photography/nutzy-ayo"
           className="creative-feature"
         >
 
