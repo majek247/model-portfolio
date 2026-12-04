@@ -2464,3 +2464,135 @@ html[data-section="booking"] .header a[href$="#booking"]::after {
 }
 
 @media (max-width: 600px) { .ig-sub { white-space: normal; } }
+
+/* MUIZ: dual-practice landing pages. Scoped to avoid changing the original modelling design. */
+.creative-page { --creative-rule: rgba(238,233,221,.22); }
+.creative-page .shell { max-width: 1600px; padding-inline: max(5%, calc((100% - 1460px) / 2)); }
+.creative-intro { padding-top: clamp(48px,6vw,100px); padding-bottom: 42px; text-align: center; }
+.creative-page h1 { font: 400 clamp(56px,8vw,126px)/.94 var(--serif); letter-spacing: -.045em; margin: 18px 0 22px; text-wrap: balance; }
+.creative-page h2:not(.eyebrow) { font: 400 clamp(36px,4.6vw,70px)/1 var(--serif); letter-spacing: -.035em; margin: 14px 0 26px; }
+.creative-page h3 { font: 400 clamp(25px,2.4vw,38px)/1.12 var(--serif); }
+.creative-page p:not(.eyebrow) { line-height: 1.65; }
+.creative-intro > p:not(.eyebrow),.creative-lead { color: var(--muted); max-width: 760px; font-size: 17px; }
+.creative-intro > p { margin-inline: auto; }
+.creative-intro > .creative-link { display:inline-block; margin-bottom: 24px; }
+.creative-duo { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; padding-bottom: 54px; }
+.creative-tile { position:relative; min-height:440px; aspect-ratio:1.25; overflow:hidden; background:#25231f; }
+.creative-tile > .photo { position:absolute; inset:0; transition:transform .6s ease; }
+.creative-tile:hover > .photo { transform:scale(1.035); }
+.creative-tile:after { content:''; position:absolute; inset:0; background:linear-gradient(0deg,#000e 0%,#0008 30%,transparent 75%); }
+.creative-tile-copy { position:absolute; z-index:1; inset:auto 7% 7%; }
+.creative-tile-copy h2 { margin:10px 0 !important; }
+.creative-tile-copy p { max-width:420px; }
+.creative-tile-copy span { display:inline-block; border-bottom:1px solid currentColor; padding:0 0 5px; margin-top:18px; }
+.creative-section { padding-top:clamp(50px,7vw,100px); padding-bottom:clamp(50px,7vw,100px); border-top:1px solid var(--creative-rule); }
+.creative-services { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:18px; }
+.creative-service { border:1px solid var(--creative-rule); display:flex; flex-direction:column; transition:border-color .2s; }
+.creative-service:hover { border-color:var(--paper); }
+.creative-service > div:last-child { padding:24px; display:flex; flex-direction:column; gap:12px; flex:1; }
+.creative-service h3 { font-size:30px; }
+.creative-service p:not(.eyebrow),.creative-prices p:not(.creative-price),.creative-process p:not(.eyebrow) { color:var(--muted); }
+.creative-service .creative-link { margin-top:auto; align-self:flex-start; }
+.creative-service-img,.creative-service-art { aspect-ratio: 4/3; overflow:hidden; }
+.creative-service-art { background:#1a1a18; display:flex; flex-direction:column; justify-content:space-between; padding:22px; }
+.creative-service-art span { font-size:12px; color:var(--muted); letter-spacing:.2em; }
+.creative-service-art i { font:italic 400 clamp(37px,5vw,72px)/1 var(--serif); }
+.creative-link { display:inline-block; font-size:13px; border-bottom:1px solid var(--line); padding-bottom:5px; }
+.creative-button { display:inline-flex; padding:15px 23px; margin-top:24px; background:var(--paper); color:var(--ink); font-size:13px; border:1px solid var(--paper); transition:background .2s,color .2s; }
+.creative-button:hover { background:transparent;color:var(--paper); }
+.creative-feature { display:grid;grid-template-columns:1.2fr 1fr; border:1px solid var(--creative-rule); margin:28px 0; }
+.creative-feature > .photo { min-height:340px; }
+.creative-feature > div { padding:clamp(25px,5vw,70px); align-self:center; }
+.creative-feature h3 { font-size:clamp(36px,5vw,72px); margin:16px 0 28px; }
+.creative-feature span { font-size:13px; }
+.creative-process,.creative-prices { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:18px; margin-top:30px; }
+.creative-process > div,.creative-prices > div { border-top:1px solid var(--creative-rule); padding:22px 0; }
+.creative-process h3,.creative-prices h3 { margin:12px 0; }
+.creative-price { font:400 40px/1 var(--serif); margin:16px 0; }
+.creative-prices .creative-link { margin-top:20px; }
+.creative-about { display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center; }
+.creative-about > .photo { aspect-ratio:1.3; }
+.creative-about .creative-link { margin-top:22px; }
+.creative-faq { display:grid; grid-template-columns:1fr 1fr; gap:0 36px; align-items:start; }
+.creative-faq details { border-bottom:1px solid var(--creative-rule); padding:18px 0; }
+.creative-faq summary { cursor:pointer; font-size:15px; }
+.creative-faq p { color:var(--muted); margin-top:14px; }
+.creative-photo-hero { display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding-top:55px;padding-bottom:55px; }
+.creative-photo-hero h1 { font-size:clamp(52px,6vw,92px); }
+.creative-photo-hero p:not(.eyebrow) { max-width:530px;color:var(--muted);font-size:17px; }
+.creative-hero-photo > .photo { aspect-ratio:1; }
+.creative-hero-photo > span:last-child:not(.photo) { display:block;font-size:11px;color:var(--muted);margin-top:12px; }
+.creative-gallery { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px; }
+.creative-gallery figure { margin:0;aspect-ratio:1; }
+.creative-page .booking { border-top:1px solid var(--creative-rule); }
+.booking-form > .creative-service-field { grid-column:1/-1; }
+.header.dual-header nav { gap:clamp(14px,3vw,40px); }
+@media(max-width:760px){.creative-duo,.creative-photo-hero,.creative-feature,.creative-about,.creative-faq{grid-template-columns:1fr}.creative-tile{min-height:390px;aspect-ratio:1}.creative-gallery{grid-template-columns:1fr 1fr}.creative-feature > .photo{min-height:0;aspect-ratio:1}.creative-intro{padding-top:45px}.creative-page .shell{padding-inline:20px}.header.dual-header,body:has(.hero) .header.dual-header{gap:8px}.header.dual-header nav,body:has(.hero) .header.dual-header nav{gap:10px}.header.dual-header nav a,body:has(.hero) .header.dual-header nav a{font-size:11px;letter-spacing:0}.header.dual-header .wordmark,body:has(.hero) .header.dual-header .wordmark{font-size:30px}.header.dual-header .header-enquire{font-size:11px;gap:3px}}
+@media(max-width:400px){.header.dual-header nav a[href='/journal']{display:none}.creative-gallery{gap:8px}}
+
+/* =========================================
+   HOMEPAGE — SHARED NAVIGATION ALIGNMENT
+========================================= */
+
+.creative-page:has(.dual-home-hero) {
+  --homepage-content-width: min(90%, 1460px);
+}
+
+/* Match the main navigation content width */
+
+.creative-page:has(.dual-home-hero) .shell,
+.creative-page:has(.dual-home-hero) .dual-home-facts {
+  width: var(--homepage-content-width);
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+  box-sizing: border-box;
+}
+
+/* Keep all section dividers aligned */
+
+.creative-page:has(.dual-home-hero) .creative-section {
+  width: var(--homepage-content-width);
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+/* Align the introduction strip */
+
+.creative-page:has(.dual-home-hero) .dual-home-facts {
+  padding-top: 32px;
+  padding-bottom: 42px;
+}
+
+/* Keep the hero full-width */
+
+.creative-page .dual-home-hero {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+/* Match the footer to the navigation */
+
+body:has(.dual-home-hero) .footer {
+  width: min(90%, 1460px);
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+/* Mobile — consistent 20px gutters */
+
+@media (max-width: 700px) {
+
+  .creative-page:has(.dual-home-hero) {
+    --homepage-content-width: calc(100% - 40px);
+  }
+
+  body:has(.dual-home-hero) .footer {
+    width: calc(100% - 40px);
+    padding-inline: 0;
+  }
+
+}
+

@@ -9,6 +9,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     '',
     '/journal',
+    '/modelling',
+    '/photography',
+    '/photography/fashion-editorial',
+    '/photography/product-photography',
+    '/photography/executive-portraits',
     ...series.map((s) => `/work/${s.slug}`),
     ...getPosts().map((p) => `/journal/${p.slug}`),
   ];

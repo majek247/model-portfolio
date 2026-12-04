@@ -10,7 +10,8 @@ export default function Footer() {
         </Link>
 
         <nav aria-label="Footer navigation">
-          <Link href="/#work">Work</Link>
+          <Link href="/photography">Photography</Link>
+          <Link href="/modelling">Modelling</Link>
           <Link href="/#about">Profile</Link>
           <Link href="/#booking">Booking</Link>
           <Link href="/journal">Journal</Link>

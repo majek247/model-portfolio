@@ -12,7 +12,7 @@ export function Availability() {
 
 export default function Header() {
   return (
-    <header className="header">
+    <header className="header dual-header">
       <Link
         className="wordmark"
         href="/"
@@ -22,8 +22,8 @@ export default function Header() {
       </Link>
 
       <nav aria-label="Main navigation">
-        <Link href="/#work">Portfolio</Link>
-        <Link href="/#about">Profile</Link>
+        <Link href="/photography">Photography</Link>
+        <Link href="/modelling">Modelling</Link>
           <Link href="/journal">Journal</Link>
       </nav>
 

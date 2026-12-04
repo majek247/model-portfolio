@@ -40,7 +40,7 @@ export default async function SeriesPage({
     if (item.collections) {
     return (
       <main id="main" className="shell inner">
-        <Link href="/#work" className="text-link">
+        <Link href="/modelling#work" className="text-link">
           ← All selected work
         </Link>
 
@@ -78,7 +78,7 @@ export default async function SeriesPage({
       className="shell inner"
     >
       <Link
-        href="/#work"
+        href="/modelling#work"
         className="text-link"
       >
         ← All selected work
@@ -95,7 +95,7 @@ export default async function SeriesPage({
         <Link href={`/work/${next.slug}`}>
           Next story: {next.title} ↗
         </Link>
-        <Link href="/#booking">
+        <Link href="/modelling#booking">
           Enquire about a shoot →
         </Link>
       </div>

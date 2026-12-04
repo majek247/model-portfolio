@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from 'react';
 
-export default function BookingForm() {
+export default function BookingForm({ service }: { service?: string } = {}) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [message, setMessage] = useState('');
 
@@ -16,6 +16,9 @@ export default function BookingForm() {
 
     try {
       const data = Object.fromEntries(new FormData(form));
+      const selected = service || String(data.service || '');
+      delete data.service;
+      if (selected) data.project = `Service: ${selected}\n\n${String(data.project || '')}`;
 
       const response = await fetch('/api/enquiry', {
         method: 'POST',
@@ -75,7 +78,7 @@ export default function BookingForm() {
         <textarea
           name="project"
           rows={2}
-          maxLength={3000}
+          maxLength={2850}
           required
         />
       </label>
@@ -131,6 +134,19 @@ export default function BookingForm() {
           <option>Other / to be discussed</option>
         </select>
       </label>
+
+      {!service && <label className="creative-service-field">
+        Service
+        <select name="service" defaultValue="" required>
+          <option value="" disabled>Select a service</option>
+          <option>Modelling</option>
+          <option>Fashion &amp; editorial photography</option>
+          <option>Product photography</option>
+          <option>Executive portraits</option>
+          <option>Both / to be discussed</option>
+        </select>
+      </label>}
+      {service && <p className="creative-service-field">Enquiry for: {service}</p>}
 
       <div
         className="honeypot"

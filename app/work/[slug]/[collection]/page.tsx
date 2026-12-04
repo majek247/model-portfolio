@@ -90,7 +90,7 @@ export default async function CollectionPage({
 
       <div className="series-end">
         <Link href={`/work/${parent.slug}`}>← {parent.title}</Link>
-        <Link href="/#booking">Enquire about a shoot →</Link>
+        <Link href="/modelling#booking">Enquire about a shoot →</Link>
       </div>
     </main>
   );
