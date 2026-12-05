@@ -8,8 +8,8 @@ const base = '/images/photography/nutzy-ayo';
 const route = '/photography/product-photography/nutzy-ayo';
 
 export const metadata: Metadata = {
-  title: 'Nutzy × Ayò — Product Campaign Concept',
-  description: 'An independent product editorial concept for Nutzy Crispy Peanut Snacks, exploring family, play and the Yoruba game of Ayò.',
+  title: 'Nutzy × Ayò | Food & Product Photography by Muiz Thomas',
+  description: 'Explore a product photography concept for Nutzy Crispy Peanut Snacks, featuring Nigerian family moments, the Yoruba game of Ayò and creative pack shots.',
   alternates: { canonical: route },
   openGraph: { images: [{ url: `${base}/nutzyheroimg.png`, alt: 'Nutzy and an Ayò board' }] },
 };
@@ -18,8 +18,8 @@ const frames = [
   { src: nutzyImages[0].src, alt: 'Father and son playing Ayò with family watching', label: '01 / The game' },
   { src: `${base}/detail-pour.jpg`, alt: 'Crispy peanut snacks falling into an Ayò board', label: '02 / Product in motion' },
   { src: nutzyImages[2].src, alt: 'Family gathering around the Ayò board', label: '03 / Togetherness' },
-  { src: `${base}/detail-hand.jpg`, alt: 'Hand placing a peanut snack into a wooden board', label: '04 / The winning move' },
-  { src: `${base}/detail-child.jpg`, alt: 'A child enjoying a peanut snack', label: '05 / The little moments' },
+  { src: `${base}/detail-child.jpg`, alt: 'A boy celebrating his Ayò victory with a Nutzy peanut', label: '04 / Winning moment' },
+  { src: `${base}/detail-hand.jpg`, alt: 'Close-up of a father’s hand picking up a Nutzy peanut from an Ayò board', label: '05 / Game close-up (Ayò board)' },
   { src: `${base}/detail-pack.jpg`, alt: 'Nutzy snack pack beside a bowl of crispy peanuts', label: '06 / Pack hero' },
 ];
 
@@ -107,38 +107,80 @@ export default function NutzyCaseStudy() {
             </figure>
           ))}
         </div>
-        <details className={styles.more}>
-          <summary>
-  <div className={styles.moreCopy}>
-    <span className={styles.moreEyebrow}>
-      Extended gallery
-    </span>
-
-    <span className={styles.moreTitle}>
-      Explore the full campaign.
-    </span>
-
-    <span className={styles.moreDescription}>
-      Additional frames, family portraits and alternative compositions.
-    </span>
-  </div>
-
-  <span className={styles.moreIcon} aria-hidden="true" />
-</summary>
-          <div className={styles.extraGrid}>
-            {nutzyImages.map((frame) => <a key={frame.src} href={frame.src} target="_blank" rel="noreferrer"><Image src={frame.src} alt={frame.alt} width={1200} height={1200} unoptimized /></a>)}
-          </div>
-        </details>
+        
       </section>
 
-      <section className={styles.result}>
-        <div className={`${styles.wrap} ${styles.resultGrid}`}>
-          <article><p className={styles.eyebrow}>07 / Creative outcome</p><h2>The Result</h2><p>A campaign concept that connects Nutzy with family, play and everyday Nigerian life, with the product playing an active role in the story.</p></article>
-          <article><p className={styles.eyebrow}>08 / Proposed deliverables</p><h2>Final Assets</h2><p>Hero imagery, editorial family frames, product details and pack shots, with potential applications across social, print and in-store media.</p></article>
-          <div className={styles.resultImage}><Image src={`${base}/detail-pack.jpg`} alt="Nutzy pack hero concept" fill sizes="(max-width: 760px) 90vw, 25vw" unoptimized /></div>
-        </div>
-      </section>
-      <section className={`${styles.wrap} ${styles.cta}`}>
+      
+      <section className={`${styles.wrap} ${styles.cta}`} data-nutzy-cta=""><style>{`
+[data-nutzy-cta] {
+  position: relative !important;
+  background: #101010 !important;
+  color: #f5f1e7 !important;
+  padding-top: 80px !important;
+  padding-bottom: 80px !important;
+  margin-bottom: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: 0 0 0 100vmax #101010 !important;
+  clip-path: inset(0 -100vmax);
+}
+
+[data-nutzy-cta]::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(245, 241, 231, 0.18);
+  pointer-events: none;
+}
+
+[data-nutzy-cta] :is(h2, p, span, small, strong, div) {
+  color: inherit !important;
+  background-color: transparent !important;
+}
+
+[data-nutzy-cta] a {
+  color: #f5f1e7 !important;
+  background: transparent !important;
+  border-color: rgba(245, 241, 231, 0.5) !important;
+  transition: opacity 0.25s ease, background 0.25s ease;
+}
+
+[data-nutzy-cta] a[href*="#booking"] {
+  background: #f5f1e7 !important;
+  color: #101010 !important;
+  border: 1px solid #f5f1e7 !important;
+  padding: 17px 26px !important;
+  text-decoration: none !important;
+}
+
+[data-nutzy-cta] a[href*="#booking"]:hover {
+  background: #ffffff !important;
+  color: #101010 !important;
+}
+
+[data-nutzy-cta] a:not([href*="#booking"]):hover {
+  opacity: 0.7;
+}
+
+[data-nutzy-cta] a:focus-visible {
+  outline: 2px solid #f5f1e7;
+  outline-offset: 5px;
+}
+
+@media (max-width: 768px) {
+  [data-nutzy-cta] {
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+
+  [data-nutzy-cta] a[href*="#booking"] {
+    padding: 15px 22px !important;
+  }
+}
+`}</style>
         <div><p className={styles.eyebrow}>Have a product in mind?</p><h2>Let’s develop your next campaign.</h2></div>
         <div className={styles.ctaLinks}><Link className={styles.button} href="/photography/product-photography#booking">Enquire about a shoot ↗</Link><Link className={styles.back} href="/photography/product-photography">← Back to product photography</Link></div>
       </section>

@@ -14,7 +14,7 @@ import { site, siteUrl } from '@/lib/site';
 export const metadata: Metadata = {
   title: {
     default: site.title,
-    template: '%s | MUIZ',
+    template: '%s',
   },
   description: site.description,
   metadataBase: new URL(siteUrl),
