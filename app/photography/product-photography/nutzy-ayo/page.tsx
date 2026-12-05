@@ -94,9 +94,25 @@ export default function NutzyCaseStudy() {
       </section>
 
       <section id="final-images" className={`${styles.wrap} ${styles.final}`}>
-        <p className={styles.eyebrow}>06 / Campaign imagery</p>
-        <h2>The Final Images</h2>
-        <p className={styles.sectionLead}>A sequence of concept visuals developed for potential campaign, social and in-store applications.</p>
+        <p className={styles.eyebrow}>06 / Final imagers</p>
+        <h2>Bringing the Concept to Life</h2>
+        <p className={styles.sectionLead} data-nutzy-final-copy="">From the first handful of peanuts to the boy celebrating his win, these six images follow a family game of Ayò and the snack at the centre of it.</p>
+  <style>{`
+    [data-nutzy-final-copy] {
+      width: 100% !important;
+      max-width: none !important;
+      grid-column: 1 / -1 !important;
+      white-space: normal !important;
+      box-sizing: border-box;
+    }
+
+    :is(div, header):has(> [data-nutzy-final-copy]):not(:has(img, figure)) {
+      width: 100% !important;
+      max-width: none !important;
+      grid-column: 1 / -1 !important;
+      box-sizing: border-box;
+    }
+  `}</style>
         <div className={styles.gallery}>
           {frames.map((frame,i) => (
             <figure key={frame.src} className={styles[`frame${i+1}`]}>
@@ -181,8 +197,33 @@ export default function NutzyCaseStudy() {
   }
 }
 `}</style>
-        <div><p className={styles.eyebrow}>Have a product in mind?</p><h2>Let’s develop your next campaign.</h2></div>
+      <div>
+  <h2
+    style={{
+      fontSize: "clamp(30px, 3.2vw, 44px)",
+      lineHeight: 1.15,
+      letterSpacing: "-0.03em",
+      margin: "0 0 18px",
+    }}
+  >
+    Planning your next product campaign?
+  </h2>
+
+  <p
+    style={{
+      fontSize: "16px",
+      lineHeight: 1.75,
+      maxWidth: "720px",
+      margin: 0,
+      opacity: 0.8,
+    }}
+  >
+    From developing the initial concept and planning individual shots to creating campaign imagery for your website, social channels and advertising, I can help bring the different pieces together.
+  </p>
+</div>
+     
         <div className={styles.ctaLinks}><Link className={styles.button} href="/photography/product-photography#booking">Enquire about a shoot ↗</Link><Link className={styles.back} href="/photography/product-photography">← Back to product photography</Link></div>
+     
       </section>
     </main>
   );
