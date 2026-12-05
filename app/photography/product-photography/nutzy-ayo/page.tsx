@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: 'Nutzy × Ayò — Product Campaign Concept',
   description: 'An independent product editorial concept for Nutzy Crispy Peanut Snacks, exploring family, play and the Yoruba game of Ayò.',
   alternates: { canonical: route },
-  openGraph: { images: [{ url: `${base}/campaign-hero.jpg`, alt: 'Nutzy and an Ayò board' }] },
+  openGraph: { images: [{ url: `${base}/nutzyheroimg.png`, alt: 'Nutzy and an Ayò board' }] },
 };
 
 const frames = [
@@ -23,7 +23,13 @@ const frames = [
   { src: `${base}/detail-pack.jpg`, alt: 'Nutzy snack pack beside a bowl of crispy peanuts', label: '06 / Pack hero' },
 ];
 
-const steps = ['Research & creative direction', 'Moodboard & concept sketches', 'Proposed shot list & production planning', 'AI-assisted visual development'];
+
+const steps = [
+  'Research & concept development',
+  'Moodboarding & visual references',
+  'Composition & production planning',
+  'Image development & refinement',
+];
 
 export default function NutzyCaseStudy() {
   return (
@@ -34,14 +40,14 @@ export default function NutzyCaseStudy() {
   aria-labelledby="campaign-title"
 >
         <div className={styles.heroImage}>
-          <Image src={`${base}/campaign-hero.jpg`} alt="A hand playing Ayò beside a Nutzy snack pack" fill sizes="(max-width: 760px) 100vw, 72vw" priority unoptimized />
+          <Image src={`${base}/nutzyheroimg.png`} alt="A hand playing Ayò beside a Nutzy snack pack" fill sizes="(max-width: 760px) 100vw, 72vw" priority unoptimized />
         </div>
         <div className={styles.heroShade} />
         <div className={`${styles.wrap} ${styles.heroCopy}`}>
           <Link className={styles.back} href="/photography/product-photography">← Product photography</Link>
           <p className={styles.eyebrow}>Project / Nutzy</p>
           <h1 id="campaign-title">Nutzy × Ayò</h1>
-          <p className={styles.heroLead}>A product editorial that brings a familiar game, a shared snack and everyday family moments together.</p>
+          <p className={styles.heroLead}>A creative campaign concept for Nutzy inspired by a familiar scene in Nigerian homes: a game of Ayò, some friendly competition and snacks to share.</p>
           <nav className={styles.jump} aria-label="Case study sections">
             <a href="#ideation">Ideation</a><span>/</span>
             <a href="#process">Process</a><span>/</span>
@@ -55,7 +61,7 @@ export default function NutzyCaseStudy() {
         <article>
           <p className={styles.eyebrow}>01 / Objective</p>
           <h2>The Brief</h2>
-          <p>Develop a distinctly Nigerian product campaign for Nutzy Crispy Peanut Snacks that can translate across social, print and retail. Put the product inside a recognisable family ritual.</p>
+          <p>Develop a campaign for Nutzy that drew on everyday Nigerian culture, giving the product a natural role in a story that families could recognise and relate to.</p>
         </article>
         <article>
           <p className={styles.eyebrow}>02 / Big idea</p>
@@ -73,8 +79,8 @@ export default function NutzyCaseStudy() {
         <article className={styles.mood}>
           <p className={styles.eyebrow}>04 / Visual research</p>
           <h2>Moodboard</h2>
-          <p>Warm daylight, carved wood, familiar Nigerian spaces, green striped fabrics and the rich golden texture of the snack.</p>
-          <Image className={styles.board} src={`${base}/campaign-moodboard.jpg`} width={444} height={207} alt="Concept moodboard featuring Ayò boards, Nigerian family life, peanuts, fabric and street colours" unoptimized />
+          <p>I used references from Lagos streets, traditional games and everyday clothing to guide the colour palette, wardrobe, lighting and choice of props.</p>
+          <Image className={styles.board} src={`${base}/latestnutzymood.png`} width={444} height={207} alt="Concept moodboard featuring Ayò boards, Nigerian family life, peanuts, fabric and street colours" unoptimized />
           <div className={styles.palette} aria-label="Colour palette">
             {[['#F5BB08','Nutzy yellow'], ['#A91B1B','Pack red'], ['#F3E3CF','Warm ivory'], ['#315443','Forest green'], ['#38251A','Wood brown']].map(([color,name]) => <span key={color} title={name} style={{backgroundColor:color}} aria-label={name} />)}
           </div>
@@ -82,9 +88,8 @@ export default function NutzyCaseStudy() {
         <article className={styles.sketch}>
           <p className={styles.eyebrow}>05 / Shot planning</p>
           <h2>Concept Sketches</h2>
-          <p>Storyboard concepts for the opening game detail, father and son, family reactions and the product pack shot.</p>
-          <Image className={styles.board} src={`${base}/campaign-sketches.jpg`} width={545} height={253} alt="Illustrative notebook storyboard showing game close-up, father and son, family watching and pack hero" unoptimized />
-          <small>Illustrative AI-generated storyboard</small>
+          <p>The sketches helped me plan the sequence, from wider family scenes to close-ups of the Ayò board, individual reactions and the snack itself.</p>
+          <Image className={styles.board} src={`${base}/nutzyshotplanning.png`} width={545} height={253} alt="Illustrative notebook storyboard showing game close-up, father and son, family watching and pack hero" unoptimized />
         </article>
       </section>
 
@@ -103,7 +108,23 @@ export default function NutzyCaseStudy() {
           ))}
         </div>
         <details className={styles.more}>
-          <summary>Explore the full family editorial series</summary>
+          <summary>
+  <div className={styles.moreCopy}>
+    <span className={styles.moreEyebrow}>
+      Extended gallery
+    </span>
+
+    <span className={styles.moreTitle}>
+      Explore the full campaign.
+    </span>
+
+    <span className={styles.moreDescription}>
+      Additional frames, family portraits and alternative compositions.
+    </span>
+  </div>
+
+  <span className={styles.moreIcon} aria-hidden="true" />
+</summary>
           <div className={styles.extraGrid}>
             {nutzyImages.map((frame) => <a key={frame.src} href={frame.src} target="_blank" rel="noreferrer"><Image src={frame.src} alt={frame.alt} width={1200} height={1200} unoptimized /></a>)}
           </div>

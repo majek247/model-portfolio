@@ -2784,7 +2784,7 @@ body:has(#nutzy-campaign-hero) .header a {
 
 body:has(#nutzy-campaign-hero) #nutzy-campaign-hero {
   min-height: calc(
-    clamp(390px, 35vw, 560px) + var(--campaign-nav-height)
+    42.9vw + var(--campaign-nav-height)
   );
 
   padding-top: var(--campaign-nav-height);
