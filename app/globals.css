@@ -2259,9 +2259,29 @@ body:has(.hero) .header {
   transition: background-color .3s ease;
 }
 
+/* Transparent navigation over photography hero */
+
+body:has(.mt-photo) .header{
+  background:transparent !important;
+  transition:background-color .35s ease,
+             box-shadow .35s ease;
+}
+
+/* Solid navigation after scrolling past the hero */
+
 html[data-nav-solid="true"] .header,
-html[data-nav-solid="true"] body:has(.hero) .header {
-  background: var(--ink);
+html[data-nav-solid="true"] body:has(.hero) .header,
+html[data-nav-solid="true"] body:has(.mt-photo) .header{
+  background:#101010 !important;
+  background-color:#101010 !important;
+  backdrop-filter:none;
+  box-shadow:0 1px 0 rgba(255,255,255,.08);
+}
+
+/* Remove the hero divider after scrolling */
+
+html[data-nav-solid="true"] body:has(.mt-photo) .header::after{
+  opacity:0;
 }
 
 /* Divider line: visible over the hero, hidden once the nav is solid */
@@ -2834,3 +2854,25 @@ body:has(#nutzy-campaign-hero) .header::after {
   }
 
 }
+
+/* PHOTOGRAPHY NAVIGATION SCROLL FIX */
+
+body:has(.mt-photo) .header{
+  position:sticky !important;
+  top:0;
+  z-index:1000;
+  background:transparent !important;
+  transition:background-color .35s ease;
+}
+
+html[data-nav-solid="true"] body:has(.mt-photo) .header{
+  background:#101010 !important;
+  background-color:#101010 !important;
+  backdrop-filter:none !important;
+  box-shadow:0 1px 0 rgba(255,255,255,.08);
+}
+
+html[data-nav-solid="true"] body:has(.mt-photo) .header::after{
+  opacity:0 !important;
+}
+
