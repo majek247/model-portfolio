@@ -177,7 +177,7 @@ export default function PhotographyPage() {
           <div className="mt-feature-content">
 
             <p className="mt-label mt-feature-brand">
-              Nutzy × Ayò 
+              Nutzy × Ayò | Product Photography
             </p>
 
          

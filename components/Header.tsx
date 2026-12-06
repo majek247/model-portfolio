@@ -22,7 +22,7 @@ export default function Header() {
       </Link>
 
       <nav aria-label="Main navigation">
-        <Link href="/photography">Photography</Link>
+        <Link href="/freelance-photographer-in-lagos">Photography</Link>
         <Link href="/modelling">Modelling</Link>
           <Link href="/journal">Journal</Link>
       </nav>

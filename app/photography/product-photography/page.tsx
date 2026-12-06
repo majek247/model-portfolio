@@ -17,7 +17,7 @@ export default function ProductPhotographyPage() {
   return (
     <main id="main" className="creative-page product-landing">
       <section className="creative-intro shell">
-        <Link className="creative-link" href="/photography">← All photography services</Link>
+        <Link className="creative-link" href="/freelance-photographer-in-lagos">← All photography services</Link>
         <p className="eyebrow">Photography / Lagos</p>
         <h1>Product photography.</h1>
         <p>{service.description}</p>

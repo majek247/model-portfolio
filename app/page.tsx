@@ -68,7 +68,7 @@ export default function Home() {
           <div className="dual-hero-actions">
 
             <Link
-              href="/photography"
+          href="/freelance-photographer-in-lagos"
               className="dual-btn dual-btn-primary"
             >
               View Photography
@@ -102,7 +102,7 @@ export default function Home() {
         aria-label="Creative services and availability"
       >
 
-        <Link href="/photography" className="dual-fact">
+        <Link href="/freelance-photographer-in-lagos" className="dual-fact">
 
           <svg
             width="30"
