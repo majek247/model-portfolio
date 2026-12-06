@@ -232,42 +232,7 @@ hasOfferCatalog: {
   ],
 },
 
-hasOfferCatalog: {
-  '@type': 'OfferCatalog',
-  name: 'Fashion Photography Packages',
-  itemListElement: [
-    {
-      '@type': 'Offer',
-      name: 'Mini Fashion Shoot',
-      price: '85000',
-      priceCurrency: 'NGN',
-      description:
-        'Up to two hours of fashion photography with six retouched images.',
-      url:
-        'https://www.muizthomas.com/photography/fashion-editorial#services',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Half-Day Shoot',
-      price: '150000',
-      priceCurrency: 'NGN',
-      description:
-        'Up to four hours of fashion photography with twelve retouched images.',
-      url:
-        'https://www.muizthomas.com/photography/fashion-editorial#services',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Full-Day Shoot',
-      price: '280000',
-      priceCurrency: 'NGN',
-      description:
-        'Up to eight hours of fashion photography with twenty retouched images.',
-      url:
-        'https://www.muizthomas.com/photography/fashion-editorial#services',
-    },
-  ],
-},
+  
         serviceType: [
           'Fashion editorial photography',
           'Fashion lookbook photography',
