@@ -1,5 +1,4 @@
 import { notFound } from 'next/navigation';
-import Link from 'next/link';
 import StoryViewer from '@/components/StoryViewer';
 import GalleryViewer from '@/components/GalleryViewer';
 import Photo from '@/components/Photo';
@@ -54,9 +53,9 @@ export default async function CollectionPage({
 
   return (
     <main id="main" className="shell inner">
-      <Link href={`/work/${parent.slug}`} className="text-link">
+      <a href={`/work/${parent.slug}`} className="text-link">
         ← {parent.title}
-      </Link>
+      </a>
 
 
 
@@ -89,8 +88,8 @@ export default async function CollectionPage({
       )}
 
       <div className="series-end">
-        <Link href={`/work/${parent.slug}`}>← {parent.title}</Link>
-        <Link href="/modelling#booking">Enquire about a shoot →</Link>
+        <a href={`/work/${parent.slug}`}>← {parent.title}</a>
+        <a href="/modelling#booking">Enquire about a shoot →</a>
       </div>
     </main>
   );

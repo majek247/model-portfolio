@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import Image from 'next/image';
 import Photo from '@/components/Photo';
 import { Enquiry } from '@/components/CreativeSections';
@@ -390,7 +389,7 @@ hasOfferCatalog: {
         <div className="work-grid fe-project-grid">
 
           {projects.map((item, index) => (
-            <Link
+            <a
               href={`${pageUrl}/${item.slug}`}
               key={item.slug}
               className={`work-card ${index < 2 ? 'feature' : ''}`}
@@ -414,7 +413,7 @@ hasOfferCatalog: {
 
               </div>
 
-            </Link>
+            </a>
           ))}
 
         </div>
@@ -750,9 +749,9 @@ hasOfferCatalog: {
         <p>{answer}</p>
 
         {label && href && (
-          <Link href={href}>
+          <a href={href}>
             {label} {href.startsWith('#') ? '↓' : '↗'}
-          </Link>
+          </a>
         )}
 
       </details>

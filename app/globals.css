@@ -2876,3 +2876,314 @@ html[data-nav-solid="true"] body:has(.mt-photo) .header::after{
   opacity:0 !important;
 }
 
+
+
+
+/* =========================================
+   Main navigation — photography dropdown
+========================================= */
+
+.header.dual-header{
+  overflow:visible;
+}
+
+.header.dual-header nav{
+  overflow:visible;
+  align-items:center;
+}
+
+
+/* Photography dropdown wrapper */
+
+.header.dual-header .nav-photography{
+  position:relative;
+  display:flex;
+  align-items:center;
+  flex-shrink:0;
+}
+
+
+/* Photography trigger */
+
+.header.dual-header .nav-photography-trigger{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+
+  margin:0;
+  padding:10px 0;
+
+  border:0;
+  border-radius:0;
+  background:transparent;
+
+  font-family:inherit;
+  font-size:inherit;
+  font-weight:400;
+  line-height:1.5;
+  letter-spacing:inherit;
+
+  color:inherit;
+  cursor:pointer;
+  white-space:nowrap;
+
+  transition:opacity .2s ease;
+}
+
+.header.dual-header .nav-photography-trigger svg{
+  flex-shrink:0;
+  opacity:.75;
+  transition:transform .25s ease;
+}
+
+.header.dual-header .nav-photography.is-open
+.nav-photography-trigger svg{
+  transform:rotate(180deg);
+}
+
+
+/* Active photography navigation */
+
+.header.dual-header .nav-photography-trigger.is-active::after{
+  content:'';
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:5px;
+  height:1px;
+  background:currentColor;
+  opacity:.5;
+}
+
+
+/* Dropdown positioning */
+
+.header.dual-header .nav-photography-panel{
+  position:absolute;
+  top:100%;
+  left:50%;
+  z-index:1000;
+
+  width:330px;
+  padding-top:16px;
+
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+
+  transform:translate(-50%,8px);
+
+  transition:
+    opacity .2s ease,
+    transform .2s ease,
+    visibility .2s ease;
+}
+
+.header.dual-header .nav-photography.is-open
+.nav-photography-panel{
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transform:translate(-50%,0);
+}
+
+
+/* Dropdown container */
+
+.header.dual-header .nav-photography-menu{
+  display:flex;
+  flex-direction:column;
+
+  width:100%;
+  padding:22px 24px 16px;
+
+  background:#151515;
+  border:1px solid rgba(242,238,227,.18);
+  color:#f2eee3;
+
+  box-shadow:0 20px 45px rgba(0,0,0,.25);
+}
+
+
+/* Dropdown section label */
+
+.header.dual-header .nav-photography-label{
+  margin:0 0 12px;
+
+  font-family:Inter,Arial,sans-serif;
+  font-size:9px;
+  font-weight:400;
+  letter-spacing:.18em;
+  line-height:1.5;
+  text-transform:uppercase;
+
+  color:#a49e94;
+}
+
+
+/* Dropdown links */
+
+.header.dual-header nav .nav-photography-link{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+
+  width:100%;
+  margin:0;
+  padding:13px 0;
+
+  font-family:Inter,Arial,sans-serif;
+  font-size:13px;
+  font-weight:400;
+  line-height:1.5;
+  letter-spacing:0;
+  text-align:left;
+  text-transform:none;
+  white-space:normal;
+  text-decoration:none;
+
+  color:#ddd9d0;
+
+  transition:color .2s ease;
+}
+
+
+/* Disable inherited navigation underlines */
+
+.header.dual-header nav .nav-photography-link::after{
+  display:none;
+}
+
+
+/* Separate overview page from services */
+
+.header.dual-header nav .nav-photography-overview{
+  margin-bottom:8px;
+  padding-bottom:17px;
+
+  border-bottom:1px solid rgba(242,238,227,.16);
+}
+
+
+/* Link arrows */
+
+.header.dual-header .nav-photography-arrow{
+  flex-shrink:0;
+
+  font-size:15px;
+  line-height:1;
+
+  color:#a49e94;
+  opacity:.7;
+
+  transition:
+    transform .2s ease,
+    opacity .2s ease;
+}
+
+
+/* Hover and active link styling */
+
+.header.dual-header nav .nav-photography-link:hover,
+.header.dual-header nav .nav-photography-link.is-active{
+  color:#cbb89b;
+}
+
+.header.dual-header nav .nav-photography-link:hover
+.nav-photography-arrow{
+  transform:translate(2px,-2px);
+  opacity:1;
+  color:#cbb89b;
+}
+
+
+/* Keyboard accessibility */
+
+.header.dual-header .nav-photography-trigger:focus-visible,
+.header.dual-header nav .nav-photography-link:focus-visible{
+  outline:1px solid #b2a48e;
+  outline-offset:5px;
+}
+
+
+/* =========================================
+   Desktop typography
+========================================= */
+
+@media(min-width:761px){
+
+  .header.dual-header .nav-photography-trigger{
+    font-size:13px;
+    letter-spacing:.04em;
+  }
+
+}
+
+
+/* =========================================
+   Mobile navigation
+========================================= */
+
+@media(max-width:760px){
+
+  .header.dual-header .nav-photography-trigger{
+    gap:4px;
+    font-size:11px;
+    letter-spacing:0;
+  }
+
+  .header.dual-header .nav-photography-trigger svg{
+    width:9px;
+    height:9px;
+  }
+
+  .header.dual-header .nav-photography{
+    position:static;
+  }
+
+  .header.dual-header .nav-photography-panel{
+    left:16px;
+    right:16px;
+    top:100%;
+
+    width:auto;
+    max-width:380px;
+
+    margin-inline:auto;
+    padding-top:10px;
+
+    transform:translateY(8px);
+  }
+
+  .header.dual-header .nav-photography.is-open
+  .nav-photography-panel{
+    transform:translateY(0);
+  }
+
+  .header.dual-header .nav-photography-menu{
+    padding:20px 22px 15px;
+  }
+
+  .header.dual-header nav .nav-photography-link{
+    font-size:13px;
+    padding-block:14px;
+  }
+
+}
+
+
+/* Reduced motion */
+
+@media(prefers-reduced-motion:reduce){
+
+  .header.dual-header .nav-photography-panel,
+  .header.dual-header .nav-photography-trigger svg,
+  .header.dual-header .nav-photography-arrow{
+    transition:none;
+  }
+
+}

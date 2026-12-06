@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
 import { Enquiry } from '@/components/CreativeSections';
 import { siteUrl } from '@/lib/site';
 
@@ -138,9 +137,9 @@ export default function PhotographyPage() {
         <h2 id="mt-service-title">What I can do for you.</h2>
         <div className="mt-trio">
           {services.map(s => (
-            <Link key={s.href} href={s.href} className="mt-service">
+            <a key={s.href} href={s.href} className="mt-service">
               <h3>{s.name}</h3><p>{s.copy}</p><span>{s.link} ↗</span>
-            </Link>
+            </a>
           ))}
         </div>
       </section>
@@ -160,7 +159,7 @@ export default function PhotographyPage() {
 
         <article className="mt-feature">
 
-          <Link
+          <a
             href={`${product}/nutzy-ayo`}
             className="mt-feature-image"
             aria-label="View the Nutzy × Ayò campaign"
@@ -172,7 +171,7 @@ export default function PhotographyPage() {
               sizes="(max-width: 780px) 100vw, 60vw"
               quality={90}
             />
-          </Link>
+          </a>
 
           <div className="mt-feature-content">
 
@@ -192,13 +191,13 @@ export default function PhotographyPage() {
             </p>
 
 
-            <Link
+            <a
               href={`${product}/nutzy-ayo`}
               className="mt-feature-cta"
             >
               View work
               <span aria-hidden="true">↗</span>
-            </Link>
+            </a>
           </div>
         </article>
 
@@ -340,9 +339,9 @@ export default function PhotographyPage() {
       <p>{answer}</p>
 
       {label && href && (
-        <Link href={href}>
+        <a href={href}>
           {label} {href.startsWith('#') ? '↓' : '↗'}
-        </Link>
+        </a>
       )}
     </details>
   ))}

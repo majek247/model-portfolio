@@ -1,20 +1,19 @@
-import Link from 'next/link';
 import { Availability } from './Header';
 
 export default function Footer() {
   return (
     <footer className="footer shell">
       <div className="footer-top">
-        <Link href="/" className="footer-logo">
+        <a href="/" className="footer-logo">
           MUIZ
-        </Link>
+        </a>
 
         <nav aria-label="Footer navigation">
-          <Link href="/freelance-photographer-in-lagos">Photography</Link>
-          <Link href="/modelling">Modelling</Link>
-          <Link href="/#about">Profile</Link>
-          <Link href="/#booking">Booking</Link>
-          <Link href="/journal">Journal</Link>
+          <a href="/freelance-photographer-in-lagos">Photography</a>
+          <a href="/modelling">Modelling</a>
+          <a href="/#about">Profile</a>
+          <a href="/#booking">Booking</a>
+          <a href="/journal">Journal</a>
         </nav>
 
         <a className="footer-status" href="/#booking">

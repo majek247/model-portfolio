@@ -1,5 +1,4 @@
 import { notFound } from 'next/navigation';
-import Link from 'next/link';
 import Photo from '@/components/Photo';
 import GalleryViewer from '@/components/GalleryViewer';
 import { series } from '@/lib/portfolio';
@@ -40,9 +39,9 @@ export default async function SeriesPage({
     if (item.collections) {
     return (
       <main id="main" className="shell inner">
-        <Link href="/modelling#work" className="text-link">
+        <a href="/modelling#work" className="text-link">
           ← All selected work
-        </Link>
+        </a>
 
         <header className="page-heading">
           <p className="eyebrow">Selected stories</p>
@@ -52,7 +51,7 @@ export default async function SeriesPage({
 
         <div className="collection-grid">
           {item.collections.map((c) => (
-            <Link
+            <a
               key={c.slug}
               href={`/work/${item.slug}/${c.slug}`}
               className="collection-card"
@@ -63,7 +62,7 @@ export default async function SeriesPage({
               <h2>{c.title}</h2>
               <p>{c.description}</p>
               <span>View {c.images.length} images ↗</span>
-            </Link>
+            </a>
           ))}
         </div>
       </main>
@@ -77,12 +76,12 @@ export default async function SeriesPage({
       id="main"
       className="shell inner"
     >
-      <Link
+      <a
         href="/modelling#work"
         className="text-link"
       >
         ← All selected work
-      </Link>
+      </a>
 
       <GalleryViewer
         photos={item.images}
@@ -92,12 +91,12 @@ export default async function SeriesPage({
       />
 
       <div className="series-end">
-        <Link href={`/work/${next.slug}`}>
+        <a href={`/work/${next.slug}`}>
           Next story: {next.title} ↗
-        </Link>
-        <Link href="/modelling#booking">
+        </a>
+        <a href="/modelling#booking">
           Enquire about a shoot →
-        </Link>
+        </a>
       </div>
     </main>
   );

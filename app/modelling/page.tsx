@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = { title: 'Male Model in Lagos, Nigeria', description: 'Muiz Thomas modelling portfolio, digitals, measurements and bookings.', alternates: { canonical: '/modelling' } };
 
-import Link from 'next/link';
 import Photo from '@/components/Photo';
 import BookingForm from '@/components/BookingForm';
 import { Availability } from '@/components/Header';
@@ -58,7 +57,7 @@ export default function ModellingPage() {
         </div>
         <div className="work-grid">
           {series.map((item, index) => (
-            <Link
+            <a
               href={`/work/${item.slug}`}
               key={item.slug}
               className={`work-card ${index < 2 ? 'feature' : ''}`}
@@ -71,7 +70,7 @@ export default function ModellingPage() {
                   View series <span aria-hidden="true">↗</span>
                 </span>
               </div>
-            </Link>
+            </a>
           ))}
         </div>
       </section>

@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
 
 const base = '/images/photography/313eko';
 const parent = '/photography/product-photography';
@@ -115,8 +114,8 @@ export default function CraftedFormPage() {
           <p className="ek-label">Let’s create</p>
           <h2 id="ek-contact">Book a Product Campaign</h2>
           <p>Tell me about your product, where the images will appear and when you need them.</p>
-          <Link className="ek-btn" href={parent + '#booking'}>Enquire now <span aria-hidden="true">↗</span></Link>
-          <Link className="ek-back" href={parent}>← Back to product photography</Link>
+          <a className="ek-btn" href={parent + '#booking'}>Enquire now <span aria-hidden="true">↗</span></a>
+          <a className="ek-back" href={parent}>← Back to product photography</a>
         </div>
       </section>
     </main>

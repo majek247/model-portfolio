@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import Photo from '@/components/Photo';
 
 export const metadata: Metadata = {
@@ -26,12 +25,12 @@ export default function DanfoPage() {
 
       <section className="df-intro df-wrap">
 
-        <Link
+        <a
           href="/photography/fashion-editorial"
           className="df-back"
         >
           ← Fashion &amp; editorial photography
-        </Link>
+        </a>
 
         <p className="eyebrow">
           Project 01 / Fashion editorial
@@ -124,19 +123,19 @@ export default function DanfoPage() {
           next editorial.
         </h2>
 
-        <Link
+        <a
           href="/photography/fashion-editorial#booking"
           className="df-button"
         >
           Enquire about a shoot ↗
-        </Link>
+        </a>
 
-        <Link
+        <a
           href="/photography/fashion-editorial"
           className="df-back"
         >
           ← Back to fashion photography
-        </Link>
+        </a>
 
       </section>
 

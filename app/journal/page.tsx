@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import {getPosts} from '@/lib/posts';
 
 export const metadata = {
@@ -22,7 +21,7 @@ const posts = getPosts();
       {posts.length ? (
         <div className="post-list">
           {posts.map(post => (
-            <Link href={`/journal/${post.slug}`} key={post.slug}>
+            <a href={`/journal/${post.slug}`} key={post.slug}>
               <time dateTime={post.date}>
                 {new Date(post.date + 'T12:00:00Z').toLocaleDateString('en-GB', {
                   day: 'numeric',
@@ -34,7 +33,7 @@ const posts = getPosts();
               <h2>{post.title}</h2>
               <p>{post.excerpt}</p>
               <span>Read story ↗</span>
-            </Link>
+            </a>
           ))}
         </div>
       ) : (
@@ -42,7 +41,7 @@ const posts = getPosts();
           <p className="eyebrow">The journal is taking shape</p>
           <h2>More to come.</h2>
           <p>New stories will appear here soon.</p>
-          <Link className="text-link" href="/#work">Explore the portfolio ↗</Link>
+          <a className="text-link" href="/#work">Explore the portfolio ↗</a>
         </div>
       )}
     </main>

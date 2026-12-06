@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
 import type { Photo } from '@/lib/portfolio';
 import ShareButton from '@/components/ShareButton';
 
@@ -80,9 +79,9 @@ export default function StoryViewer({ photos, shareTitle, nextHref }: Props) {
             {pad(i + 1)} / {pad(total)}
           </span>
           {isLast && nextHref ? (
-            <Link href={nextHref} className="story-arrow" aria-label="Next character">
+            <a href={nextHref} className="story-arrow" aria-label="Next character">
               →
-            </Link>
+            </a>
           ) : (
             <button
               type="button"

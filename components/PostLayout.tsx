@@ -1,7 +1,6 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import ArticleShare from './ArticleShare';
 import InstagramBanner from './InstagramBanner';
@@ -67,7 +66,7 @@ export default function PostLayout({
         <Image src={heroImage} alt="" fill priority sizes="100vw" className="post-hero-img" />
         <div className="post-wrap">
         <div className="post-hero-inner">
-          <Link href="/journal" className="post-eyebrow">Journal</Link>
+          <a href="/journal" className="post-eyebrow">Journal</a>
           <p className="post-meta">
             <time dateTime={date}>{date}</time>
             {minutes ? <> &nbsp;•&nbsp; {minutes} min read</> : null}

@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
 import { nutzyImages } from '@/lib/photography';
 import styles from './nutzy.module.css';
 
@@ -44,7 +43,7 @@ export default function NutzyCaseStudy() {
         </div>
         <div className={styles.heroShade} />
         <div className={`${styles.wrap} ${styles.heroCopy}`}>
-          <Link className={styles.back} href="/photography/product-photography">← Product photography</Link>
+          <a className={styles.back} href="/photography/product-photography">← Product photography</a>
           <p className={styles.eyebrow}>Project / Nutzy</p>
           <h1 id="campaign-title">Nutzy × Ayò</h1>
           <p className={styles.heroLead}>A creative campaign concept for Nutzy inspired by a familiar scene in Nigerian homes: a game of Ayò, some friendly competition and snacks to share.</p>
@@ -222,7 +221,7 @@ export default function NutzyCaseStudy() {
   </p>
 </div>
      
-        <div className={styles.ctaLinks}><Link className={styles.button} href="/photography/product-photography#booking">Enquire about a shoot ↗</Link><Link className={styles.back} href="/photography/product-photography">← Back to product photography</Link></div>
+        <div className={styles.ctaLinks}><a className={styles.button} href="/photography/product-photography#booking">Enquire about a shoot ↗</a><a className={styles.back} href="/photography/product-photography">← Back to product photography</a></div>
      
       </section>
     </main>

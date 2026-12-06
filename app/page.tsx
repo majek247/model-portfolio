@@ -1,6 +1,5 @@
 
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import Photo from '@/components/Photo';
 import { cat } from '@/lib/portfolio';
 import { site } from '@/lib/site';
@@ -67,21 +66,21 @@ export default function Home() {
 
           <div className="dual-hero-actions">
 
-            <Link
+            <a
           href="/freelance-photographer-in-lagos"
               className="dual-btn dual-btn-primary"
             >
               View Photography
               <span aria-hidden="true">↗</span>
-            </Link>
+            </a>
 
-            <Link
+            <a
               href="/modelling"
               className="dual-btn dual-btn-outline"
             >
               View Modelling
               <span aria-hidden="true">↗</span>
-            </Link>
+            </a>
 
           </div>
 
@@ -102,7 +101,7 @@ export default function Home() {
         aria-label="Creative services and availability"
       >
 
-        <Link href="/freelance-photographer-in-lagos" className="dual-fact">
+        <a href="/freelance-photographer-in-lagos" className="dual-fact">
 
           <svg
             width="30"
@@ -124,9 +123,9 @@ export default function Home() {
             <p>Fashion editorials, product campaigns and executive portraits.</p>
           </div>
 
-        </Link>
+        </a>
 
-        <Link href="/modelling" className="dual-fact">
+        <a href="/modelling" className="dual-fact">
 
           <svg
             width="30"
@@ -147,7 +146,7 @@ export default function Home() {
             <p>Fashion, beauty, lifestyle and commercial modelling.</p>
           </div>
 
-        </Link>
+        </a>
 
         <a href="#process" className="dual-fact">
 
@@ -234,7 +233,7 @@ export default function Home() {
           concept about family, play and sharing.
         </p>
 
-        <Link
+        <a
           href="/photography/product-photography/nutzy-ayo"
           className="creative-feature"
         >
@@ -253,14 +252,14 @@ export default function Home() {
 
           </div>
 
-        </Link>
+        </a>
 
-        <Link
+        <a
           className="creative-link"
           href="/modelling#work"
         >
           Explore my modelling portfolio ↗
-        </Link>
+        </a>
 
       </section>
 
