@@ -1,3 +1,4 @@
+import MuizPortfolioViewer from '@/components/MuizPortfolioViewer';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Photo from '@/components/Photo';
@@ -510,6 +511,7 @@ From professional headshots to personal branding and corporate team photography,
 
   </div>
 
+  <MuizPortfolioViewer grid="ep-portfolio-grid" />
   <div className="ep-portfolio-grid">
 
     {portraitGallery.map((row, rowIndex) => (

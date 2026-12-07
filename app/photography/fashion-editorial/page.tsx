@@ -1,3 +1,4 @@
+import MuizPortfolioViewer from '@/components/MuizPortfolioViewer';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Photo from '@/components/Photo';
@@ -336,7 +337,7 @@ hasOfferCatalog: {
     <h1 id="fe-hero-title">
       Fashion &amp;
       <br />
-      editorial photographer
+      Editorial Photographer
       <br />
       <em>in Lagos.</em>
     </h1>
@@ -355,6 +356,11 @@ hasOfferCatalog: {
         <span aria-hidden="true">↗</span>
       </a>
 
+      <a className="fe-hero-btn fe-hero-btn-secondary" href="#services">
+        View packages
+        <span aria-hidden="true">↓</span>
+      </a>
+
     </div>
 
     <p className="fe-label fe-location">
@@ -368,57 +374,57 @@ hasOfferCatalog: {
       {/* Selected work */}
 
       <section id="work" className="fe-wrap fe-work">
-<div className="fe-section-heading">
 
-  <p className="eyebrow">
-    01 / Selected work
-  </p>
+  <div className="fe-section-heading">
 
-  <h2 className="fe-section-title">
-    Fashion photography portfolio.
-  </h2>
+    <p className="eyebrow">
+      01 / Featured work
+    </p>
 
-  <p className="fe-section-description">
-    Explore my fashion editorial concepts, including the
-    creative direction, styling, visual storytelling and
-    final campaign imagery behind each project.
-  </p>
+    <h2
+      id="fe-work-title"
+      className="fe-section-title"
+    >Fashion &amp; Editorial Photography Portfolio.</h2>
 
+    <p
+  className="fe-section-description"
+  style={{ maxWidth: '900px', width: '100%' }}
+>
+  From studio portraits to fashion stories on the streets of Lagos, here’s a selection of my editorial work.
+</p>
+
+  </div>
+
+  <MuizPortfolioViewer grid="muiz-fashion-grid" />
+  <div className="muiz-fashion-grid">
+<div className="mf-row mf-r0">
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/editorial1.png" aria-label="Open Fashion editorial photograph 1 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/editorial1.png" alt="Fashion editorial photograph 1 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/editorial2.png" aria-label="Open Fashion editorial photograph 2 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/editorial2.png" alt="Fashion editorial photograph 2 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame mf-danfo" href="/photography/fashion-editorial/danfo"><Image src="/images/photography/fashion-editorial/double-take.webp" style={{ objectPosition: "50% 18%" }} alt="Model reflected in the yellow paint of a Lagos bus" fill sizes="(max-width: 760px) 100vw, 54vw" /><span>View series ↗</span></a>
+</div>
+<div className="mf-row mf-r1">
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/editorial3.png" aria-label="Open Fashion editorial photograph 3 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/editorial3.png" alt="Fashion editorial photograph 3 by Muiz Thomas" fill sizes="(max-width: 760px) 100vw, 50vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/editorial4.png" aria-label="Open Fashion editorial photograph 4 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/editorial4.png" alt="Fashion editorial photograph 4 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/5.png" aria-label="Open Fashion editorial photograph 5 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/5.png" alt="Fashion editorial photograph 5 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/6.png" aria-label="Open Fashion editorial photograph 6 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/6.png" alt="Fashion editorial photograph 6 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/7.png" aria-label="Open Fashion editorial photograph 7 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/7.png" alt="Fashion editorial photograph 7 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+</div>
+<div className="mf-row mf-r2">
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/8.png" aria-label="Open Fashion editorial photograph 8 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/8.png" alt="Fashion editorial photograph 8 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/9.png" aria-label="Open Fashion editorial photograph 9 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/9.png" alt="Fashion editorial photograph 9 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/10.png" aria-label="Open Fashion editorial photograph 10 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/10.png" alt="Fashion editorial photograph 10 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/11.png" aria-label="Open Fashion editorial photograph 11 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/11.png" alt="Fashion editorial photograph 11 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/12.png" aria-label="Open Fashion editorial photograph 12 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/12.png" alt="Fashion editorial photograph 12 by Muiz Thomas" fill sizes="(max-width: 760px) 100vw, 50vw" /></a>
+</div>
+<div className="mf-row mf-r3">
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/13.png" aria-label="Open Fashion editorial photograph 13 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/13.png" alt="Fashion editorial photograph 13 by Muiz Thomas" fill sizes="(max-width: 760px) 100vw, 50vw" /></a>
+<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/14.png" aria-label="Open Fashion editorial photograph 14 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/14.png" alt="Fashion editorial photograph 14 by Muiz Thomas" fill sizes="(max-width: 760px) 100vw, 50vw" /></a>
+</div>
 </div>
 
-        <div className="work-grid fe-project-grid">
 
-          {projects.map((item, index) => (
-            <a
-              href={`${pageUrl}/${item.slug}`}
-              key={item.slug}
-              className={`work-card ${index < 2 ? 'feature' : ''}`}
-            >
-              <Photo photo={item.cover} />
-
-              <div className="card-shade" />
-
-              <div className="card-caption">
-
-                <p className="fe-project-category">
-                  {item.category}
-                </p>
-
-                <h3>{item.title}</h3>
-
-                <span>
-                  View series
-                  <span aria-hidden="true"> ↗</span>
-                </span>
-
-              </div>
-
-            </a>
-          ))}
-
-        </div>
-
-      </section>
+<style>{"\n.muiz-fashion-grid{display:grid;gap:7px;margin-top:32px}\n.muiz-fashion-grid .mf-row{display:grid;gap:7px;grid-template-columns:repeat(4,minmax(0,1fr))}\n.muiz-fashion-grid .mf-r0{grid-template-columns: .8fr .8fr 1fr}\n.muiz-fashion-grid .mf-frame{display:block;position:relative;overflow:hidden;aspect-ratio:4/5;min-width:0;background:#171717}\n.muiz-fashion-grid .mf-danfo{aspect-ratio:1}\n.muiz-fashion-grid .mf-frame img{object-fit:cover;transition:transform .4s ease}\n.muiz-fashion-grid .mf-frame:focus-visible{outline:2px solid white;outline-offset:2px}\n.muiz-fashion-grid .mf-danfo span{position:absolute;inset:auto 0 0;padding:36px 16px 14px;color:white;background:linear-gradient(transparent,#000a);font-size:16px}\n@media(min-width:761px){\n.muiz-fashion-grid .mf-r1>a:first-child{grid-column:1/3;grid-row:1/3}\n.muiz-fashion-grid .mf-r2>a:last-child{grid-column:3/5;grid-row:1/3}\n.muiz-fashion-grid .mf-r3{grid-template-columns:1fr 1fr}\n.muiz-fashion-grid .mf-r1>a:first-child,.muiz-fashion-grid .mf-r2>a:last-child{aspect-ratio:auto}\n}\n@media(hover:hover) and (prefers-reduced-motion:no-preference){.muiz-fashion-grid .mf-frame:hover img{transform:scale(1.025)}}\n@media(max-width:760px){.muiz-fashion-grid,.muiz-fashion-grid .mf-row{gap:4px}.muiz-fashion-grid .mf-row{grid-template-columns:repeat(2,minmax(0,1fr))}.muiz-fashion-grid .mf-danfo,.muiz-fashion-grid .mf-r1>a:first-child,.muiz-fashion-grid .mf-r2>a:last-child{grid-column:1/-1}}\n"}</style>
+</section>
 
       {/* Photography services */}
 
@@ -1680,6 +1686,78 @@ body:has(.fe-page) .fe-page .hero.fe-hero{
 }
 
 /* Hero CTA */
+
+
+/* =========================================
+   View packages — secondary hero button
+========================================= */
+
+.fe-page .fe-hero-actions{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:14px;
+}
+
+.fe-page .fe-hero-btn.fe-hero-btn-secondary{
+  background:transparent;
+  color:#f2efe6;
+  border:1px solid rgba(242,239,230,.45);
+  box-sizing:border-box;
+  transition:
+    background .3s ease,
+    color .3s ease,
+    border-color .3s ease;
+}
+
+.fe-page .fe-hero-btn.fe-hero-btn-secondary:hover{
+  background:#f2efe6;
+  color:#101010;
+  border-color:#f2efe6;
+}
+
+.fe-page .fe-hero-btn-secondary span{
+  display:inline-block;
+  transition:transform .3s ease;
+}
+
+.fe-page .fe-hero-btn-secondary:hover span{
+  transform:translateY(3px);
+}
+
+/* Smooth scrolling */
+
+@media (prefers-reduced-motion:no-preference){
+  html{
+    scroll-behavior:smooth;
+  }
+}
+
+.fe-page #services{
+  scroll-margin-top:100px;
+}
+
+/* Mobile */
+
+@media(max-width:640px){
+
+  .fe-page .fe-hero-actions{
+    flex-wrap:wrap;
+    gap:12px;
+  }
+
+  .fe-page .fe-hero-actions .fe-hero-btn{
+    width:100%;
+    justify-content:space-between;
+    box-sizing:border-box;
+  }
+
+  .fe-page #services{
+    scroll-margin-top:85px;
+  }
+
+}
+
 
 .fe-page .fe-hero-actions{
   display:flex;

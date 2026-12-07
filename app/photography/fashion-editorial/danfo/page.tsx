@@ -1,329 +1,66 @@
-import type { Metadata } from 'next';
-import Photo from '@/components/Photo';
+import Image from 'next/image'
+import MuizPortfolioViewer from '@/components/MuizPortfolioViewer'
 
-export const metadata: Metadata = {
-  title: 'Danfo | Fashion Editorial Photography by Muiz Thomas',
-  description:
-    'Danfo, a Lagos-inspired fashion editorial photography concept by Muiz Thomas.',
-  alternates: {
-    canonical: '/photography/fashion-editorial/danfo',
+export const metadata = {
+  title: { absolute: 'Double Take | Fashion Editorial by Muiz Thomas' },
+  description: 'A Lagos fashion editorial by Muiz Thomas, pairing black tailoring and graphic makeup with the yellow and black lines of a city bus.',
+  openGraph: { title: 'Double Take | Muiz Thomas', images: ['https://www.muizthomas.com/images/photography/fashion-editorial/double-take.webp'] }
+}
+
+const frames = [
+  {
+    "src": "/images/photography/fashion-editorial/double-take.webp",
+    "alt": "Model in black beside his reflection in the yellow paint of a Lagos bus"
   },
-};
+  {
+    "src": "/images/photography/fashion-editorial/danfo/danfoconcept1.png",
+    "alt": "Close-up of a model with graphic black eye makeup inside a yellow bus"
+  },
+  {
+    "src": "/images/photography/fashion-editorial/danfo/danfoconcept2.png",
+    "alt": "Double Take, Lagos fashion portrait, second frame"
+  },
+  {
+    "src": "/images/photography/fashion-editorial/danfo/danfoconcept3.png",
+    "alt": "Double Take, Lagos fashion portrait, third frame"
+  },
+  {
+    "src": "/images/photography/fashion-editorial/danfo/danfoconcept4.png",
+    "alt": "Model extending his arm along the black stripe on a yellow bus"
+  }
+]
 
-const images = Array.from({ length: 5 }, (_, index) => ({
-  src: `/images/photography/fashion-editorial/danfo/danfoconcept${index + 1}.png`,
-  alt: `Danfo fashion editorial, image ${index + 1}`,
-}));
-
-export default function DanfoPage() {
+export default function DoubleTake() {
   return (
-    <main id="main" className="df-page">
-
-      <style>{styles}</style>
-
-      {/* Project introduction */}
-
-      <section className="df-intro df-wrap">
-
-        <a
-          href="/photography/fashion-editorial"
-          className="df-back"
-        >
-          ← Fashion &amp; editorial photography
-        </a>
-
-        <p className="eyebrow">
-          Project 01 / Fashion editorial
-        </p>
-
-        <h1>Danfo.</h1>
-
-        <p className="df-description">
-          A fashion editorial concept inspired by the
-          visual identity of Lagos and its iconic yellow buses.
-        </p>
-
-        <div className="df-meta">
-          <span>Fashion editorial</span>
-          <span>Creative direction</span>
-          <span>Lagos, Nigeria</span>
-        </div>
-
-      </section>
-
-      {/* Hero image */}
-
-      <section className="df-wrap">
-
-        <div className="df-hero">
-
-          <Photo photo={images[0]} priority />
-
-        </div>
-
-        <div className="df-image-caption">
-          <span>01 / Danfo</span>
-          <span>Fashion editorial</span>
-        </div>
-
-      </section>
-
-      {/* Project gallery */}
-
-      <section className="df-wrap df-gallery-section">
-
-        <div className="df-gallery-heading">
-
-          <p className="eyebrow">
-            01 / The editorial
-          </p>
-
-          <h2>The series.</h2>
-
-        </div>
-
-        <div className="df-gallery">
-
-          {images.slice(1).map((image, index) => (
-
-            <figure
-              className="df-frame"
-              key={image.src}
-            >
-
-              <div className="df-image">
-
-                <Photo photo={image} />
-
-              </div>
-
-              <figcaption>
-                {String(index + 2).padStart(2, '0')} / Danfo
-              </figcaption>
-
-            </figure>
-
-          ))}
-
-        </div>
-
-      </section>
-
-      {/* Enquiry */}
-
-      <section className="df-wrap df-contact">
-
-        <p className="eyebrow">
-          Have a project in mind?
-        </p>
-
-        <h2>
-          Let’s create your
-          <br />
-          next editorial.
-        </h2>
-
-        <a
-          href="/photography/fashion-editorial#booking"
-          className="df-button"
-        >
-          Enquire about a shoot ↗
-        </a>
-
-        <a
-          href="/photography/fashion-editorial"
-          className="df-back"
-        >
-          ← Back to fashion photography
-        </a>
-
-      </section>
-
+    <main className="dt-series">
+      <h1 className="dt-sr">Double Take</h1>
+      <a className="dt-back" href="/photography/fashion-editorial#fe-work-title">← Fashion &amp; Editorial</a>
+      <MuizPortfolioViewer grid="dt-grid" />
+      <div className="dt-grid">
+        {frames.map(({ src, alt }, i) => (
+          <a key={src} className="ep-portfolio-image" href={src} aria-label={'Enlarge ' + alt}>
+            <Image src={src} alt={alt} fill priority={i === 0}
+              sizes={i === 0 ? '(min-width: 1440px) 1336px, 94vw' : '(max-width: 640px) 94vw, (min-width: 1440px) 665px, 47vw'} />
+          </a>
+        ))}
+      </div>
+      <style>{`
+        .dt-series{width:min(92vw,1336px);margin:auto;padding:clamp(108px,9vw,144px) 0 7vw;color:#f2efe6}
+        .dt-series .dt-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+        .dt-series .dt-back{display:inline-block;margin:0 0 18px;font-size:13px;color:inherit;text-decoration:none;opacity:.82}
+        .dt-series .dt-back:hover{text-decoration:underline;text-underline-offset:4px;opacity:1}
+        .dt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+        .dt-grid .ep-portfolio-image{display:block;position:relative;aspect-ratio:4/5;overflow:hidden;cursor:zoom-in}
+        .dt-grid .ep-portfolio-image:first-child{grid-column:1/-1;aspect-ratio:16/10}
+        .dt-grid .ep-portfolio-image img{object-fit:cover;object-position:50% 50%}
+        .dt-grid .ep-portfolio-image:first-child img{object-position:center top}
+        .dt-series a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+        @media(max-width:640px){
+          .dt-series{width:94vw;padding-top:96px}
+          .dt-grid{grid-template-columns:1fr;gap:4px}
+          .dt-grid .ep-portfolio-image:first-child{aspect-ratio:1}
+        }
+      `}</style>
     </main>
-  );
+  )
 }
-
-const styles = `
-
-.df-page{
-  --df-gutter:var(
-    --hero-gutter,
-    max(4.3%,calc((100% - 1460px)/2))
-  );
-  --df-paper:#f2eee3;
-  --df-muted:#c4c2bc;
-  --df-line:rgba(242,238,227,.2);
-
-  width:100%;
-  max-width:none;
-  margin:0;
-  padding:0;
-  background:#101010;
-  color:var(--df-paper);
-}
-
-.df-page *{
-  box-sizing:border-box;
-}
-
-.df-page .df-wrap{
-  width:100%;
-  max-width:none;
-  margin-inline:auto;
-  padding-inline:var(--df-gutter);
-}
-
-.df-page .df-intro{
-  padding-top:clamp(150px,12vw,240px);
-  padding-bottom:40px;
-}
-
-.df-page .df-back{
-  display:inline-block;
-  margin-bottom:30px;
-  color:var(--df-muted);
-  font-size:12px;
-  padding-bottom:5px;
-  border-bottom:1px solid var(--df-line);
-  text-decoration:none;
-}
-
-.df-page h1,
-.df-page h2{
-  font-family:'Cormorant Garamond',Georgia,serif;
-  font-weight:400;
-  letter-spacing:-.05em;
-  line-height:1;
-}
-
-.df-page h1{
-  margin:20px 0;
-  font-size:clamp(85px,12vw,210px);
-}
-
-.df-page h2{
-  margin:20px 0 35px;
-  font-size:clamp(48px,5vw,95px);
-}
-
-.df-page .df-description{
-  max-width:560px;
-  font-size:16px;
-  color:var(--df-muted);
-  line-height:1.7;
-}
-
-.df-page .df-meta{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px 25px;
-  margin-top:30px;
-  font-size:10px;
-  letter-spacing:.13em;
-  text-transform:uppercase;
-}
-
-.df-page .df-hero{
-  position:relative;
-  width:100%;
-  aspect-ratio:16/9;
-  overflow:hidden;
-}
-
-.df-page .df-hero img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.df-page .df-image-caption{
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-  padding:18px 0;
-  border-bottom:1px solid var(--df-line);
-  font-size:10px;
-  letter-spacing:.15em;
-  text-transform:uppercase;
-}
-
-.df-page .df-gallery-section{
-  padding-top:clamp(70px,8vw,130px);
-  padding-bottom:clamp(70px,8vw,130px);
-}
-
-.df-page .df-gallery{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:30px 18px;
-}
-
-.df-page .df-frame{
-  min-width:0;
-  margin:0;
-}
-
-.df-page .df-image{
-  position:relative;
-  width:100%;
-  aspect-ratio:4/5;
-  overflow:hidden;
-}
-
-.df-page .df-image img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.df-page .df-frame figcaption{
-  margin-top:12px;
-  color:var(--df-muted);
-  font-size:10px;
-  letter-spacing:.15em;
-  text-transform:uppercase;
-}
-
-.df-page .df-contact{
-  border-top:1px solid var(--df-line);
-  padding-top:80px;
-  padding-bottom:90px;
-}
-
-.df-page .df-button{
-  display:inline-flex;
-  padding:15px 24px;
-  background:var(--df-paper);
-  color:#101010;
-  font-size:13px;
-  text-decoration:none;
-}
-
-.df-page .df-contact .df-back{
-  display:table;
-  margin-top:25px;
-  margin-bottom:0;
-}
-
-@media(max-width:700px){
-
-  .df-page .df-intro{
-    padding-top:130px;
-  }
-
-  .df-page .df-gallery{
-    grid-template-columns:1fr;
-    gap:25px;
-  }
-
-  .df-page .df-hero{
-    aspect-ratio:4/5;
-  }
-
-  .df-page .df-contact{
-    padding-block:55px;
-  }
-
-}
-
-`;
