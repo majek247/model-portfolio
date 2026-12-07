@@ -19,8 +19,8 @@ const photographyLinks = [
     href: '/photography/product-photography',
   },
   {
-    title: 'Executive portraits',
-    href: '/photography/executive-portraits',
+    title: 'Professional headshots',
+    href: '/photography/professional-headshots',
   },
 ];
 

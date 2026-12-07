@@ -5,33 +5,34 @@ import { Enquiry } from '@/components/CreativeSections';
 
 
 
-const pageUrl = '/photography/executive-portraits';
+const pageUrl = '/photography/professional-headshots';
 
 export const metadata: Metadata = {
   title: {
     absolute:
-      'Executive Portrait & Corporate Headshot Photographer in Lagos | Muiz Thomas',
+      'Professional Headshot Photographer in Lagos | Muiz Thomas',
   },
   description:
-    'Book professional executive portraits, LinkedIn headshots and corporate team photography in Lagos. Photography packages from ₦50,000.',
+    'Book professional headshots, executive portraits and corporate team photography in Lagos, Nigeria. Photography packages from ₦50,000.',
   alternates: {
     canonical: pageUrl,
   },
   openGraph: {
     title:
-      'Executive Portrait & Corporate Headshot Photographer in Lagos | Muiz Thomas',
+      'Professional Headshot Photographer in Lagos | Muiz Thomas',
     description:
-      'Professional headshots and executive portrait photography for founders, business leaders, professionals and corporate teams in Lagos, Nigeria.',
+      'Book professional headshots, executive portraits and corporate team photography in Lagos, Nigeria. Photography packages from ₦50,000.',
     url: pageUrl,
     type: 'website',
     images: [
       {
         url: '/images/photography/mjighero.png',
-        alt: 'Muiz Thomas, executive portrait photographer in Lagos',
+        alt: 'Muiz Thomas, professional headshot photographer in Lagos',
       },
     ],
   },
 };
+
 
 const portraitGallery = [
   [
@@ -303,7 +304,7 @@ const questions: [string, string, string?, string?][] = [
 export default function ExecutivePortraitsPage() {
 
   const absoluteUrl =
-    'https://www.muizthomas.com/photography/executive-portraits';
+    'https://www.muizthomas.com/photography/professional-headshots';
 
   const schema = {
     '@context': 'https://schema.org',
@@ -313,7 +314,7 @@ export default function ExecutivePortraitsPage() {
         '@type': 'Service',
         '@id': absoluteUrl + '#service',
 
-        name: 'Executive Portrait and Corporate Headshot Photography in Lagos',
+        name: 'Professional Headshot and Corporate Portrait Photography in Lagos',
 
         url: absoluteUrl,
 
@@ -346,7 +347,7 @@ export default function ExecutivePortraitsPage() {
 
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
-          name: 'Executive Portrait Photography Packages',
+          name: 'Professional Headshot and Portrait Photography Packages',
 
           itemListElement: packages.map((item) => ({
             '@type': 'Offer',
@@ -403,7 +404,7 @@ export default function ExecutivePortraitsPage() {
           {
             '@type': 'ListItem',
             position: 3,
-            name: 'Executive Portraits',
+            name: 'Professional Headshots',
             item: absoluteUrl,
           },
         ],

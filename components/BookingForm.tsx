@@ -72,7 +72,7 @@ const services = [
 ];
 
 function getFormConfig(pathname: string, service?: string) {
-  if (pathname.startsWith('/photography/executive-portraits')) {
+  if (pathname.startsWith('/photography/professional-headshots')) {
     return {
       id: 'headshot_enquiry',
       event: 'headshot_enquiry_submit',

@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/photography',
     '/photography/fashion-editorial',
     '/photography/product-photography',
-    '/photography/executive-portraits',
+    '/photography/professional-headshots',
     ...series.map((s) => `/work/${s.slug}`),
     ...getPosts().map((p) => `/journal/${p.slug}`),
   ];

@@ -9,7 +9,7 @@ const description = 'Book Muiz Thomas, a freelance photographer in Lagos, for fa
 const url = new URL('/photography', siteUrl).href;
 const product = '/photography/product-photography';
 const fashion = '/photography/fashion-editorial';
-const portraits = '/photography/executive-portraits';
+const portraits = '/photography/professional-headshots';
 
 export const metadata: Metadata = {
   title: { absolute: title },
