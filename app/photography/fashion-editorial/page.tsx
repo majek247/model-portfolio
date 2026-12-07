@@ -109,32 +109,32 @@ const process = [
     number: '01',
     title: 'The creative brief',
     description:
-      'We discuss your collection, the number of looks, campaign objectives and where the images will appear. Share your brand guidelines and any visual references you have.',
-    image: '/images/photography/process/brief.webp',
+      'Tell me about your collection, how many looks you have in mind and where you plan to use the images. Feel free to share any references you love.',
+    image: '/images/photography/fashion-editorial/process/brief.png',
     alt: 'Fashion photography brief and campaign planning',
   },
   {
     number: '02',
     title: 'Creative direction',
     description:
-      'I develop the moodboard and shot list based on your collection. We agree on casting, styling, lighting and location requirements before the shoot.',
-    image: '/images/photography/process/direction.webp',
+      'We’ll explore a few creative ideas together and settle on the models, styling and locations that best complement your collection.',
+    image: '/images/photography/professional-headshots/process/direction.png',
     alt: 'Fashion editorial moodboard and styling references',
   },
   {
     number: '03',
     title: 'Shoot day',
     description:
-      'I direct the models, lighting and compositions, paying attention to garment fit, fabric details and movement. We review the photographs as we work through each look.',
-    image: '/images/photography/process/shoot.webp',
+      'We’ll work through the collection one look at a time, reviewing photographs as we go and making adjustments whenever something needs a little more attention.',
+    image: '/images/photography/professional-headshots/process/shoot.png',
     alt: 'Muiz Thomas directing a fashion photography shoot',
   },
   {
     number: '04',
     title: 'Final images',
     description:
-      'We select the strongest photographs from the shoot. I refine skin tones, garment colours and image details before delivering the files in your required formats.',
-    image: '/images/photography/process/editing.webp',
+      'Once you’ve made your selection, I’ll edit each photograph, keeping the colours, textures and details as true to your collection as possible.',
+    image: '/images/photography/fashion-editorial/process/editing.png',
     alt: 'Fashion editorial photography retouching and image selection',
   },
 ];
@@ -142,7 +142,7 @@ const process = [
 const questions: [string, string, string?, string?][] = [
   [
     'What should I look for when hiring a fashion photographer in Lagos?',
-    'Start with their portfolio. Look at how they photograph different fabrics, direct models and capture the details of an outfit. Ask whether they can help develop your creative concept or work with an existing one. Before booking, confirm the shoot duration, number of edited images, turnaround time and what the price covers.',
+    'I’d start by looking through their portfolio. Can you picture your collection being photographed in a similar way? Pay attention to how they capture the clothes, the styling and the models. It’s also worth having a conversation about your ideas, what’s included in their fee and how soon you’ll receive the finished photographs.',
   ],
   [
     'How much does a fashion photographer in Lagos charge?',
@@ -442,14 +442,11 @@ hasOfferCatalog: {
     </p>
 
     <h2 id="fe-investment-title">
-      Fashion photography packages.
+      Fashion Photography Packages.
     </h2>
 
     <p className="fe-investment-description">
-      Choose a package based on the size of your collection,
-      shoot duration and creative requirements. Each package
-      includes photography, professional retouching and
-      high-resolution digital delivery.
+ Whether you're shooting a few pieces or launching an entire collection, there's a package to suit the scale of your shoot.
     </p>
 
   </div>
