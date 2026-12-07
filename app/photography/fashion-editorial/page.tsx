@@ -762,7 +762,7 @@ hasOfferCatalog: {
 
 </section>
 
-<Enquiry service="Photography" />
+<Enquiry service="Fashion & Editorial Photography" />
 
     </main>
   );

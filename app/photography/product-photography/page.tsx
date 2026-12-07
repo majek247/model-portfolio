@@ -806,7 +806,7 @@ export default function ProductPhotographyPage() {
 
 </section>
 
-<Enquiry service="Photography" />
+<Enquiry service="Product Photography" />
 
     </main>
   );

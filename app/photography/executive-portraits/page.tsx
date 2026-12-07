@@ -33,26 +33,142 @@ export const metadata: Metadata = {
   },
 };
 
-const portraitServices = [
-  {
-    number: '01',
-    title: 'Professional headshots',
-    description:
-      'Individual portraits for LinkedIn, professional biographies, company profiles and speaking engagements.',
-  },
-  {
-    number: '02',
-    title: 'Executive portraits',
-    description:
-      'A wider selection of portraits for founders and business leaders who need images for press features, personal websites and brand communications.',
-  },
-  {
-    number: '03',
-    title: 'Corporate team photography',
-    description:
-      'Consistent individual headshots for leadership teams and employees, photographed at your office or an agreed studio.',
-  },
+const portraitGallery = [
+  [
+    {
+      "src": "/images/photography/executive-portraits/portrait-01.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    },
+    {
+      "src": "/images/photography/executive-portraits/portrait-03.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    },
+    {
+      "src": "/images/photography/executive-portraits/landscape-01.webp",
+      "alt": "Corporate team photography concept",
+      "width": 2400,
+      "height": 1351,
+      "landscape": true,
+      "ratio": 1.776462
+    }
+  ],
+  [
+    {
+      "src": "/images/photography/executive-portraits/landscape-02.webp",
+      "alt": "Corporate team photography concept",
+      "width": 2400,
+      "height": 1351,
+      "landscape": true,
+      "ratio": 1.776462
+    },
+    {
+      "src": "/images/photography/executive-portraits/portrait-04.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    },
+    {
+      "src": "/images/photography/executive-portraits/portrait-05.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    }
+  ],
+  [
+    {
+      "src": "/images/photography/executive-portraits/landscape-03.webp",
+      "alt": "Corporate team photography concept",
+      "width": 2400,
+      "height": 1351,
+      "landscape": true,
+      "ratio": 1.776462
+    }
+  ],
+  [
+    {
+      "src": "/images/photography/executive-portraits/portrait-06.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    },
+    {
+      "src": "/images/photography/executive-portraits/portrait-07.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    },
+    {
+      "src": "/images/photography/executive-portraits/landscape-04.webp",
+      "alt": "Corporate team photography concept",
+      "width": 2400,
+      "height": 1351,
+      "landscape": true,
+      "ratio": 1.776462
+    }
+  ],
+  [
+    {
+      "src": "/images/photography/executive-portraits/landscape-05.webp",
+      "alt": "Corporate team photography concept",
+      "width": 2400,
+      "height": 1351,
+      "landscape": true,
+      "ratio": 1.776462
+    },
+    {
+      "src": "/images/photography/executive-portraits/portrait-08.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    },
+    {
+      "src": "/images/photography/executive-portraits/portrait-09.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    }
+  ],
+  [
+    {
+      "src": "/images/photography/executive-portraits/portrait-10.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    },
+    {
+      "src": "/images/photography/executive-portraits/portrait-02.webp",
+      "alt": "Executive portrait photography concept",
+      "width": 1440,
+      "height": 1800,
+      "landscape": false,
+      "ratio": 0.8
+    }
+  ]
 ];
+
+
 
 
 const packages = [
@@ -146,69 +262,42 @@ const process = [
 ];
 
 
-
 const questions: [string, string, string?, string?][] = [
   [
-    'What should I look for when hiring an executive portrait photographer in Lagos?',
-    'Look at how the photographer handles lighting, skin tones and expressions. You want portraits that feel natural and still look professional. Ask whether they provide posing guidance, how many finished photographs you’ll receive and whether they can deliver consistent results across multiple people if you’re booking for a team.',
+    'How much does professional headshot photography cost in Lagos?',
+    'My professional headshot photography package starts at ₦50,000. This includes a 45-minute session, up to two outfits, posing guidance and three professionally retouched photographs. If you need more images, additional outfits or different lighting setups, my executive branding package costs ₦100,000. Studio hire and makeup are quoted separately.',
   ],
   [
-    'How much does a professional headshot cost in Lagos?',
-    'My professional headshot sessions start at ₦50,000 for three retouched portraits. Executive branding sessions cost ₦100,000 for six portraits, while corporate team photography starts at ₦250,000 for up to ten people. Studio rental, makeup, styling and applicable travel expenses are quoted separately.',
+    'Which photography package should I book for LinkedIn and personal branding?',
+    'If you simply need an updated LinkedIn profile photo, I recommend my ₦50,000 professional headshot package. If you need a wider selection of images for your personal website, social media, speaking engagements or press features, the ₦100,000 executive branding package gives us more time, outfits and creative flexibility.',
   ],
   [
     'What is the difference between a professional headshot and an executive portrait?',
-    'A headshot usually focuses on your face and shoulders, making it ideal for LinkedIn and company profiles. Executive portraits give us more room to work with different outfits, backgrounds and compositions. They are particularly useful for founder profiles, press interviews, personal websites and speaking engagements.',
+    'A professional headshot typically focuses on your face and shoulders, making it suitable for LinkedIn, company profiles and professional biographies. Executive portraits offer more variety in composition, wardrobe, expressions and backgrounds. They work particularly well for personal branding, magazine features, company announcements and other business communications.',
   ],
   [
-    'Can you take professional LinkedIn headshots in Lagos?',
-    'Yes. I can photograph you in a studio, at your office or another suitable location. We’ll work on your posture, expression and wardrobe to create a headshot that feels approachable and professional. I can also prepare a version cropped specifically for your LinkedIn profile.',
+    'Can I book a professional headshot session for just one person?',
+    'Yes. My professional headshot and executive branding packages are designed for individual clients. Whether you are a job seeker, entrepreneur, consultant or business executive, you can book a session specifically for yourself. I will help you plan your outfits, guide your poses and select your preferred photographs.',
   ],
   [
-    'Can you photograph our employees at our company office?',
-    'Yes. Send me your office location, headcount and a photograph of the space available for the shoot. I’ll work out whether it can accommodate the lighting and backdrop required. We can schedule individual time slots so employees spend as little time away from their work as possible.',
+    'Where in Lagos can I have my professional headshots taken?',
+    'Your professional headshot session can take place at your office, an agreed photography studio or another suitable location in Lagos. If you have a particular setting in mind, we can discuss whether it works for your shoot. I can also help arrange a studio based on your budget.',
   ],
   [
-    'How much does corporate team headshot photography cost in Lagos?',
-    'My corporate photography package starts at ₦250,000 for up to ten people, with two retouched portraits per person and up to four hours of photography. For larger teams or companies with multiple office locations, I provide a separate quote based on headcount, scheduling and production requirements.',
+    'Can you bring your photography equipment and lighting to our office?',
+    'Yes. I can bring my camera equipment, lighting and photography setup to your office. Before the shoot, we will discuss the available space, number of employees and preferred background. We can also arrange individual photography slots around your working hours to minimise disruption to your team.',
   ],
   [
-    'Can you match our existing corporate headshot style?',
-    'Yes. Send me examples of your existing team portraits or brand guidelines before the shoot. I’ll use them to plan the background, lighting, framing and editing. This is particularly useful when photographing new employees who need their portraits to match those already on your company website.',
+    'How much does it cost to photograph an entire corporate team?',
+    'My corporate team photography package starts at ₦250,000 for up to ten employees. This includes four hours of photography, an on-site setup, consistent lighting and two professionally retouched portraits per person. For larger teams, I provide a custom quote based on the headcount, location and photography requirements.',
   ],
   [
-    'What should I wear for an executive portrait session?',
-    'Wear something that reflects how you want to present yourself professionally. Solid colours, well-fitted clothing and simple accessories generally photograph well. I recommend avoiding distracting patterns and bringing an alternative outfit if your package allows it. We can discuss wardrobe choices before your session.',
-  ],
-  [
-    'What if I am not comfortable in front of the camera?',
-    'You don’t need any modelling experience. I’ll guide you through where to look, how to position your shoulders and what to do with your hands. We’ll review a few photographs during the session and make adjustments together until we find expressions and poses that feel natural to you.',
-  ],
-  [
-    'Do you provide makeup and styling for executive portraits?',
-    'Makeup and styling are not included in my standard photography packages. If you would like professional grooming, makeup or wardrobe assistance, I can help arrange it separately. You’re also welcome to bring your own stylist or makeup artist to the session.',
-  ],
-  [
-    'How long does a professional headshot session take?',
-    'My individual headshot sessions last up to 45 minutes. Executive branding sessions allow up to two hours for additional outfits, lighting setups and different compositions. Corporate team sessions are scheduled around the number of people being photographed, with individual time slots agreed beforehand.',
-  ],
-  [
-    'Will you retouch my headshots without making them look artificial?',
-    'Yes. My approach is to keep your skin texture and natural features while correcting temporary blemishes, distracting marks and uneven lighting. I also check clothing, backgrounds and colour consistency. The aim is for you to look like yourself, photographed under good lighting.',
-  ],
-  [
-    'How long does it take to receive my executive portraits?',
-    'Individual headshots are delivered within three to five working days. Executive branding sessions take five to seven working days, and corporate team portraits take seven to ten. If you need photographs for an upcoming conference, press feature or company announcement, let me know before booking.',
-  ],
-  [
-    'Can I use my portraits for company websites, press releases and LinkedIn?',
-    'Yes. Tell me where you plan to use the photographs when booking so I can prepare suitable compositions and file formats. Standard professional uses can be agreed in your quote. If the images are intended for paid advertising or wider commercial campaigns, we can discuss the additional usage requirements beforehand.',
-  ],
-  [
-    'Are you available for executive portrait photography outside Lagos?',
-    'Yes. I’m based in Lagos and available for individual and corporate photography assignments across Nigeria and internationally. For shoots outside Lagos, send me your location, preferred dates and headcount. I’ll prepare a quote covering the session and any additional travel or accommodation expenses.',
+    'Are you available for corporate photography assignments outside Lagos and Nigeria?',
+    'Yes. I am based in Lagos and available for corporate photography assignments across Nigeria and internationally. For projects outside Lagos, we can discuss your preferred dates, location, team size and photography requirements remotely. Any additional travel, accommodation and equipment transportation costs will be included in your quote.',
   ],
 ];
+
+
 
 
 export default function ExecutivePortraitsPage() {
@@ -357,9 +446,9 @@ export default function ExecutivePortraitsPage() {
     </p>
 
     <h1 id="fe-hero-title">
-      Executive portrait
+   Professional Headshot
       <br />
-      photographer
+      Photographer
       <br />
       <em>in Lagos.</em>
     </h1>
@@ -371,14 +460,19 @@ export default function ExecutivePortraitsPage() {
       for use on LinkedIn, company websites and press features.
     </p>
 
-    <div className="fe-hero-actions">
+<div className="fe-hero-actions">
 
-      <a className="fe-hero-btn" href="#booking">
-        Book a portrait session
-        <span aria-hidden="true">↗</span>
-      </a>
+  <a className="fe-hero-btn" href="#booking">
+    Book a portrait session
+    <span aria-hidden="true">↗</span>
+  </a>
 
-    </div>
+  <a className="fe-hero-btn fe-hero-btn-secondary" href="#services">
+    View packages
+    <span aria-hidden="true">↓</span>
+  </a>
+
+</div>
 
     <p className="fe-label fe-location">
       Lagos, Nigeria · Available worldwide
@@ -398,42 +492,72 @@ export default function ExecutivePortraitsPage() {
   <div className="fe-section-heading">
 
     <p className="eyebrow">
-      01 / Portrait photography services
+      01 / Featured work
     </p>
 
     <h2
       id="fe-work-title"
       className="fe-section-title"
     >
-      Professional portraits for you and your team.
+Professional Headshot & Portrait Portfolio.
     </h2>
 
- <p className="fe-section-description">
-  Common questions about professional headshots,
-  executive portraits and corporate team photography
-  in Lagos.
-</p>
+    <p className="fe-section-description">
+From professional headshots to personal branding and corporate team photography, I help you create a professional image that feels authentic to you.
+   
+    </p>
 
   </div>
 
-  <div className="fe-portrait-grid">
+  <div className="ep-portfolio-grid">
 
-    {portraitServices.map((item) => (
+    {portraitGallery.map((row, rowIndex) => (
 
-      <article
-        className="fe-portrait-service"
-        key={item.number}
+      <div
+        className="ep-editorial-row"
+        key={rowIndex}
       >
 
-        <p className="eyebrow">
-          {item.number}
-        </p>
+        {row.map((item) => (
 
-        <h3>{item.title}</h3>
+          <a
+            key={item.src}
+            href={item.src}
+            className={`ep-portfolio-image ${
+              item.landscape
+                ? 'ep-landscape'
+                : 'ep-portrait'
+            }`}
+            style={{
+              flexGrow: item.ratio,
+            }}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
 
-        <p>{item.description}</p>
+            <Image
+              src={item.src}
+              alt={item.alt}
+              width={item.width}
+              height={item.height}
+              sizes={
+                row.length === 1
+                  ? '100vw'
+                  : item.landscape
+                    ? '(max-width: 700px) 100vw, 50vw'
+                    : row.length === 2
+                      ? '50vw'
+                      : '(max-width: 700px) 50vw, 25vw'
+              }
+              quality={90}
+              loading="lazy"
+            />
 
-      </article>
+          </a>
+
+        ))}
+
+      </div>
 
     ))}
 
@@ -456,14 +580,12 @@ export default function ExecutivePortraitsPage() {
     </p>
 
 <h2 id="fe-investment-title">
-  Executive portrait packages.
+Professional Headshot & Portrait Packages.
 </h2>
 
  <p className="fe-investment-description">
-  Photography packages for individual professionals,
-  business leaders and corporate teams. Each session
-  includes posing guidance, professional retouching
-  and high-resolution digital delivery.
+  Whether you need a new LinkedIn headshot or portraits for your entire team, choose a package that suits your photography needs.
+
 </p>
 
   </div>
@@ -640,10 +762,8 @@ export default function ExecutivePortraitsPage() {
       </span>
 
       <blockquote>
-        What I appreciated about working with Muiz was how
-        efficient everything was. He came prepared, knew
-        exactly what shots we needed and kept things moving
-        throughout the session.
+Working with Muiz was really easy. He had everything planned before we started, gave clear directions throughout the shoot and made sure we got all the shots we needed without wasting time.
+    
       </blockquote>
 
       <figcaption className="fe-process-author">
@@ -748,8 +868,7 @@ export default function ExecutivePortraitsPage() {
     </h2>
 
     <p className="fe-section-description">
-      Everything you need to know about commissioning
-      a fashion or editorial photography shoot in Lagos.
+  Everything you need to know about booking professional headshots, executive portraits and corporate team photography in Lagos.
     </p>
 
   </div>
@@ -783,7 +902,7 @@ export default function ExecutivePortraitsPage() {
 
 </section>
 
-<Enquiry service="Photography" />
+<Enquiry service="Professional Headshots" />
 
     </main>
   );
@@ -1733,6 +1852,53 @@ body:has(.fe-page) .fe-page .hero.fe-hero{
   color:#101010;
 }
 
+/* secondary hero cta */
+
+.fe-page .fe-hero-btn-secondary{
+  background:transparent;
+  border:1px solid rgba(242,238,227,.45);
+  color:var(--fe-paper);
+  transition:
+    background .25s ease,
+    border-color .25s ease,
+    color .25s ease;
+}
+
+.fe-page .fe-hero-btn-secondary:hover{
+  background:rgba(242,238,227,.08);
+  border-color:var(--fe-paper);
+  color:var(--fe-paper);
+}
+
+/* smooth scrolling */
+
+@media(prefers-reduced-motion:no-preference){
+  html:has(.fe-page #services){
+    scroll-behavior:smooth;
+  }
+}
+
+.fe-page #services{
+  scroll-margin-top:100px;
+}
+
+/* mobile cta alignment */
+
+@media(max-width:480px){
+
+  .fe-page .fe-hero-actions{
+    gap:10px;
+  }
+
+  .fe-page .fe-hero-btn{
+    padding:13px 15px;
+    gap:12px;
+    font-size:12px;
+    min-height:48px;
+  }
+
+} 
+
 /* Location */
 
 .fe-page .fe-location{
@@ -1865,7 +2031,7 @@ body:has(.fe-page) .fe-page .hero.fe-hero{
 }
 
 .fe-page .fe-investment-description{
-  max-width:680px;
+  max-width:700px;
   margin:0;
 
   font-size:clamp(14px,1.05vw,17px);
@@ -2158,7 +2324,7 @@ body:has(.fe-page) .fe-page .hero.fe-hero{
 }
 
 .fe-page .fe-investment-note-copy{
-  max-width:800px;
+  max-width:900px;
 }
 
 .fe-page .fe-investment-note h3{
@@ -2541,6 +2707,120 @@ body:has(.fe-page) .fe-page .hero.fe-hero{
 
 }
   
+
+
+/* =========================================
+   Executive portraits — portfolio gallery
+========================================= */
+
+.fe-page .ep-portfolio-grid{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  width:100%;
+  margin:35px 0 0;
+  padding:0;
+}
+
+/* Editorial image rows */
+
+.fe-page .ep-editorial-row{
+  display:flex;
+  align-items:flex-start;
+  gap:8px;
+  width:100%;
+  min-width:0;
+}
+
+/* Individual image cards */
+
+.fe-page .ep-portfolio-image{
+  position:relative;
+  display:block;
+  flex-basis:0;
+  flex-shrink:1;
+  min-width:0;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+  border:0;
+  border-radius:0;
+  background:#101010;
+  text-decoration:none;
+}
+
+/* Preserve every image's original proportions */
+
+.fe-page .ep-portfolio-image img{
+  position:relative;
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  aspect-ratio:auto;
+  object-fit:contain;
+  object-position:center;
+  border-radius:0;
+  transition:opacity .25s ease;
+}
+
+/* Subtle hover interaction */
+
+.fe-page .ep-portfolio-image:hover img{
+  opacity:.88;
+}
+
+.fe-page .ep-portfolio-image:focus-visible{
+  outline:2px solid #b2a48e;
+  outline-offset:3px;
+}
+
+/* Tablet */
+
+@media(max-width:1000px){
+
+  .fe-page .ep-portfolio-grid,
+  .fe-page .ep-editorial-row{
+    gap:6px;
+  }
+
+}
+
+/* Mobile */
+
+@media(max-width:700px){
+
+  .fe-page .ep-portfolio-grid{
+    gap:6px;
+    margin-top:25px;
+  }
+
+  .fe-page .ep-editorial-row{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:6px;
+  }
+
+  .fe-page .ep-portfolio-image{
+    width:100%;
+  }
+
+  .fe-page .ep-landscape{
+    grid-column:1/-1;
+  }
+
+}
+
+/* Reduced motion */
+
+@media(prefers-reduced-motion:reduce){
+
+  .fe-page .ep-portfolio-image img{
+    transition:none;
+  }
+
+}
+
 `;
 
 

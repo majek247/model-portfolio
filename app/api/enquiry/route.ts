@@ -61,7 +61,13 @@ export async function POST(request: Request) {
     'location',
     'budget',
     'usage',
+    'service',
+    'form_id',
   ] as const;
+
+  // Keep compatibility with previously loaded forms.
+  data.service = data.service || 'General enquiry';
+  data.form_id = data.form_id || 'legacy_enquiry';
 
   const values: Record<string, string> = {};
 
@@ -133,6 +139,8 @@ export async function POST(request: Request) {
     try {
       const text = [
         '*New MUIZ enquiry*',
+        `*Service:* ${slackEscape(values.service)}`,
+        `*Form:* ${slackEscape(values.form_id)}`,
         `*Name:* ${slackEscape(values.name)}`,
         `*Email:* ${slackEscape(values.email)}`,
         `*Location:* ${slackEscape(values.location)}`,
@@ -166,5 +174,5 @@ export async function POST(request: Request) {
     );
   }
 
-  return NextResponse.json({ ok: true });
+  return NextResponse.json({ ok: true, delivered: true });
 }
