@@ -232,32 +232,32 @@ const process = [
     number: '01',
     title: 'The brief',
     description:
-      'We discuss where your portraits will appear, the look you want and who needs to be photographed. For team sessions, we agree on the headcount and schedule.',
-    image: '/images/photography/process/brief.webp',
+      'We’ll start with a conversation about what you need the portraits for, how you’d like to come across and any references you have in mind.',
+    image: '/images/photography/professional-headshots/process/brief.png',
     alt: 'Planning a professional executive portrait session',
   },
   {
     number: '02',
     title: 'Shoot preparation',
     description:
-      'I help you choose suitable outfits, backgrounds and lighting. For office shoots, we identify a space where I can set up without disrupting your team.',
-    image: '/images/photography/process/direction.webp',
+      'You can send me a few outfit options beforehand. I’ll advise on colours, styling and backgrounds, and take care of the lighting and setup before we start.',
+    image: '/images/photography/professional-headshots/process/direction.png',
     alt: 'Planning wardrobe and visual direction for executive portraits',
   },
   {
     number: '03',
     title: 'The portrait session',
     description:
-      'I guide you through posture, expressions and posing throughout the session. We review photographs as we go so you can see what works and feel comfortable on camera.',
-    image: '/images/photography/process/shoot.webp',
+      'I’ll guide you through everything, from where to put your hands to small adjustments in your posture and expression.',
+    image: '/images/photography/professional-headshots/process/shoot.png',
     alt: 'Photographer directing a professional portrait session',
   },
   {
     number: '04',
     title: 'Final portraits',
     description:
-      'We s elect your preferred photographs. I refine skin tones, lighting and minor distractions while keeping your appearance natural, then deliver the files for your intended use.',
-    image:'/images/photography/process/editing.webp',
+      'You’ll have time to look through the photographs and choose the ones you love. I’ll take care of the editing and send them over.',
+    image:'/images/photography/professional-headshots/process/editing.png',
     alt: 'Professional portrait editing and natural skin retouching',
   },
 ];
