@@ -1,6 +1,7 @@
+import MuizProductPortfolio from '@/components/MuizProductPortfolio';
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Photo from '@/components/Photo';
+
 import { Enquiry } from '@/components/CreativeSections';
 
 
@@ -123,110 +124,81 @@ const process = [
     number: '01',
     title: 'The product brief',
     description:
-      'We discuss your products, target customers and where the photographs will appear. Share your product list, brand guidelines and any images you like.',
-    image: '/images/photography/process/brief.webp',
+      'Are you launching a new product, refreshing your website or planning a campaign? Tell me what you’re working on, which products you need photographed and where the images will be used.',
+    image: '/images/photography/process/muizproductbrief.png',
     alt: 'Product photography brief and campaign planning',
   },
   {
     number: '02',
     title: 'Creative direction',
     description:
-      'I develop the moodboard and shot list. We agree on the backgrounds, props, lighting and compositions needed to present your products before the shoot.',
-    image: '/images/photography/process/direction.webp',
+      'I’ll pull together some visual references, ideas for styling and a list of shots. We can go through these together, make changes and agree on what we’re shooting before the day.',
+    image: '/images/photography/professional-headshots/process/direction.png',
     alt: 'Product photography moodboard and creative references',
   },
   {
     number: '03',
     title: 'Shoot day',
     description:
-      'I arrange the products, set up the lighting and work through the shot list. I pay particular attention to packaging, textures, reflections and product details.',
-    image: '/images/photography/process/shoot.webp',
+      'I set up the lighting, style the products and work through our shot list. I’ll also try different angles and compositions where there’s room to experiment.',
+    image: '/images/photography/professional-headshots/process/shoot.png',
     alt: 'Muiz Thomas working on photography lighting and camera setup',
   },
   {
     number: '04',
     title: 'Final images',
     description:
-      'We select the strongest photographs. I refine colours, remove distracting marks and clean up product details before delivering the images in your required formats.',
-    image: '/images/photography/process/editing.webp',
+      'After the shoot, I’ll send over the photographs for review. We agree on the final selection, I take care of the editing, and your team gets the finished files ready to use.',
+    image: '/images/photography/process/muizfinalproductshot.png',
     alt: 'Photography editing and professional image retouching',
   },
 ];
 
 
+
+
 const questions: [string, string, string?, string?][] = [
   [
     'What should I look for when hiring a product photographer in Lagos?',
-    'Start with their portfolio and look at how they handle different materials, packaging, colours and textures. Ask whether they can produce both clean product shots and creative campaign imagery. Before booking, confirm how many finished images you’ll receive, what retouching is included and whether the quote covers props, studio hire and commercial usage.',
+    'Look at their previous work, especially with products similar to yours. Can they work with your brand guidelines? Can they develop creative ideas if your team needs help with that? Before you book, also ask about their turnaround time, how many edited images you’ll get and what’s included in the price.',
   ],
   [
     'How much does a product photographer in Lagos charge?',
-    'My product photography packages start at ₦85,000 for six retouched images, ₦180,000 for ten images and ₦320,000 for fifteen images. The right package depends on your product range and the complexity of the shoot. Studio hire, specialist props, models and other external production expenses are quoted separately.',
+    'I charge ₦85,000 for six edited images, ₦180,000 for ten and ₦320,000 for fifteen. How much your shoot costs will depend on the number of products and the kind of images you need. If we need to hire a studio, bring in models or source special props, I’ll include those costs separately in your quote.',
   ],
   [
     'What types of products do you photograph?',
-    'I photograph skincare products, cosmetics, food and beverages, footwear, fashion accessories and other consumer goods. I can create clean photographs for your online store, styled product shots for social media or more conceptual imagery for an advertising campaign. Share your product range so we can discuss the approach that suits it.',
-  ],
-  [
-    'Do you offer e-commerce product photography in Lagos?',
-    'Yes. I can photograph your products against plain or neutral backgrounds, with consistent lighting and framing across your range. We can plan front-facing shots, alternative angles and close-ups of important details. If you sell through Shopify, WooCommerce or another online store, let me know your image specifications before the shoot.',
-  ],
-  [
-    'What is the difference between e-commerce and creative product photography?',
-    'E-commerce photography helps customers see exactly what they’re buying, so the focus is on accurate colours, clear details and consistent backgrounds. Creative product photography gives us more room to experiment with props, lighting, textures and compositions. Most brands benefit from having both types of images for their website and marketing campaigns.',
+    'I work with skincare, beauty, food and drink, footwear, fashion accessories and other consumer brands. Whether you need simple product shots for your online store or something more creative for your next campaign, we can plan the shoot around what your marketing team needs.',
   ],
   [
     'Can I send my products to you without attending the shoot?',
-    'Yes. Send me your product list and brief first so we can agree on what needs to be photographed. We’ll arrange a suitable delivery address, confirm when the products are needed and discuss how they’ll be returned. You can review the creative direction and selected photographs remotely throughout the project.',
+    'Yes. You don’t need to be there on the day. We can go through the brief and agree on the creative direction remotely before you send the products over. I’ll share the photographs with your team for review and arrange to have your products returned after the shoot.',
   ],
   [
     'How many products can you photograph in one session?',
-    'My two-hour package covers up to three products, the four-hour package covers four, and the full-day package covers six. The exact number depends on the size of the products, lighting requirements and complexity of each setup. For larger catalogues, I can prepare a custom quote based on your product list.',
+    'I can photograph up to three products in a two-hour session, four in a half-day session and six in a full-day session. Some products take longer to style and photograph than others. If you have a larger range or an entire catalogue to shoot, send me your product list and I’ll put together a quote.',
   ],
   [
     'Can you help develop a creative concept for my product campaign?',
-    'Yes. You can come to me with a product, a campaign objective or a few reference images. I’ll help develop a visual concept, put together a moodboard and plan the shots. We’ll agree on the backgrounds, props and overall direction before committing to the production costs.',
+    'Yes. You don’t need to have the whole campaign figured out before getting in touch. Tell me about your product, what you’re launching and what you want the campaign to achieve. I can develop a few visual ideas, put together a moodboard and work through them with your marketing team.',
   ],
   [
     'Do you provide props and backgrounds for product photography?',
-    'We’ll agree on the backgrounds and props during the planning stage. You can provide any brand-specific items you want included, or I can help source them. Specialist props, custom-built sets, ingredients and other items that need to be purchased specifically for your shoot will be quoted separately.',
+    'I can help source the props and backgrounds we need for the shoot. If your team has branded materials, packaging or specific items you’d like featured, you can send those along with the products. Anything we need to buy or have made specifically for your campaign will be factored into the quote.',
   ],
   [
     'Do I need to hire a studio for my product photography shoot?',
-    'That depends on the products and the images you need. Some products can be photographed with a relatively simple tabletop setup, while others require a larger studio or custom set. You can arrange your own location, or I can help find a suitable studio. Rental costs are charged separately.',
+    'Not necessarily. Smaller products and simple setups don’t always need a large studio. If we’re working with models, building a set or shooting a larger collection, hiring one might make more sense. I can recommend a studio in Lagos, or we can use a space your team already has. Studio hire is charged separately.',
   ],
   [
     'What do I need to prepare before a product photography shoot?',
-    'Send me your product list, photographs of the packaging, brand guidelines and any reference images you have. Let me know where the photographs will be used and when you need them. Make sure the products you send are clean, undamaged and in the same condition you want customers to see.',
-  ],
-  [
-    'Do you offer food and beverage photography in Lagos?',
-    'Yes. I can create photographs for packaged food, snacks, beverages and other food products. Depending on the brief, we can focus on packaging, ingredients, texture or how the product is consumed. If the shoot requires prepared dishes or specialist food styling, we’ll discuss those requirements and costs beforehand.',
-  ],
-  [
-    'Do you photograph skincare and beauty products?',
-    'Yes. I can create skincare product photographs that focus on packaging, ingredients, cream textures and product application. We can keep the setup simple for an online store or develop more creative imagery for a campaign. If models, specialist props or additional styling are required, those costs are agreed separately.',
-  ],
-  [
-    'How long does it take to receive the final product photographs?',
-    'For the Product Essentials package, I aim to deliver within five to seven working days. Creative product shoots take around seven working days, and larger campaign shoots take around ten. If you have a product launch or advertising deadline, let me know before booking so we can plan accordingly.',
-  ],
-  [
-    'Can I use my product photographs for paid advertising and commercial campaigns?',
-    'Yes. Tell me where you intend to use the photographs, whether that’s your online store, social media, packaging, paid advertising or billboards. We’ll agree on the usage terms when preparing your quote. Extended advertising or licensing requirements may affect the final cost, depending on the scope of your campaign.',
-  ],
-  [
-    'Do you deliver product images in different sizes and formats?',
-    'Yes. I can prepare high-resolution photographs for print and smaller, optimised versions for websites and online stores. If your marketing team needs square, portrait or landscape crops, share those specifications before the shoot. That way, I can leave enough space in each composition for cropping, text and other design elements.',
+    'A product list, your brand guidelines and a few examples of images you like are a good starting point. Let me know if your team has a launch date or needs images in specific dimensions. I’d also recommend sending spare products where possible, especially if we’ll be opening packaging or photographing the contents.',
   ],
   [
     'Can you photograph products from brands based outside Lagos?',
-    'Yes. If you’re based outside Lagos, we can handle the creative brief and planning remotely before you send your products. I’m also available to travel for larger photography assignments across Nigeria and internationally. We’ll agree on product delivery, returns or travel arrangements when preparing your project quote.',
+    'Yes. We can plan the shoot remotely, and you can arrange to have your products sent to me in Lagos. I’m also available to travel across Nigeria and internationally for campaigns that need to be shot on location. Any delivery, travel and accommodation costs will be agreed before we book the shoot.',
   ],
 ];
-
-
-
 
 export default function ProductPhotographyPage() {
 
@@ -380,7 +352,7 @@ export default function ProductPhotographyPage() {
     <h1 id="fe-hero-title">
       Product
       <br />
-      photographer
+      Photographer
       <br />
       <em>in Lagos.</em>
     </h1>
@@ -399,6 +371,11 @@ export default function ProductPhotographyPage() {
         <span aria-hidden="true">↗</span>
       </a>
 
+      <a className="fe-hero-btn fe-hero-btn-secondary" href="#services">
+        View packages
+        <span aria-hidden="true">↓</span>
+      </a>
+
     </div>
 
     <p className="fe-label fe-location">
@@ -412,58 +389,7 @@ export default function ProductPhotographyPage() {
 
       {/* Selected work */}
 
-      <section id="work" className="fe-wrap fe-work">
-<div className="fe-section-heading">
-
-  <p className="eyebrow">
-    01 / Selected work
-  </p>
-
-<h2 className="fe-section-title">
-  Product photography portfolio.
-</h2>
-
-<p className="fe-section-description">
-  Common questions about product photography,
-  e-commerce shoots and commercial product campaigns
-  in Lagos.
-</p>
-
-</div>
-
-        <div className="work-grid fe-project-grid">
-
-          {projects.map((item, index) => (
-            <a
-              href={`${pageUrl}/${item.slug}`}
-              key={item.slug}
-              className={`work-card ${index < 2 ? 'feature' : ''}`}
-            >
-              <Photo photo={item.cover} />
-
-              <div className="card-shade" />
-
-              <div className="card-caption">
-
-                <p className="fe-project-category">
-                  {item.category}
-                </p>
-
-                <h3>{item.title}</h3>
-
-                <span>
-                  View series
-                  <span aria-hidden="true"> ↗</span>
-                </span>
-
-              </div>
-
-            </a>
-          ))}
-
-        </div>
-
-      </section>
+      <MuizProductPortfolio projects={projects} pageUrl={pageUrl} />
 
       {/* Photography services */}
 
@@ -481,14 +407,11 @@ export default function ProductPhotographyPage() {
     </p>
 
 <h2 id="fe-investment-title">
-  Product photography packages.
+  Product Photography Packages.
 </h2>
 
-<p className="fe-investment-description">
-  Whether you need clean product photographs for your
-  online store or creative imagery for a new campaign,
-  choose a package based on your product range and
-  photography requirements.
+<p className="fe-investment-description" style={{ maxWidth: 800 }}>
+From simple product shots to full creative campaigns, I offer three packages depending on what you’re shooting and how many images you need.
 </p>
   </div>
 
@@ -604,15 +527,10 @@ export default function ProductPhotographyPage() {
 
 <div className="fe-investment-note-copy">
 
-  <h3>Studio hire, props and larger product ranges.</h3>
+  <h3>Studio hire, props and larger shoots.</h3>
 
   <p>
-    You can provide your own studio, props and creative team,
-    or I can help source them for your shoot. Specialist
-    ingredients, models, set construction, product delivery
-    and extended commercial usage are quoted separately.
-    For larger product catalogues, get in touch for a
-    custom quote.
+You’re welcome to provide your own studio and props, or I can source them for you at an additional cost. If you have a larger catalogue, I can tailor a package around your collection.
   </p>
 
 </div>
@@ -1725,6 +1643,76 @@ body:has(.fe-page) .fe-page .hero.fe-hero{
 
 /* Hero CTA */
 
+/* View packages — secondary hero button */
+
+.fe-page .fe-hero-actions{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:14px;
+}
+
+.fe-page .fe-hero-btn.fe-hero-btn-secondary{
+  background:transparent;
+  color:#f2efe6;
+  border:1px solid rgba(242,239,230,.45);
+  box-sizing:border-box;
+  transition:
+    background .3s ease,
+    color .3s ease,
+    border-color .3s ease;
+}
+
+.fe-page .fe-hero-btn.fe-hero-btn-secondary:hover{
+  background:#f2efe6;
+  color:#101010;
+  border-color:#f2efe6;
+}
+
+.fe-page .fe-hero-btn-secondary span{
+  display:inline-block;
+  transition:transform .3s ease;
+}
+
+.fe-page .fe-hero-btn-secondary:hover span{
+  transform:translateY(3px);
+}
+
+/* Smooth scrolling */
+
+@media (prefers-reduced-motion:no-preference){
+  html{
+    scroll-behavior:smooth;
+  }
+}
+
+.fe-page #services{
+  scroll-margin-top:100px;
+}
+
+/* Mobile */
+
+@media(max-width:640px){
+
+  .fe-page .fe-hero-actions{
+    flex-wrap:wrap;
+    gap:12px;
+  }
+
+  .fe-page .fe-hero-actions .fe-hero-btn{
+    width:100%;
+    justify-content:space-between;
+    box-sizing:border-box;
+  }
+
+  .fe-page #services{
+    scroll-margin-top:85px;
+  }
+
+}
+
+
+
 .fe-page .fe-hero-actions{
   display:flex;
   flex-wrap:wrap;
@@ -2181,7 +2169,9 @@ body:has(.fe-page) .fe-page .hero.fe-hero{
 }
 
 .fe-page .fe-investment-note-copy{
-  max-width:800px;
+  max-width:700px;
+  flex:1;
+  min-width:0;
 }
 
 .fe-page .fe-investment-note h3{

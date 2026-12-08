@@ -1,3 +1,4 @@
+import MuizPortfolioViewer from '../../../../components/MuizPortfolioViewer'
 import type { Metadata } from 'next';
 import Image from 'next/image';
 
@@ -73,17 +74,19 @@ export default function DoveSkinAsCanvasPage() {
           <a className="study" href="/images/photography/dove-skin-as-canvas/dovesketchritual.png" target="_blank" rel="noopener noreferrer"><Image unoptimized src="/images/photography/dove-skin-as-canvas/dovesketchritual.png" alt="An open sketchbook with six pencil studies for the Dove campaign" width={1586} height={992} loading="lazy" /></a>
         </article>
       </section>
+      <MuizPortfolioViewer grid="muiz-project-final" />
+
       <section className="wrap final" id="final-images" aria-labelledby="dove-gallery">
         <p className="tag">06 / Final images</p>
         <h2 id="dove-gallery">Bringing the Concept to Life</h2>
         <p>A six-image series covering the model, lotion application, product texture, the finished wings and a standalone product shot.</p>
         <div className="grid">
-          <a className="shot" href="/images/photography/dove-skin-as-canvas/modelcanvas.png" target="_blank" rel="noopener noreferrer"><Image unoptimized src="/images/photography/dove-skin-as-canvas/modelcanvas.png" alt="Portrait of a woman in ivory looking over her shoulder" width={619} height={619} loading="lazy" /><span>01 / The Canvas</span></a>
-          <a className="shot" href="/images/photography/dove-skin-as-canvas/modelfirststroke.png" target="_blank" rel="noopener noreferrer"><Image unoptimized src="/images/photography/dove-skin-as-canvas/modelfirststroke.png" alt="A flat brush draws a stripe of white lotion over a shoulder" width={619} height={619} loading="lazy" /><span>02 / The First Stroke</span></a>
-          <a className="shot" href="/images/photography/dove-skin-as-canvas/modeldetails.png" target="_blank" rel="noopener noreferrer"><Image unoptimized src="/images/photography/dove-skin-as-canvas/modeldetails.png" alt="Fine ridges in overlapping strokes of lotion on brown skin" width={619} height={619} loading="lazy" /><span>03 / The Details</span></a>
-          <a className="shot" href="/images/photography/dove-skin-as-canvas/modelwings.png" target="_blank" rel="noopener noreferrer"><Image unoptimized src="/images/photography/dove-skin-as-canvas/modelwings.png" alt="Two wings painted in white lotion across the shoulder blades" width={1000} height={836} loading="lazy" /><span>04 / The Wings</span></a>
-          <a className="shot" href="/images/photography/dove-skin-as-canvas/newmodelritual.png" target="_blank" rel="noopener noreferrer"><Image unoptimized src="/images/photography/dove-skin-as-canvas/newmodelritual.png" alt="The model massages the lotion into her shoulder" width={619} height={619} loading="lazy" /><span>05 / The Ritual</span></a>
-          <a className="shot" href="/images/photography/dove-skin-as-canvas/product.webp" target="_blank" rel="noopener noreferrer"><Image unoptimized src="/images/photography/dove-skin-as-canvas/product.webp" alt="Dove Essential Care lotion beside a feather-shaped swipe on warm stone" width={1448} height={1086} loading="lazy" /><span>06 / The Product</span></a>
+          <a data-project-image="true" className="shot" href="/images/photography/dove-skin-as-canvas/modelcanvas.png"><Image unoptimized src="/images/photography/dove-skin-as-canvas/modelcanvas.png" alt="Portrait of a woman in ivory looking over her shoulder" width={619} height={619} loading="lazy" /><span>01 / The Canvas</span></a>
+          <a data-project-image="true" className="shot" href="/images/photography/dove-skin-as-canvas/modelfirststroke.png"><Image unoptimized src="/images/photography/dove-skin-as-canvas/modelfirststroke.png" alt="A flat brush draws a stripe of white lotion over a shoulder" width={619} height={619} loading="lazy" /><span>02 / The First Stroke</span></a>
+          <a data-project-image="true" className="shot" href="/images/photography/dove-skin-as-canvas/modeldetails.png"><Image unoptimized src="/images/photography/dove-skin-as-canvas/modeldetails.png" alt="Fine ridges in overlapping strokes of lotion on brown skin" width={619} height={619} loading="lazy" /><span>03 / The Details</span></a>
+          <a data-project-image="true" className="shot" href="/images/photography/dove-skin-as-canvas/modelwings.png"><Image unoptimized src="/images/photography/dove-skin-as-canvas/modelwings.png" alt="Two wings painted in white lotion across the shoulder blades" width={1000} height={836} loading="lazy" /><span>04 / The Wings</span></a>
+          <a data-project-image="true" className="shot" href="/images/photography/dove-skin-as-canvas/newmodelritual.png"><Image unoptimized src="/images/photography/dove-skin-as-canvas/newmodelritual.png" alt="The model massages the lotion into her shoulder" width={619} height={619} loading="lazy" /><span>05 / The Ritual</span></a>
+          <a data-project-image="true" className="shot" href="/images/photography/dove-skin-as-canvas/product.webp"><Image unoptimized src="/images/photography/dove-skin-as-canvas/product.webp" alt="Dove Essential Care lotion beside a feather-shaped swipe on warm stone" width={1448} height={1086} loading="lazy" /><span>06 / The Product</span></a>
         </div>
   
    

@@ -1,3 +1,4 @@
+import MuizPortfolioViewer from '../../../../components/MuizPortfolioViewer'
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { nutzyImages } from '@/lib/photography';
@@ -92,6 +93,8 @@ export default function NutzyCaseStudy() {
         </article>
       </section>
 
+      <MuizPortfolioViewer grid="muiz-project-final" />
+
       <section id="final-images" className={`${styles.wrap} ${styles.final}`}>
         <p className={styles.eyebrow}>06 / Final imagers</p>
         <h2>Bringing the Concept to Life</h2>
@@ -115,7 +118,7 @@ export default function NutzyCaseStudy() {
         <div className={styles.gallery}>
           {frames.map((frame,i) => (
             <figure key={frame.src} className={styles[`frame${i+1}`]}>
-              <a href={frame.src} target="_blank" rel="noreferrer" aria-label={`Open ${frame.alt}`}>
+              <a data-project-image="true" href={frame.src} aria-label={`Open ${frame.alt}`}>
                 <Image src={frame.src} alt={frame.alt} fill sizes="(max-width: 760px) 50vw, 35vw" unoptimized />
               </a>
               <figcaption>{frame.label}</figcaption>

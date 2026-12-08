@@ -14,9 +14,18 @@ export default function MuizPortfolioViewer({ grid }: { grid: string }) {
 
   useEffect(() => {
     const dialog = ref.current
-    const root = document.querySelector<HTMLElement>('.' + grid)
+    const root = document.querySelector<HTMLElement>(
+      grid === 'muiz-project-final'
+        ? '#final-images'
+        : '.' + grid
+    )
     if (!dialog || !root) return
-    const selector = grid === 'muiz-fashion-grid' ? '.mf-frame' : '.ep-portfolio-image'
+    const selector =
+      grid === 'muiz-project-final'
+        ? 'a[data-project-image]'
+        : grid === 'muiz-fashion-grid'
+          ? '.mf-frame'
+          : '.ep-portfolio-image'
     let trigger: HTMLElement | null = null
     let overflow: string | null = null
     function restore() {

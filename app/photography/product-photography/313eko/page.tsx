@@ -1,3 +1,4 @@
+import MuizPortfolioViewer from '../../../../components/MuizPortfolioViewer'
 import type { Metadata } from 'next';
 import Image from 'next/image';
 
@@ -93,6 +94,8 @@ export default function CraftedFormPage() {
           ))}
         </div>
       </section>
+      <MuizPortfolioViewer grid="muiz-project-final" />
+
       <section className="ek-light ek-final" id="final-images" aria-labelledby="ek-gallery">
         <div className="ek-wrap ek-heading">
           <div><p className="ek-label">Final campaign</p><h2 id="ek-gallery">The Campaign</h2></div>
@@ -100,7 +103,7 @@ export default function CraftedFormPage() {
         </div>
         <div className="ek-grid">
           {frames.map(([name, label, alt], i) => (
-            <a key={name} href={base + '/' + name + '.webp'} target="_blank" rel="noopener noreferrer" aria-label={label + ' — open full image in a new tab'}>
+            <a data-project-image="true" key={name} href={base + '/' + name + '.webp'} aria-label={label + ' — open full image'}>
               <Photo name={name} alt={alt} sizes="(max-width: 600px) 94vw, (max-width: 960px) 47vw, 32vw" />
               <span>0{i + 1} / {label} ↗</span>
             </a>
