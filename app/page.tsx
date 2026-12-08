@@ -1,16 +1,12 @@
-
+  import HomeServicesShowcase from '@/components/HomeServicesShowcase';
+import HomeTestimonials from '@/components/HomeTestimonials';
+ 
 import type { Metadata } from 'next';
-import Photo from '@/components/Photo';
-import { cat } from '@/lib/portfolio';
-import { site } from '@/lib/site';
+
 import {
-  Services,
-  Process,
   Questions,
   Enquiry,
 } from '@/components/CreativeSections';
-import { nutzyImages } from '@/lib/photography';
-
 export const metadata: Metadata = {
   title: {
     absolute: 'Muiz Thomas | Photographer & Model in Lagos, Nigeria',
@@ -203,77 +199,13 @@ export default function Home() {
           SERVICES
       ========================================= */}
 
-      <section
-        id="work"
-        className="creative-section shell"
-      >
-        <p className="eyebrow">
-          01 / Services &amp; portfolios
-        </p>
+    <HomeServicesShowcase />
 
-        <h2>What I can do for you.</h2>
+<div id="process" className="home-working-faq">
+  <Questions />
+</div>
 
-        <Services includeModelling />
-      </section>
-
-      {/* =========================================
-          SELECTED WORK
-      ========================================= */}
-
-      <section className="creative-section shell">
-
-        <p className="eyebrow">
-          02 / Selected work
-        </p>
-
-        <h2>Nutzy × Ayò.</h2>
-
-        <p className="creative-lead">
-          A self-initiated, AI-assisted product campaign
-          concept about family, play and sharing.
-        </p>
-
-        <a
-          href="/photography/product-photography/nutzy-ayo"
-          className="creative-feature"
-        >
-
-          <Photo photo={nutzyImages[1]} />
-
-          <div>
-
-            <p className="eyebrow">
-              Commercial / Product concept
-            </p>
-
-            <h3>Who ate the winning move?</h3>
-
-            <span>Explore the concept ↗</span>
-
-          </div>
-
-        </a>
-
-        <a
-          className="creative-link"
-          href="/modelling#work"
-        >
-          Explore my modelling portfolio ↗
-        </a>
-
-      </section>
-
-      {/* =========================================
-          CREATIVE PROCESS
-      ========================================= */}
-
-      <div id="process">
-        <Process />
-      </div>
-
-
-
-<Questions />
+<HomeTestimonials />
 
 <Enquiry />
 
@@ -309,7 +241,7 @@ export default function Home() {
 
         .dual-hero-left {
           left: 0;
-          background-image: url('/images/muizherophotographer.png');
+          background-image: url('/images/photography/mjighero.png');
           background-position: 42% center;
           mask-image: linear-gradient(
             to right,
@@ -665,6 +597,245 @@ export default function Home() {
           }
 
         }
+
+        /* =========================================
+   HOMEPAGE — WORKING WITH ME / FAQ
+========================================= */
+
+.creative-page .home-working-faq {
+  --faq-paper: var(--paper, #ebe8df);
+  --faq-muted: #bdbbb4;
+  --faq-line: rgba(235, 232, 223, .18);
+
+  width: 100%;
+  scroll-margin-top: 100px;
+}
+
+/* Main section */
+
+.creative-page .home-working-faq section {
+  padding-top: 85px;
+  padding-bottom: 100px;
+}
+
+/* Section label and horizontal rule */
+
+.creative-page .home-working-faq .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  width: 100%;
+
+  margin: 0 0 30px;
+
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--faq-paper);
+}
+
+.creative-page .home-working-faq .eyebrow::after {
+  content: '';
+  display: block;
+  flex: 1;
+  height: 1px;
+  background: var(--faq-line);
+}
+
+/* Main heading */
+
+.creative-page .home-working-faq h2 {
+  font-family: var(--serif);
+  font-size: clamp(48px, 5vw, 82px);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -.045em;
+
+  color: var(--faq-paper);
+  max-width: none;
+  margin: 0 0 50px;
+}
+
+/* Individual FAQ rows */
+
+.creative-page .home-working-faq details {
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+
+  border: 0;
+  border-bottom: 1px solid var(--faq-line);
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Question typography */
+
+.creative-page .home-working-faq details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  min-height: 94px;
+  padding: 25px 0;
+
+  font-family: var(--serif);
+  font-size: clamp(23px, 1.8vw, 30px);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -.015em;
+
+  color: var(--faq-paper);
+  cursor: pointer;
+  list-style: none;
+
+  transition: opacity 200ms ease;
+}
+
+/* Remove the default triangle */
+
+.creative-page .home-working-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.creative-page .home-working-faq summary::marker {
+  content: '';
+}
+
+/* Plus and minus controls */
+
+.creative-page .home-working-faq details summary::after {
+  content: '+';
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+
+  font-family: var(--sans);
+  font-size: 23px;
+  font-weight: 300;
+  line-height: 1;
+
+  color: var(--faq-paper);
+  border: 1px solid var(--faq-line);
+
+  transition:
+    background 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease;
+}
+
+/* Open question */
+
+.creative-page .home-working-faq details[open] summary::after {
+  content: '−';
+  background: var(--faq-paper);
+  color: #111110;
+  border-color: var(--faq-paper);
+}
+
+.creative-page .home-working-faq details summary:hover::after {
+  background: var(--faq-paper);
+  color: #111110;
+  border-color: var(--faq-paper);
+}
+
+/* FAQ answer */
+
+.creative-page .home-working-faq details p {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.85;
+
+  color: var(--faq-muted);
+  max-width: 95%;
+
+  margin: 0;
+  padding: 0 35px 28px 0;
+}
+
+/* Keyboard accessibility */
+
+.creative-page .home-working-faq summary:focus-visible {
+  outline: 1px solid var(--faq-paper);
+  outline-offset: 5px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .creative-page .home-working-faq section {
+    padding-top: 65px;
+    padding-bottom: 75px;
+  }
+
+  .creative-page .home-working-faq h2 {
+    font-size: clamp(42px, 5.5vw, 68px);
+    margin-bottom: 35px;
+  }
+
+  .creative-page .home-working-faq details summary {
+    font-size: 24px;
+    min-height: 85px;
+    padding: 22px 0;
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+
+  .creative-page .home-working-faq section {
+    padding-top: 45px;
+    padding-bottom: 50px;
+  }
+
+  .creative-page .home-working-faq .eyebrow {
+    gap: 18px;
+    margin-bottom: 24px;
+    font-size: 9px;
+  }
+
+  .creative-page .home-working-faq h2 {
+    font-size: clamp(40px, 10vw, 58px);
+    margin-bottom: 28px;
+  }
+
+  .creative-page .home-working-faq details summary {
+    font-size: 23px;
+    min-height: 78px;
+    padding: 20px 0;
+    gap: 18px;
+  }
+
+  .creative-page .home-working-faq details summary::after {
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+  }
+
+  .creative-page .home-working-faq details p {
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 0 15px 24px 0;
+  }
+
+}
 
       `}</style>
 
