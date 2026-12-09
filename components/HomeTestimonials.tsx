@@ -1,56 +1,45 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import Image from 'next/image';
 
 const testimonials = [
-  {
-    name: 'Myde Ajoje',
-    image: '/images/photography/mydeajoje.png',
-    quote:
-      'What I appreciated about working with Muiz was how efficient everything was. He came prepared, knew exactly what shots we needed and kept things moving throughout the session.',
-  },
-  {
-    name: 'Estielle',
-    image: '',
-    quote: '',
-  },
+{
+  name: 'Myde Ajoje',
+  image: '/images/photography/mydeajoje.png',
+  headline:
+    "I liked that he didn’t make the whole process unnecessarily complicated.",
+  quote:
+    "Muiz understood what we needed from the shoot and came prepared. He knew which shots to prioritise, gave clear directions and made good use of the time we had. We got everything we needed without having to extend the session.",
+},
+{
+  name: 'Esttielewa',
+  image: '/images/photography/estielletestimonial.jpg',
+  headline:
+    'I felt comfortable throughout, and everything went smoothly.',
+  quote:
+    'I really enjoyed shooting with Muiz. He’s welcoming, easy to talk to and made me feel comfortable in front of the camera. Nothing felt forced or awkward. I’d definitely love to shoot with him again. 😊',
+},
 ];
 
 export default function HomeTestimonials() {
   const slides = testimonials.filter((item) => item.quote.trim());
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
+   
 
   const testimonial = slides[active];
 
-  useEffect(() => {
-    if (paused || slides.length < 2) return;
+const previous = () => {
+  setActive((current) =>
+    (current - 1 + slides.length) % slides.length
+  );
+};
 
-    if (
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    ) return;
-
-    const timer = window.setInterval(() => {
-      setActive((current) => (current + 1) % slides.length);
-    }, 8000);
-
-    return () => window.clearInterval(timer);
-  }, [paused, slides.length, active]);
-
-  const previous = () => {
-    setPaused(true);
-    setActive((current) =>
-      (current - 1 + slides.length) % slides.length
-    );
-  };
-
-  const next = () => {
-    setPaused(true);
-    setActive((current) =>
-      (current + 1) % slides.length
-    );
-  };
+const next = () => {
+  setActive((current) =>
+    (current + 1) % slides.length
+  );
+};
 
   return (
     <section
@@ -72,7 +61,7 @@ export default function HomeTestimonials() {
 
         <div className="mht-header">
           <h2 id="mht-heading">
-            What it’s like to work with me.
+A Few Words From People<br/> I’ve Worked With.
           </h2>
         </div>
 
@@ -81,7 +70,7 @@ export default function HomeTestimonials() {
         <div
           className="mht-slide"
           key={active}
-          aria-live={paused ? 'polite' : 'off'}
+          aria-live="polite"
         >
 
           <div
@@ -91,10 +80,21 @@ export default function HomeTestimonials() {
             “
           </div>
 
-          <div className="mht-quote-content">
-            <blockquote>
-              {testimonial.quote}
-            </blockquote>
+   <div className="mht-quote-content">
+
+  <blockquote className="mht-testimonial-text">
+
+    {testimonial.headline && (
+      <h3 className="mht-testimonial-headline">
+        {testimonial.headline}
+      </h3>
+    )}
+
+    <p className="mht-testimonial-copy">
+      {testimonial.quote}
+    </p>
+
+  </blockquote>
 
             <div className="mht-author">
 
@@ -135,18 +135,6 @@ export default function HomeTestimonials() {
 
             <div className="mht-controls">
 
-              <button
-                type="button"
-                className="mht-pause"
-                onClick={() => setPaused(!paused)}
-                aria-label={
-                  paused
-                    ? 'Play testimonial slideshow'
-                    : 'Pause testimonial slideshow'
-                }
-              >
-                {paused ? 'Play' : 'Pause'}
-              </button>
 
               <button
                 type="button"
@@ -397,13 +385,7 @@ export default function HomeTestimonials() {
   color: var(--ink, #111110);
 }
 
-        .mht-controls button.mht-pause {
-          width: auto;
-          padding: 0 16px;
-          font-family: var(--sans);
-          font-size: 11px;
-          border: 0;
-        }
+
 
 .mht-controls button:focus-visible {
   outline: 2px solid var(--paper, #ebe8df);
@@ -552,6 +534,122 @@ export default function HomeTestimonials() {
             transition: none;
           }
         }
+
+        /* =========================================
+   TESTIMONIAL — HEADLINE & SUPPORTING COPY
+========================================= */
+
+.creative-page .mht-quote-content
+.mht-testimonial-text {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-style: normal;
+}
+
+
+/* Bold testimonial headline */
+
+.creative-page .mht-testimonial-headline {
+  font-family: var(--serif);
+  font-size: clamp(32px, 3vw, 46px);
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+
+  color: var(--ink, #111110);
+
+  width: 100%;
+  max-width: none;
+
+  margin: 0 0 24px;
+  padding: 0;
+}
+
+
+/* Supporting testimonial copy */
+
+.creative-page .mht-testimonial-copy {
+  font-family: var(--sans);
+  font-size: clamp(15px, 1.25vw, 18px);
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.85;
+  letter-spacing: 0;
+
+  color: #383730;
+
+  width: 100%;
+  max-width: none;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Testimonial card */
+
+.mht-slide {
+  min-height: 400px;
+}
+
+
+/* Author spacing */
+
+.mht-author {
+  margin-top: 32px;
+}
+
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+
+  .creative-page .mht-testimonial-headline {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  .creative-page .mht-testimonial-copy {
+    font-size: 16px;
+  }
+
+  .mht-slide {
+    min-height: 350px;
+  }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+  .creative-page .mht-testimonial-headline {
+    font-size: clamp(27px, 6.5vw, 34px);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    margin-bottom: 18px;
+  }
+
+  .creative-page .mht-testimonial-copy {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .mht-slide {
+    min-height: 0;
+    padding: 32px 25px 35px;
+  }
+
+  .mht-author {
+    margin-top: 28px;
+  }
+
+}
 
       `}</style>
     </section>

@@ -11,7 +11,7 @@ const services = [
     number: '01',
     title: 'Fashion & editorial photography',
     description:
-      'Lookbooks, fashion editorials and commercial campaigns for designers, clothing brands and publications.',
+      'From independent designers to established fashion brands, I photograph collections for lookbooks, campaigns and editorial publications.',
     image:
       '/images/photography/fashion-editorial/canva-portfolio/editorial1.png',
     alt: 'Fashion editorial photography by Muiz Thomas',
@@ -24,7 +24,7 @@ const services = [
     number: '02',
     title: 'Product photography',
     description:
-      'Creative product photography for food, drinks, skincare, beauty and lifestyle brands.',
+      'Concept-led product photography for packaging, advertising campaigns, online stores and social media.',
     image:
       '/images/photography/nutzy-ayo/01.webp',
     alt: 'Nutzy and Ayò product photography campaign concept',
@@ -37,7 +37,7 @@ const services = [
     number: '03',
     title: 'Professional headshots',
     description:
-      'Individual portraits and team photography for founders, executives and businesses.',
+      'Individual and team portraits for company websites, leadership profiles, press features and professional use.',
     image: '/images/photography/executive-portraits/portrait-01.webp',
     alt: 'Professional portrait photography by Muiz Thomas',
     href: '/photography/professional-headshots',
@@ -49,11 +49,14 @@ const services = [
     number: '04',
     title: 'Modelling services',
     description:
-      'Fashion, beauty, lifestyle and commercial modelling for brands, designers and creative teams.',
-    image: series[0].cover.src,
-    alt: series[0].cover.alt,
-    href: '/modelling',
-    position: '65% 50%',
+      'I work with brands and creative teams on fashion campaigns, beauty editorials, lookbooks and commercial productions.',
+
+      image: series[0].cover.src,
+alt: series[0].cover.alt,
+href: '/modelling',
+position: '50% 0%',
+
+
     cta: 'Explore modelling',
   },
 ];
@@ -112,11 +115,11 @@ export default function HomeServicesShowcase() {
               01 / Services &amp; portfolios
             </p>
 
-            <h2 id="mhs-heading">
-              What I can do
-              <br />
-              for you.
-            </h2>
+       <h2 id="mhs-heading">
+  How We Can
+  <br />
+  Work Together.
+</h2>
           </div>
 
           <div

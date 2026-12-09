@@ -3273,3 +3273,497 @@ html[data-nav-solid="true"] body:has(.mt-photo) .header::after{
   }
 
 }
+
+/* ==================================================
+   WORKING WITH ME — CATEGORISED FAQ
+   ================================================== */
+
+.muiz-faq {
+  --faq-background: #111111;
+  --faq-surface: #1a1a19;
+  --faq-foreground: #eae7dc;
+  --faq-muted: #aaa9a1;
+  --faq-border: rgba(234, 231, 220, 0.13);
+
+  padding-top: 64px;
+  padding-bottom: 80px;
+}
+
+
+/* Section eyebrow */
+
+.muiz-faq .muiz-faq-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.muiz-faq-eyebrow::after {
+  content: "";
+  display: block;
+  flex: 1;
+  height: 1px;
+  background: var(--faq-border);
+}
+
+
+/* Section heading */
+
+.muiz-faq .muiz-faq-heading {
+  margin-bottom: 36px;
+}
+
+.muiz-faq .muiz-faq-heading h2 {
+  margin: 0;
+  color: var(--faq-foreground);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+
+
+/* Main FAQ container */
+
+.muiz-faq-content {
+  width: 100%;
+}
+
+
+/* Category navigation */
+
+.muiz-faq-categories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 32px;
+}
+
+.muiz-faq-category {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 10px 17px;
+
+  border: 1px solid rgba(234, 231, 220, 0.25);
+  border-radius: 100px;
+
+  background: transparent;
+  color: var(--faq-muted);
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.005em;
+
+  white-space: nowrap;
+  cursor: pointer;
+
+  transition:
+    background 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.muiz-faq-category:hover {
+  color: var(--faq-foreground);
+  border-color: rgba(234, 231, 220, 0.65);
+}
+
+.muiz-faq-category.is-active {
+  color: #111111;
+  background: var(--faq-foreground);
+  border-color: var(--faq-foreground);
+}
+
+
+/* Accordion container */
+
+.muiz-faq-accordion {
+  display: block;
+  width: 100%;
+  border-top: 1px solid var(--faq-border);
+}
+
+
+/* Individual accordion item */
+
+.muiz-faq-item {
+  position: relative;
+  border-bottom: 1px solid var(--faq-border);
+
+  transition: background 200ms ease;
+}
+
+.muiz-faq-item:hover {
+  background: rgba(255, 255, 255, 0.018);
+}
+
+.muiz-faq-item.is-open {
+  background: var(--faq-surface);
+}
+
+
+/* Question */
+
+.muiz-faq .muiz-faq-question {
+  margin: 0;
+  padding: 0;
+  font-weight: 400;
+}
+
+.muiz-faq-question button {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  width: 100%;
+  min-height: 76px;
+  padding: 23px 20px;
+
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--faq-foreground);
+
+  font-family: inherit;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.025em;
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.muiz-faq-question button > span:first-child {
+  flex: 1;
+}
+
+
+/* Expand / collapse icon */
+
+.muiz-faq-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+
+  color: var(--faq-foreground);
+  border: 1px solid var(--faq-border);
+
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
+}
+
+.muiz-faq-question button:hover .muiz-faq-icon {
+  border-color: rgba(234, 231, 220, 0.45);
+}
+
+.muiz-faq-item.is-open .muiz-faq-icon {
+  color: #111111;
+  background: var(--faq-foreground);
+  border-color: var(--faq-foreground);
+}
+
+
+/* Expanded answer */
+
+.muiz-faq-answer[hidden] {
+  display: none;
+}
+
+.muiz-faq-answer-inner {
+  padding: 0 72px 27px 20px;
+  animation: muizFaqReveal 200ms ease both;
+}
+
+.muiz-faq .muiz-faq-answer-inner p {
+  max-width: 820px;
+  margin: 0;
+
+  color: var(--faq-muted);
+
+  font-family:
+    var(--font-montserrat),
+    Arial,
+    sans-serif;
+
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.95;
+  letter-spacing: 0;
+}
+
+@keyframes muizFaqReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Accessible keyboard navigation */
+
+.muiz-faq-category:focus-visible,
+.muiz-faq-question button:focus-visible {
+  outline: 1px solid var(--faq-foreground);
+  outline-offset: 3px;
+}
+
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .muiz-faq-categories {
+    gap: 8px;
+  }
+
+  .muiz-faq-category {
+    padding: 9px 13px;
+    font-size: 10px;
+  }
+
+  .muiz-faq-question button {
+    font-size: 20px;
+  }
+}
+
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  .muiz-faq {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .muiz-faq .muiz-faq-heading {
+    margin-bottom: 25px;
+  }
+
+  .muiz-faq .muiz-faq-heading h2 {
+    font-size: clamp(34px, 9vw, 44px);
+    line-height: 1.15;
+  }
+
+  .muiz-faq-categories {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+
+    margin-bottom: 24px;
+    padding: 4px 3px 12px;
+
+    scrollbar-width: thin;
+    scrollbar-color: #454545 transparent;
+  }
+
+  .muiz-faq-category {
+    flex-shrink: 0;
+    font-size: 11px;
+    padding: 10px 14px;
+  }
+
+  .muiz-faq-question button {
+    gap: 15px;
+    min-height: 72px;
+    padding: 18px 12px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .muiz-faq-icon {
+    width: 27px;
+    height: 27px;
+  }
+
+  .muiz-faq-answer-inner {
+    padding: 0 15px 24px 12px;
+  }
+
+  .muiz-faq .muiz-faq-answer-inner p {
+    font-size: 12px;
+    line-height: 1.95;
+  }
+}
+
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .muiz-faq *,
+  .muiz-faq *::before,
+  .muiz-faq *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+/* ==================================================
+   FAQ — TYPOGRAPHY & FULL-WIDTH REFINEMENT
+   ================================================== */
+
+
+/* Category navigation */
+
+.muiz-faq .muiz-faq-categories {
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.muiz-faq .muiz-faq-category {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 18px;
+  min-height: 44px;
+  line-height: 1.4;
+  color: #c4c1b8;
+}
+
+.muiz-faq .muiz-faq-category.is-active {
+  background: #eae7dc;
+  border-color: #eae7dc;
+  color: #111111;
+}
+
+
+/* Questions */
+
+.muiz-faq .muiz-faq-question button {
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.025em;
+
+  min-height: 86px;
+  padding: 24px;
+  gap: 30px;
+}
+
+
+/* Full-width answers */
+
+.muiz-faq .muiz-faq-answer {
+  width: 100%;
+  max-width: none;
+}
+
+.muiz-faq .muiz-faq-answer-inner {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+
+  padding: 0 24px 30px;
+}
+
+.muiz-faq .muiz-faq-answer-inner p {
+  width: 100%;
+  max-width: none;
+
+  margin: 0;
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: 0;
+
+  color: #c4c1b8;
+}
+
+
+/* Expanded question background */
+
+.muiz-faq .muiz-faq-item.is-open {
+  background: #1c1c1b;
+}
+
+
+/* Plus and minus icons */
+
+.muiz-faq .muiz-faq-icon {
+  width: 34px;
+  height: 34px;
+}
+
+.muiz-faq .muiz-faq-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+  .muiz-faq .muiz-faq-category {
+    font-size: 12px;
+    padding: 10px 15px;
+  }
+
+  .muiz-faq .muiz-faq-question button {
+    font-size: 23px;
+  }
+
+  .muiz-faq .muiz-faq-answer-inner p {
+    font-size: 15px;
+  }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 640px) {
+
+  .muiz-faq .muiz-faq-categories {
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .muiz-faq .muiz-faq-category {
+    font-size: 12px;
+    min-height: 40px;
+    padding: 10px 15px;
+  }
+
+  .muiz-faq .muiz-faq-question button {
+    font-size: 20px;
+    line-height: 1.45;
+    padding: 20px 15px;
+    min-height: 76px;
+    gap: 16px;
+  }
+
+  .muiz-faq .muiz-faq-answer-inner {
+    padding: 0 15px 24px;
+  }
+
+  .muiz-faq .muiz-faq-answer-inner p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .muiz-faq .muiz-faq-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+}

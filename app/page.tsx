@@ -58,7 +58,7 @@ export default function Home() {
           </h1>
 
           <p className="dual-hero-description">
-          From fashion editorials and commercial campaigns to executive portraits, I work with brands and creative teams as both a photographer and model. </p>
+          I collaborate with brands, designers and creative teams as a photographer and model across fashion, beauty and commercial campaigns. </p>
 
           <div className="dual-hero-actions">
 
@@ -116,7 +116,7 @@ export default function Home() {
 
           <div>
             <h3>Photographer</h3>
-            <p>Fashion editorials, product campaigns and executive portraits.</p>
+            <p>For fashion collections, product launches and brand campaigns.</p>
           </div>
 
         </a>
@@ -139,7 +139,7 @@ export default function Home() {
 
           <div>
             <h3>Model</h3>
-            <p>Fashion, beauty, lifestyle and commercial modelling.</p>
+            <p>For designers, casting agencies and commercial brands.</p>
           </div>
 
         </a>
@@ -164,7 +164,7 @@ export default function Home() {
 
           <div>
             <h3>Creative Direction</h3>
-            <p>Campaign concepts, moodboards, styling and visual execution.</p>
+            <p>Concept development, visual research and shoot planning.</p>
           </div>
 
         </a>
@@ -188,7 +188,7 @@ export default function Home() {
 
           <div>
             <h3>Based in Lagos</h3>
-            <p>Available for shoots across Nigeria and internationally.</p>
+            <p>Available for studio and on-location assignments worldwide.</p>
           </div>
 
         </a>
