@@ -108,7 +108,7 @@ export default function BudgetHireMaleModelPost() {
       title={TITLE}
       excerpt={DESCRIPTION}
       date={DATE}
-      heroImage="/images/chess1.png"
+      heroImage="/images/photography/latestmjhero.png"
     >
     
       <p>

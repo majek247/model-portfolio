@@ -241,7 +241,7 @@ export default function Home() {
 
         .dual-hero-left {
           left: 0;
-          background-image: url('/images/photography/mjighero.png');
+          background-image: url('/images/photography/latestmjhero.png');
           background-position: 42% center;
           mask-image: linear-gradient(
             to right,

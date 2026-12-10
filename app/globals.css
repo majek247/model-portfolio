@@ -2359,7 +2359,16 @@ html[data-section="booking"] .header a[href$="#booking"]::after {
 .post-eyebrow { display: inline-block; font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.85; margin-bottom: 1rem; }
 .post-meta { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.7; margin: 0 0 1.25rem; }
 .post-hero h1 { font-size: clamp(2.4rem, 5.2vw, 4.75rem); line-height: 1.05; font-weight: 400; margin: 0 0 1.5rem; }
-.post-excerpt { max-width: 750px; font-size: 1.2rem; line-height: 1.6; opacity: 0.85; margin: 0; }
+
+
+.post-excerpt {
+  width: 100%;
+  max-width: 1000px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  opacity: 0.85;
+  margin: 0;
+}
 
 .post-layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); padding: 0 var(--post-pad); }
 .post-side { border-right: 1px solid rgba(255,255,255,0.12); padding: 3rem 2rem 3rem 0; }

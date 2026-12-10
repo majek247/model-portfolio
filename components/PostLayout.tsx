@@ -71,8 +71,9 @@ export default function PostLayout({
             <time dateTime={date}>{date}</time>
             {minutes ? <> &nbsp;•&nbsp; {minutes} min read</> : null}
           </p>
-          <h1>{title}</h1>
-          <p className="post-excerpt">{excerpt}</p>
+
+     <h1>{title}</h1>
+       
         </div>
         </div>
       </header>

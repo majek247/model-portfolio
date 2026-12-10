@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { Enquiry } from '@/components/CreativeSections';
 import { siteUrl } from '@/lib/site';
 
-const portrait = '/images/photography/mjighero.png';
+const portrait = '/images/photography/latestmjhero.png';
 const title = 'Freelance Photographer in Lagos, Nigeria | Muiz Thomas';
 const description = 'Book Muiz Thomas, a freelance photographer in Lagos, for fashion editorials, product campaigns and executive portraits. View selected work and request a quote.';
 const url = new URL('/photography', siteUrl).href;

@@ -335,7 +335,7 @@ export default function ProductPhotographyPage() {
 
   <div className="fe-face">
     <Image
-      src="/images/photography/mjighero.png"
+      src="/images/photography/latestmjhero.png"
       alt="Muiz Thomas, freelance product photographer in Lagos"
       fill
       priority

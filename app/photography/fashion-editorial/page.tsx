@@ -320,7 +320,7 @@ hasOfferCatalog: {
 
   <div className="fe-face">
     <Image
-      src="/images/photography/mjighero.png"
+      src="/images/photography/latestmjhero.png"
       alt="Muiz Thomas, fashion and editorial photographer in Lagos"
       fill
       priority

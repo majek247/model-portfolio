@@ -97,7 +97,7 @@ const faqJsonLd = {
 
 export default function HireMaleModelPost() {
   return (
-    <PostLayout title={TITLE} excerpt={DESCRIPTION} date={DATE} heroImage="/images/chess1.png">
+    <PostLayout title={TITLE} excerpt={DESCRIPTION} date={DATE} heroImage="/images/photography/latestmjhero.png">
     
 
 

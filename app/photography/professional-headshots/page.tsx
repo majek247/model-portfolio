@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/photography/mjighero.png',
+        url: '/images/photography/latestmjhero.png',
         alt: 'Muiz Thomas, professional headshot photographer in Lagos',
       },
     ],
@@ -433,7 +433,7 @@ export default function ExecutivePortraitsPage() {
 
   <div className="fe-face">
     <Image
-      src="/images/photography/mjighero.png"
+      src="/images/photography/latestmjhero.png"
       alt="Muiz Thomas, executive portrait and corporate headshot photographer in Lagos"
       fill
       priority
