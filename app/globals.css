@@ -5787,3 +5787,1007 @@ html[data-nav-solid="true"] body:has(.mt-photo) .header::after{
   }
 
 }
+
+/* =========================================
+   JOURNAL — PROFESSIONAL HEADSHOT PRICING
+========================================= */
+
+.jph-subsection,
+.jph-location-chart,
+.jph-employee-panel,
+.jph-expense-grid,
+.jph-calculation,
+.jph-schedule,
+.jph-package-grid,
+.jph-budget,
+.jph-use-case-grid,
+.jph-table-wrap {
+  --jph-text: #f2eee3;
+  --jph-muted: #bcb9b2;
+  --jph-accent: #b2a48e;
+  --jph-line: rgba(242, 238, 227, 0.15);
+  --jph-panel: #151515;
+
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.jph-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  color: #b2a48e;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.post-body .jph-note {
+  max-width: none;
+  margin: 20px 0 25px;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #bcb9b2;
+}
+
+.jph-subsection {
+  margin: 42px 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--jph-line);
+}
+
+.post-body .jph-subsection > h3 {
+  margin: 0 0 22px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+
+/* =========================================
+   RESEARCH TABLES
+========================================= */
+
+.jph-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 28px 0 20px;
+}
+
+.jph-table-wrap table {
+  width: 100%;
+  min-width: 570px;
+}
+
+.jph-table-wrap td,
+.jph-table-wrap th {
+  vertical-align: top;
+}
+
+.jph-table-wrap td strong {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================
+   PORTRAIT USE CASES
+========================================= */
+
+.jph-use-case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.jph-use-case {
+  min-width: 0;
+  padding: 20px;
+  background: var(--jph-panel);
+  border: 1px solid var(--jph-line);
+}
+
+.jph-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  width: 100%;
+  height: 150px;
+  margin: 12px 0 20px;
+
+  background: #24231f;
+  border: 1px solid rgba(178, 164, 142, 0.2);
+}
+
+.jph-frame svg {
+  width: 100%;
+  height: 100%;
+  fill: rgba(178, 164, 142, 0.3);
+  stroke: #b2a48e;
+  stroke-width: 0.75;
+}
+
+.jph-use-case > strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.post-body .jph-use-case p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--jph-muted);
+}
+
+
+/* =========================================
+   SHARED EDITORIAL PANELS
+========================================= */
+
+.jph-location-chart,
+.jph-employee-panel,
+.jph-calculation,
+.jph-schedule,
+.jph-budget {
+  margin: 32px 0;
+  padding: clamp(22px, 3vw, 36px);
+
+  background: var(--jph-panel);
+  border: 1px solid var(--jph-line);
+}
+
+.post-body .jph-location-chart h4,
+.post-body .jph-panel-heading h4 {
+  margin: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(26px, 2.5vw, 36px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--jph-text);
+}
+
+.jph-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+
+  border-bottom: 1px solid var(--jph-line);
+}
+
+.jph-panel-price {
+  flex-shrink: 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(38px, 4vw, 60px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--jph-accent);
+}
+
+
+/* =========================================
+   LOCATION COST CHART
+========================================= */
+
+.jph-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin: 20px 0 25px;
+}
+
+.jph-chart-legend > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--jph-muted);
+}
+
+.jph-chart-legend i {
+  display: block;
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+}
+
+.jph-legend-mainland,
+.jph-mainland {
+  background: #827969;
+}
+
+.jph-legend-island,
+.jph-island {
+  background: #d5c9b3;
+}
+
+.jph-location-group {
+  padding: 22px 0;
+  border-top: 1px solid var(--jph-line);
+}
+
+.jph-location-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.jph-location-heading > strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.jph-location-heading > span {
+  font-size: 11px;
+  color: var(--jph-muted);
+}
+
+.jph-location-row {
+  display: grid;
+  grid-template-columns: 65px minmax(0, 1fr) 90px;
+  align-items: center;
+  gap: 12px;
+
+  margin-top: 12px;
+}
+
+.jph-location-row > span {
+  font-size: 11px;
+  color: var(--jph-muted);
+}
+
+.jph-location-row > strong {
+  text-align: right;
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.jph-chart-track {
+  width: 100%;
+  height: 9px;
+  background: rgba(242, 238, 227, 0.08);
+  overflow: hidden;
+}
+
+.jph-location-row .jph-chart-track {
+  height: 18px;
+}
+
+.jph-chart-fill {
+  height: 100%;
+}
+
+.jph-chart-insight {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+
+  margin-top: 18px;
+  padding: 23px 0;
+  border-block: 1px solid var(--jph-line);
+}
+
+.jph-chart-insight > strong {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(36px, 4vw, 58px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--jph-accent);
+}
+
+.jph-chart-insight div > span {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.post-body .jph-chart-insight p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--jph-muted);
+}
+
+
+/* =========================================
+   PER-EMPLOYEE ECONOMICS
+========================================= */
+
+.jph-employee-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.jph-employee-card {
+  min-width: 0;
+  padding: 20px 16px;
+  background: #191919;
+  border: 1px solid var(--jph-line);
+}
+
+.jph-people-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+  margin: 20px 0;
+}
+
+.jph-people-grid svg {
+  width: 100%;
+  max-width: 24px;
+  height: auto;
+}
+
+.jph-person-active {
+  color: var(--jph-accent);
+}
+
+.jph-person-empty {
+  color: #353535;
+}
+
+.jph-employee-price {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(30px, 3vw, 44px);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.jph-employee-caption {
+  display: block;
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--jph-muted);
+}
+
+.jph-employee-output {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid var(--jph-line);
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--jph-muted);
+}
+
+.jph-unit-cost-chart {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--jph-line);
+}
+
+.jph-unit-row {
+  margin-top: 20px;
+}
+
+.jph-unit-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.jph-unit-label > span {
+  font-size: 12px;
+  color: var(--jph-muted);
+}
+
+.jph-unit-label > strong {
+  font-size: 13px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================
+   ADDITIONAL EXPENSE CARDS
+========================================= */
+
+.jph-expense-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.jph-expense-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px;
+
+  background: var(--jph-panel);
+  border: 1px solid var(--jph-line);
+}
+
+.jph-expense-card > svg {
+  color: var(--jph-accent);
+  margin-bottom: 18px;
+}
+
+.post-body .jph-expense-card h3 {
+  margin: 0 0 12px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(24px, 2vw, 30px);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.post-body .jph-expense-card p {
+  max-width: none;
+  margin: 0 0 20px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--jph-muted);
+}
+
+.jph-expense-card > span {
+  margin-top: auto;
+  padding-top: 15px;
+  width: 100%;
+  border-top: 1px solid var(--jph-line);
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--jph-accent);
+}
+
+
+/* =========================================
+   RETOUCHING CALCULATION
+========================================= */
+
+.jph-calculation-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr) auto
+    minmax(0, 1fr) auto
+    minmax(0, 1fr);
+
+  align-items: center;
+  gap: 16px;
+  padding: 22px 0;
+}
+
+.jph-calculation-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jph-calculation-grid > div > span {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--jph-muted);
+}
+
+.jph-calculation-grid strong {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(36px, 4vw, 56px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.jph-calc-symbol {
+  font-size: 24px;
+  color: var(--jph-accent);
+}
+
+.jph-calc-result strong {
+  color: var(--jph-accent);
+}
+
+
+/* =========================================
+   CORPORATE SHOOT TIMELINE
+========================================= */
+
+.jph-duration {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid var(--jph-line);
+  color: var(--jph-accent);
+}
+
+.jph-schedule-bar {
+  display: flex;
+  gap: 3px;
+  height: 22px;
+  margin: 22px 0 25px;
+}
+
+.jph-schedule-setup {
+  background: #625d54;
+}
+
+.jph-schedule-shoot {
+  background: #b2a48e;
+}
+
+.jph-schedule-break {
+  background: #444444;
+}
+
+.jph-schedule-buffer {
+  background: #827969;
+}
+
+.jph-schedule-row {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) 55px;
+  align-items: center;
+  gap: 14px;
+
+  padding: 17px 0;
+  border-bottom: 1px solid var(--jph-line);
+}
+
+.jph-schedule-time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--jph-muted);
+}
+
+.jph-schedule-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.jph-schedule-row > strong {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.jph-schedule-row > span:last-child {
+  text-align: right;
+  font-size: 11px;
+  color: var(--jph-muted);
+}
+
+.jph-schedule-summary,
+.jph-budget-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+
+  margin-top: 25px;
+  padding: 10px 0;
+}
+
+.jph-schedule-summary > div,
+.jph-budget-metrics > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 16px;
+  border-left: 1px solid var(--jph-line);
+}
+
+.jph-schedule-summary > div:first-child,
+.jph-budget-metrics > div:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.jph-schedule-summary strong,
+.jph-budget-metrics strong {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.jph-schedule-summary span,
+.jph-budget-metrics span {
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--jph-muted);
+}
+
+
+/* =========================================
+   MY HEADSHOT PACKAGES
+========================================= */
+
+.jph-package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.jph-package-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: 25px 20px;
+
+  background: #171717;
+  border: 1px solid var(--jph-line);
+  color: var(--jph-text);
+}
+
+.jph-package-card.jph-package-featured {
+  background: #e5ddcc;
+  border-color: #e5ddcc;
+  color: #171717;
+}
+
+.post-body .jph-package-card h3 {
+  min-height: 60px;
+  margin: 8px 0 15px;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.1;
+
+  color: inherit;
+}
+
+.jph-package-price {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(32px, 3vw, 48px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.post-body .jph-package-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  padding: 22px 0;
+  margin: 22px 0;
+
+  list-style: none;
+  border-top: 1px solid var(--jph-line);
+}
+
+.post-body .jph-package-card li {
+  position: relative;
+  margin: 0;
+  padding-left: 15px;
+  font-size: 12px;
+  line-height: 1.65;
+  color: inherit;
+}
+
+.jph-package-card li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 10px;
+  color: var(--jph-accent);
+}
+
+.jph-package-footer {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--jph-line);
+}
+
+.jph-package-footer > span {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--jph-accent);
+}
+
+.post-body .jph-package-footer p {
+  margin: 10px 0 20px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: inherit;
+}
+
+.post-body .jph-package-link {
+  display: block;
+  margin-top: 12px;
+  padding: 12px 10px;
+
+  border: 1px solid currentColor;
+
+  font-size: 11px;
+  line-height: 1.5;
+  text-decoration: none;
+  text-align: center;
+  color: inherit;
+}
+
+.jph-package-featured .jph-eyebrow,
+.jph-package-featured li::before,
+.jph-package-featured .jph-package-footer > span {
+  color: #62594a;
+}
+
+.jph-package-featured ul,
+.jph-package-featured .jph-package-footer {
+  border-color: rgba(23, 23, 23, 0.18);
+}
+
+@media (hover: hover) {
+
+  .post-body .jph-package-link:hover {
+    background: #b2a48e;
+    border-color: #b2a48e;
+    color: #161616;
+  }
+
+}
+
+
+/* =========================================
+   COMPLETE PRODUCTION BUDGET
+========================================= */
+
+.jph-budget-items {
+  margin: 0;
+  padding: 0;
+}
+
+.jph-budget-items > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding: 18px 0;
+  border-bottom: 1px solid var(--jph-line);
+}
+
+.jph-budget-items dt,
+.jph-budget-items dd {
+  margin: 0;
+}
+
+.jph-budget-items dt strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.jph-budget-items dt span {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--jph-muted);
+}
+
+.jph-budget-items dd {
+  flex-shrink: 0;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.jph-budget-bar {
+  display: flex;
+  width: 100%;
+  height: 25px;
+  gap: 3px;
+  margin: 28px 0 0;
+}
+
+.jph-budget-photography {
+  background: #b2a48e;
+}
+
+.jph-budget-transport {
+  background: #827969;
+}
+
+.jph-budget-grooming {
+  background: #625d54;
+}
+
+.jph-budget-total {
+  margin-top: 25px;
+  padding: 25px 0;
+  border-block: 1px solid var(--jph-line);
+}
+
+.jph-budget-total > strong {
+  display: block;
+  margin: 12px 0 0;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  color: var(--jph-text);
+}
+
+
+/* =========================================
+   RESPONSIVE STYLING
+========================================= */
+
+@media (max-width: 760px) {
+
+  .jph-package-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .post-body .jph-package-card h3 {
+    min-height: 0;
+  }
+
+  .jph-package-card {
+    padding: 28px;
+  }
+
+  .jph-use-case {
+    padding: 15px;
+  }
+
+  .jph-frame {
+    height: 120px;
+  }
+
+  .jph-employee-card {
+    padding: 16px 12px;
+  }
+
+  .jph-employee-price {
+    font-size: 32px;
+  }
+
+  .jph-schedule-row {
+    grid-template-columns: 100px minmax(0, 1fr) 45px;
+    gap: 10px;
+  }
+
+}
+
+
+@media (max-width: 520px) {
+
+  .jph-subsection {
+    margin: 32px 0;
+  }
+
+  .jph-use-case-grid,
+  .jph-expense-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .jph-frame {
+    height: 170px;
+  }
+
+  .jph-location-chart,
+  .jph-employee-panel,
+  .jph-calculation,
+  .jph-schedule,
+  .jph-budget {
+    padding: 18px;
+  }
+
+  .jph-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .jph-location-row {
+    grid-template-columns: 50px minmax(0, 1fr) 74px;
+    gap: 8px;
+  }
+
+  .jph-location-row > strong {
+    font-size: 10px;
+  }
+
+  .jph-chart-insight {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .jph-employee-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .jph-employee-card {
+    padding: 22px;
+  }
+
+  .jph-people-grid {
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+  }
+
+  .jph-employee-price {
+    font-size: 44px;
+  }
+
+  .jph-calculation-grid {
+    gap: 8px;
+  }
+
+  .jph-calculation-grid > div > span {
+    font-size: 9px;
+  }
+
+  .jph-calculation-grid strong {
+    font-size: 32px;
+  }
+
+  .jph-calc-symbol {
+    font-size: 18px;
+  }
+
+  .jph-schedule-row {
+    grid-template-columns: 85px minmax(0, 1fr) 38px;
+    gap: 7px;
+  }
+
+  .jph-schedule-time {
+    font-size: 9px;
+    gap: 5px;
+  }
+
+  .jph-schedule-row > strong {
+    font-size: 11px;
+  }
+
+  .jph-schedule-row > span:last-child {
+    font-size: 10px;
+  }
+
+  .jph-budget-metrics,
+  .jph-schedule-summary {
+    gap: 8px;
+  }
+
+  .jph-budget-metrics > div,
+  .jph-schedule-summary > div {
+    padding-left: 8px;
+  }
+
+  .jph-budget-metrics strong,
+  .jph-schedule-summary strong {
+    font-size: 26px;
+  }
+
+  .jph-budget-metrics span,
+  .jph-schedule-summary span {
+    font-size: 10px;
+  }
+
+}
