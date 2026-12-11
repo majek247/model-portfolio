@@ -149,7 +149,7 @@ With that in mind, I’ve shortlisted five product photographers and studios in 
               </td>
 
               <td>
-                ₦85,000–₦320,000+
+                ₦60,000–₦320,000+
               </td>
 
             </tr>
@@ -386,12 +386,16 @@ With that in mind, I’ve shortlisted five product photographers and studios in 
         Product Photography Packages and Pricing
       </h3>
 
-      <p>
-        I’ve put together three packages for businesses
-        with different product photography requirements.
-        The main differences are the number of products,
-        shoot duration and finished images you receive.
-      </p>
+
+<p>
+  My first two packages are designed for businesses
+  that need consistent product imagery for their
+  online stores and social media channels. If you’re
+  launching a product or developing an advertising
+  campaign, the third package gives us more room
+  for creative concept development, styling and
+  more elaborate compositions.
+</p>
 
       <div style={{ overflowX: 'auto' }}>
 
@@ -409,9 +413,9 @@ With that in mind, I’ve shortlisted five product photographers and studios in 
                 Price
               </th>
 
-              <th>
-                Shoot duration
-              </th>
+         <th>
+  Package scope
+</th>
 
               <th>
                 Deliverables
@@ -426,19 +430,19 @@ With that in mind, I’ve shortlisted five product photographers and studios in 
             <tr>
 
               <td>
-                Product Essentials
+                Catalogue Essentials
               </td>
 
               <td>
-                ₦85,000
+                ₦60,000
               </td>
 
               <td>
-                Up to 2 hours
+                Up to 10 products
               </td>
 
               <td>
-                3 products, 6 finished images
+                10 retouched catalogue images, white or neutral background
               </td>
 
             </tr>
@@ -446,19 +450,19 @@ With that in mind, I’ve shortlisted five product photographers and studios in 
             <tr>
 
               <td>
-                Creative Product Shoot
+                Catalogue Plus
               </td>
 
               <td>
-                ₦180,000
+                ₦120,000
               </td>
 
               <td>
-                Up to 4 hours
+                Up to 20 products
               </td>
 
               <td>
-                4 products, 10 finished images
+                25 retouched images, including 5 styled product photographs
               </td>
 
             </tr>
@@ -478,7 +482,7 @@ With that in mind, I’ve shortlisted five product photographers and studios in 
               </td>
 
               <td>
-                6 products, 15 finished images
+                Up to 10 products, 20 retouched images and creative direction
               </td>
 
             </tr>

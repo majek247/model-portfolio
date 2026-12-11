@@ -402,15 +402,15 @@ In this guide, I’ve shortlisted five Lagos-based photographers across product 
             <tr>
 
               <td>
-                Product Essentials
+                Catalogue Essentials
               </td>
 
               <td>
-                ₦85,000
+                ₦60,000
               </td>
 
               <td>
-                3 products, 6 images
+                Up to 10 products. 10 retouched catalogue images, white or neutral background
               </td>
 
             </tr>
@@ -418,15 +418,15 @@ In this guide, I’ve shortlisted five Lagos-based photographers across product 
             <tr>
 
               <td>
-                Creative Product Shoot
+                Catalogue Plus
               </td>
 
               <td>
-                ₦180,000
+                ₦120,000
               </td>
 
               <td>
-                4 products, 10 images
+                Up to 20 products. 25 retouched images, including 5 styled product photographs
               </td>
 
             </tr>
@@ -442,7 +442,7 @@ In this guide, I’ve shortlisted five Lagos-based photographers across product 
               </td>
 
               <td>
-                6 products, 15 images
+                Up to 8 hours. Up to 10 products, 20 retouched images and creative direction
               </td>
 
             </tr>

@@ -3776,3 +3776,2014 @@ html[data-nav-solid="true"] body:has(.mt-photo) .header::after{
   }
 
 }
+
+/* =============================================
+   JOURNAL / PHOTOGRAPHY PRICING COMPARISONS
+============================================= */
+
+.jpc-category {
+  margin: 48px 0;
+  padding-top: 32px;
+  border-top: 1px solid rgba(150, 150, 150, 0.22);
+}
+
+.jpc-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.6;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.jpc-category > h3 {
+  margin-top: 0 !important;
+  margin-bottom: 20px;
+  font-size: clamp(21px, 3vw, 28px);
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+  scroll-margin-top: 110px;
+}
+
+
+/* PRICING CARD GRID */
+
+.jpc-grid {
+  display: grid;
+  gap: 12px;
+  margin: 26px 0 14px;
+  align-items: stretch;
+}
+
+.jpc-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.jpc-grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+
+/* INDIVIDUAL PRICING CARDS */
+
+.jpc-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 22px 18px;
+  border: 1px solid rgba(150, 150, 150, 0.26);
+  border-radius: 6px;
+  background: rgba(150, 150, 150, 0.045);
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.jpc-card:hover {
+  background: rgba(150, 150, 150, 0.075);
+  border-color: rgba(150, 150, 150, 0.45);
+}
+
+.jpc-card-label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.jpc-price {
+  margin: 0 0 10px;
+  font-size: clamp(23px, 2.6vw, 32px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.055em;
+  font-variant-numeric: tabular-nums;
+}
+
+.jpc-price-large {
+  font-size: clamp(27px, 3.6vw, 38px);
+}
+
+.jpc-provider {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 12px;
+  line-height: 1.6;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.jpc-card-rule {
+  width: 100%;
+  height: 1px;
+  flex-shrink: 0;
+  margin: 20px 0;
+  background: rgba(150, 150, 150, 0.22);
+}
+
+.jpc-card-detail {
+  display: block;
+  margin: 0 0 10px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.jpc-card ul {
+  padding-left: 15px !important;
+  margin: 0 0 20px !important;
+}
+
+.jpc-card li {
+  margin: 0 0 7px !important;
+  padding: 0;
+  font-size: 12px !important;
+  line-height: 1.75;
+}
+
+.jpc-card h4 {
+  font-size: 16px !important;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 10px !important;
+  letter-spacing: -0.02em;
+}
+
+.jpc-card p {
+  font-size: 13px !important;
+  line-height: 1.75;
+  margin: 0 0 16px !important;
+}
+
+.jpc-card-footer {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid rgba(150, 150, 150, 0.18);
+  font-size: 11px;
+  line-height: 1.7;
+  opacity: 0.7;
+}
+
+.jpc-estimate-label {
+  display: block;
+  font-size: 11px;
+  line-height: 1.5;
+  opacity: 0.65;
+}
+
+
+/* SOURCE NOTES */
+
+.jpc-source-note {
+  font-size: 11px !important;
+  line-height: 1.8 !important;
+  margin: 12px 0 28px !important;
+  opacity: 0.65;
+}
+
+
+/* PERSONAL PHOTOGRAPHER ADVICE */
+
+.jpc-advice {
+  display: block;
+  margin: 28px 0;
+  padding: 20px 22px;
+  background: rgba(150, 150, 150, 0.045);
+  border-left: 2px solid rgba(150, 150, 150, 0.65);
+}
+
+.jpc-advice-label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.jpc-advice p {
+  margin: 0 !important;
+  font-size: 14px !important;
+  line-height: 1.85 !important;
+}
+
+
+/* PRODUCT PHOTOGRAPHY TABLE */
+
+.jpc-table-wrap {
+  overflow-x: auto;
+  margin: 24px 0 28px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.jpc-table-wrap table {
+  width: 100%;
+  min-width: 520px;
+}
+
+
+/* VISUAL PRODUCT BUDGET COMPARISON */
+
+.jpc-comparison {
+  margin: 28px 0;
+  padding: 28px;
+  border: 1px solid rgba(150, 150, 150, 0.26);
+  border-radius: 6px;
+  background: rgba(150, 150, 150, 0.04);
+}
+
+.jpc-comparison h4 {
+  margin: 0 0 8px !important;
+  font-size: clamp(19px, 2.8vw, 24px) !important;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.4;
+}
+
+.jpc-comparison-intro {
+  margin: 0 0 32px !important;
+  font-size: 13px !important;
+  opacity: 0.75;
+}
+
+
+/* COMPARISON BARS */
+
+.jpc-bar-group {
+  margin: 0 0 30px;
+}
+
+.jpc-bar-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.jpc-bar-title {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.jpc-bar-subtitle {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  opacity: 0.6;
+}
+
+.jpc-bar-price {
+  flex-shrink: 0;
+  font-size: clamp(17px, 2.8vw, 24px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+
+.jpc-bar-track {
+  overflow: hidden;
+  width: 100%;
+  height: 22px;
+  border-radius: 3px;
+  background: rgba(150, 150, 150, 0.15);
+}
+
+.jpc-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.jpc-bar-muted {
+  background: currentColor;
+  opacity: 0.45;
+}
+
+.jpc-bar-bright {
+  background: currentColor;
+  opacity: 0.85;
+}
+
+.jpc-bar-caption {
+  display: block;
+  margin-top: 8px;
+  font-size: 11px;
+  opacity: 0.65;
+}
+
+
+/* COMPARISON STATISTICS */
+
+.jpc-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 28px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid rgba(150, 150, 150, 0.22);
+}
+
+.jpc-stat {
+  min-width: 0;
+}
+
+.jpc-stat + .jpc-stat {
+  padding-left: 16px;
+  border-left: 1px solid rgba(150, 150, 150, 0.22);
+}
+
+.jpc-stat strong {
+  display: block;
+  margin: 0 0 6px;
+  font-size: clamp(22px, 3.5vw, 33px);
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 1.2;
+}
+
+.jpc-stat span {
+  display: block;
+  font-size: 11px;
+  line-height: 1.6;
+  opacity: 0.65;
+}
+
+.jpc-comparison-note {
+  margin: 24px 0 0 !important;
+  font-size: 11px !important;
+  line-height: 1.8 !important;
+  opacity: 0.6;
+}
+
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 760px) {
+
+  .jpc-grid-three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .jpc-grid-three > .jpc-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .jpc-card {
+    padding: 22px 18px;
+  }
+
+}
+
+@media (max-width: 540px) {
+
+  .jpc-category {
+    margin: 36px 0;
+    padding-top: 26px;
+  }
+
+  .jpc-grid-three,
+  .jpc-grid-two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .jpc-grid-three > .jpc-card:last-child {
+    grid-column: auto;
+  }
+
+  .jpc-card {
+    padding: 22px;
+  }
+
+  .jpc-price {
+    font-size: 32px;
+  }
+
+  .jpc-price-large {
+    font-size: 36px;
+  }
+
+  .jpc-comparison {
+    padding: 20px 16px;
+  }
+
+  .jpc-bar-heading {
+    align-items: flex-start;
+  }
+
+  .jpc-bar-title {
+    font-size: 12px;
+  }
+
+  .jpc-bar-price {
+    font-size: 18px;
+  }
+
+  .jpc-stat-grid {
+    gap: 8px;
+  }
+
+  .jpc-stat + .jpc-stat {
+    padding-left: 10px;
+  }
+
+  .jpc-stat strong {
+    font-size: 23px;
+  }
+
+  .jpc-stat span {
+    font-size: 10px;
+  }
+
+  .jpc-advice {
+    padding: 18px;
+  }
+
+}
+
+
+
+/* =========================================
+   Journal — nested table of contents
+========================================= */
+
+.post-toc-item {
+  min-width: 0;
+}
+
+.post-toc > .post-toc-item > a {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.post-toc-chevron {
+  display: inline-block;
+  flex-shrink: 0;
+  font-size: 16px;
+  line-height: 1.1;
+  opacity: 0.65;
+  transition: transform 0.2s ease;
+}
+
+.post-toc-chevron.is-open {
+  transform: rotate(90deg);
+}
+
+.post-toc .post-toc-children {
+  list-style: none;
+  margin: 5px 0 10px 9px;
+  padding: 2px 0 2px 14px;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+  display: grid;
+  gap: 2px;
+}
+
+.post-toc .post-toc-children li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-toc .post-toc-children a {
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  padding: 5px 0;
+  opacity: 0.55;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.post-toc .post-toc-children a:hover {
+  opacity: 1;
+}
+
+.post-toc .post-toc-children a.is-active {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* =========================================
+   JOURNAL — PHOTOGRAPHY PRICING FACTORS
+========================================= */
+
+.jpf-factors {
+  --jpf-text: #f2eee3;
+  --jpf-muted: #c4c2bc;
+  --jpf-accent: #b2a48e;
+  --jpf-border: rgba(242, 238, 227, 0.13);
+
+  display: grid;
+  width: 100%;
+  margin: 40px 0;
+  border-top: 1px solid var(--jpf-border);
+}
+
+
+/* =========================================
+   Individual pricing factors
+========================================= */
+
+.jpf-factors .jpf-factor {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(18px, 2.5vw, 38px);
+
+  padding: clamp(28px, 3vw, 46px) 0;
+
+  border-bottom: 1px solid var(--jpf-border);
+}
+
+
+/* =========================================
+   Numbers and icons
+========================================= */
+
+.jpf-factors .jpf-factor-index {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+
+  padding-top: 3px;
+  color: var(--jpf-accent);
+}
+
+.jpf-factors .jpf-factor-index > span {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(34px, 3vw, 48px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.jpf-factors .jpf-factor-index svg {
+  display: block;
+  opacity: 0.8;
+}
+
+
+/* =========================================
+   Editorial typography
+========================================= */
+
+.jpf-factors .jpf-factor-content {
+  min-width: 0;
+}
+
+.post-body .jpf-factors h3 {
+  margin: 0 0 20px;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(27px, 2.5vw, 37px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+
+  color: var(--jpf-text);
+}
+
+.post-body .jpf-factors p {
+  max-width: none;
+  margin: 0 0 17px;
+
+  font-size: inherit;
+  line-height: 1.8;
+
+  color: var(--jpf-muted);
+}
+
+.post-body .jpf-factor-content > :last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================
+   Practical buyer questions
+========================================= */
+
+.jpf-factors .jpf-check,
+.jpf-factors .jpf-usage {
+  margin: 24px 0 0;
+  padding: 20px 24px;
+
+  background: rgba(242, 238, 227, 0.025);
+  border-left: 2px solid var(--jpf-accent);
+}
+
+.jpf-factors .jpf-check-label {
+  display: block;
+  margin-bottom: 10px;
+
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+
+  color: var(--jpf-accent);
+}
+
+.post-body .jpf-factors .jpf-check p,
+.post-body .jpf-factors .jpf-usage p {
+  margin: 0;
+
+  font-size: 0.88em;
+  line-height: 1.7;
+
+  color: var(--jpf-text);
+}
+
+
+/* =========================================
+   Retouching cost calculation
+========================================= */
+
+.jpf-factors .jpf-calculation {
+  margin: 26px 0;
+  padding: clamp(20px, 2.5vw, 30px);
+
+  background: #171717;
+  border: 1px solid var(--jpf-border);
+}
+
+.jpf-factors .jpf-calculation-heading {
+  margin: 0 0 25px;
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  line-height: 1.5;
+  text-transform: uppercase;
+
+  color: var(--jpf-accent);
+}
+
+.jpf-factors .jpf-calculation-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.8fr)
+    auto
+    minmax(0, 1fr)
+    auto
+    minmax(0, 1.1fr);
+
+  align-items: center;
+  gap: 16px;
+}
+
+.jpf-factors .jpf-calculation-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jpf-factors .jpf-calc-label {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--jpf-muted);
+}
+
+.jpf-factors .jpf-calculation-grid strong {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(30px, 3vw, 46px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+
+  color: var(--jpf-text);
+  white-space: nowrap;
+}
+
+.jpf-factors .jpf-calc-symbol {
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--jpf-accent);
+}
+
+.jpf-factors .jpf-calc-result strong {
+  color: var(--jpf-accent);
+}
+
+.post-body .jpf-factors .jpf-calculation-note {
+  margin: 24px 0 0;
+  padding-top: 17px;
+
+  border-top: 1px solid var(--jpf-border);
+
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--jpf-muted);
+  opacity: 0.75;
+}
+
+
+/* =========================================
+   Commercial usage labels
+========================================= */
+
+.jpf-factors .jpf-usage-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  margin: 16px 0 20px;
+}
+
+.jpf-factors .jpf-usage-tags > span {
+  display: inline-flex;
+  align-items: center;
+
+  min-height: 30px;
+  padding: 6px 12px;
+
+  border: 1px solid rgba(242, 238, 227, 0.17);
+
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--jpf-muted);
+}
+
+
+/* =========================================
+   Tablet and mobile
+========================================= */
+
+@media (max-width: 700px) {
+
+  .jpf-factors {
+    margin: 30px 0;
+  }
+
+  .jpf-factors .jpf-factor {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 18px;
+    padding: 30px 0;
+  }
+
+  .jpf-factors .jpf-factor-index {
+    gap: 12px;
+  }
+
+  .jpf-factors .jpf-factor-index > span {
+    font-size: 32px;
+  }
+
+  .jpf-factors .jpf-factor-index svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .post-body .jpf-factors h3 {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+
+  .jpf-factors .jpf-check,
+  .jpf-factors .jpf-usage {
+    padding: 16px;
+  }
+
+  .jpf-factors .jpf-calculation-grid {
+    gap: 8px;
+  }
+
+  .jpf-factors .jpf-calculation-grid strong {
+    font-size: 30px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .jpf-factors .jpf-factor {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .jpf-factors .jpf-factor-index {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .jpf-factors .jpf-calculation {
+    padding: 18px 14px;
+  }
+
+  .jpf-factors .jpf-calculation-grid {
+    grid-template-columns:
+      minmax(0, 1fr)
+      auto
+      minmax(0, 1fr);
+    gap: 15px 8px;
+  }
+
+  .jpf-factors .jpf-calculation-grid
+  > .jpf-calc-symbol:nth-child(4) {
+    display: none;
+  }
+
+  .jpf-factors .jpf-calc-result {
+    grid-column: 1 / -1;
+    margin-top: 4px;
+    padding-top: 18px;
+
+    border-top: 1px solid var(--jpf-border);
+  }
+
+  .jpf-factors .jpf-calc-result strong {
+    font-size: 42px;
+  }
+
+}
+
+
+/* =========================================
+   JOURNAL — ADDITIONAL PRODUCTION EXPENSES
+========================================= */
+
+.jpe-section {
+  --jpe-text: #f2eee3;
+  --jpe-muted: #c4c2bc;
+  --jpe-accent: #b2a48e;
+  --jpe-line: rgba(242, 238, 227, 0.15);
+
+  width: 100%;
+  min-width: 0;
+  margin: 45px 0;
+  padding-top: 30px;
+
+  border-top: 1px solid var(--jpe-line);
+}
+
+
+/* =========================================
+   Section heading
+========================================= */
+
+.jpe-section .jpe-section-heading {
+  margin: 0 0 24px;
+}
+
+.jpe-section .jpe-eyebrow {
+  display: block;
+
+  margin: 0 0 12px;
+
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+
+  color: var(--jpe-accent);
+}
+
+.post-body .jpe-section-heading h3 {
+  margin: 0;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(30px, 2.8vw, 42px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+
+  color: var(--jpe-text);
+}
+
+
+/* =========================================
+   Studio pricing comparison
+========================================= */
+
+.jpe-section .jpe-studio-comparison {
+  margin: 30px 0;
+  padding: clamp(24px, 3vw, 38px);
+
+  background: #151515;
+  border: 1px solid var(--jpe-line);
+}
+
+.jpe-section .jpe-comparison-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+
+  margin: 0 0 32px;
+  padding-bottom: 22px;
+
+  border-bottom: 1px solid var(--jpe-line);
+}
+
+.post-body .jpe-comparison-header h4 {
+  margin: 0;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(24px, 2.2vw, 34px);
+  font-weight: 400;
+  line-height: 1.15;
+
+  color: var(--jpe-text);
+}
+
+.jpe-section .jpe-comparison-unit {
+  flex-shrink: 0;
+
+  padding: 7px 12px;
+
+  border: 1px solid var(--jpe-line);
+
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  color: var(--jpe-muted);
+}
+
+
+/* =========================================
+   Studio price rows
+========================================= */
+
+.jpe-section .jpe-studio-row {
+  margin: 0 0 28px;
+}
+
+.jpe-section .jpe-studio-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  margin-bottom: 14px;
+}
+
+.post-body .jpe-section .jpe-studio-name {
+  display: inline-block;
+
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  color: var(--jpe-text);
+  text-decoration: none;
+}
+
+.post-body .jpe-section .jpe-studio-name:hover {
+  color: var(--jpe-accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.jpe-section .jpe-hourly-rate {
+  display: block;
+  margin-top: 4px;
+
+  font-size: 12px;
+  line-height: 1.5;
+
+  color: var(--jpe-muted);
+}
+
+.jpe-section .jpe-studio-price {
+  flex-shrink: 0;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(28px, 3vw, 44px);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+  line-height: 1;
+
+  color: var(--jpe-text);
+}
+
+
+/* =========================================
+   Pricing comparison bars
+========================================= */
+
+.jpe-section .jpe-bar-track {
+  position: relative;
+  width: 100%;
+  height: 8px;
+
+  overflow: hidden;
+  background: rgba(242, 238, 227, 0.08);
+}
+
+.jpe-section .jpe-bar-fill {
+  height: 100%;
+  background: var(--jpe-accent);
+}
+
+.jpe-section .jpe-bar-range {
+  position: absolute;
+  inset: 0 auto 0 0;
+
+  height: 100%;
+
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(178, 164, 142, 0.4) 0px,
+    rgba(178, 164, 142, 0.4) 3px,
+    rgba(178, 164, 142, 0.12) 3px,
+    rgba(178, 164, 142, 0.12) 7px
+  );
+}
+
+.jpe-section .jpe-bar-minimum {
+  position: absolute;
+  inset: 0 auto 0 0;
+}
+
+.jpe-section .jpe-bar-axis {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: -14px;
+  padding-top: 8px;
+
+  font-size: 10px;
+  line-height: 1.4;
+
+  color: var(--jpe-muted);
+  opacity: 0.65;
+}
+
+.post-body .jpe-section .jpe-source-note {
+  max-width: none;
+
+  margin: 24px 0 0;
+  padding-top: 18px;
+
+  border-top: 1px solid var(--jpe-line);
+
+  font-size: 11px;
+  line-height: 1.7;
+
+  color: var(--jpe-muted);
+  opacity: 0.8;
+}
+
+
+/* =========================================
+   Practical buyer advice
+========================================= */
+
+.jpe-section .jpe-advice {
+  margin: 26px 0 0;
+  padding: 20px 24px;
+
+  border-left: 2px solid var(--jpe-accent);
+  background: rgba(242, 238, 227, 0.025);
+}
+
+.post-body .jpe-section .jpe-advice p {
+  max-width: none;
+  margin: 0;
+
+  font-size: 0.88em;
+  line-height: 1.7;
+
+  color: var(--jpe-text);
+}
+
+
+/* =========================================
+   Talent pricing feature
+========================================= */
+
+.jpe-section .jpe-talent-card {
+  margin: 30px 0;
+  padding: clamp(24px, 3vw, 38px);
+
+  background: #151515;
+  border: 1px solid var(--jpe-line);
+}
+
+.jpe-section .jpe-talent-main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.jpe-section .jpe-talent-main > svg {
+  flex-shrink: 0;
+  margin-top: 5px;
+
+  color: var(--jpe-accent);
+}
+
+.jpe-section .jpe-talent-price {
+  margin: 15px 0 10px;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(48px, 5vw, 76px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.045em;
+
+  color: var(--jpe-text);
+}
+
+.post-body .jpe-section .jpe-talent-description {
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.6;
+
+  color: var(--jpe-muted);
+}
+
+.jpe-section .jpe-talent-source {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+
+  margin-top: 22px;
+  padding-bottom: 24px;
+
+  border-bottom: 1px solid var(--jpe-line);
+
+  font-size: 12px;
+  line-height: 1.5;
+
+  color: var(--jpe-muted);
+}
+
+.post-body .jpe-section .jpe-talent-source a {
+  color: var(--jpe-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+
+/* =========================================
+   Creative team
+========================================= */
+
+.jpe-section .jpe-talent-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  margin-top: 25px;
+}
+
+.jpe-section .jpe-talent-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+
+  min-width: 0;
+  padding: 0 20px;
+
+  border-left: 1px solid var(--jpe-line);
+}
+
+.jpe-section .jpe-talent-item:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.jpe-section .jpe-talent-item:last-child {
+  padding-right: 0;
+}
+
+.jpe-section .jpe-talent-item svg {
+  margin-bottom: 5px;
+  color: var(--jpe-accent);
+}
+
+.jpe-section .jpe-talent-item strong {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  color: var(--jpe-text);
+}
+
+.jpe-section .jpe-talent-item > span {
+  font-size: 12px;
+  line-height: 1.6;
+
+  color: var(--jpe-muted);
+}
+
+
+/* =========================================
+   Additional expense cards
+========================================= */
+
+.jpe-section .jpe-expense-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.jpe-section .jpe-expense-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  min-width: 0;
+  padding: clamp(20px, 2.5vw, 30px);
+
+  background: #141414;
+  border: 1px solid var(--jpe-line);
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.jpe-section .jpe-expense-card > svg {
+  display: block;
+  flex-shrink: 0;
+
+  margin-bottom: 20px;
+
+  color: var(--jpe-accent);
+}
+
+.post-body .jpe-section .jpe-expense-card h4 {
+  margin: 0 0 12px;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(24px, 2vw, 30px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+
+  color: var(--jpe-text);
+}
+
+.post-body .jpe-section .jpe-expense-card p {
+  max-width: none;
+
+  margin: 0 0 22px;
+
+  font-size: 14px;
+  line-height: 1.75;
+
+  color: var(--jpe-muted);
+}
+
+.jpe-section .jpe-expense-card > span {
+  display: block;
+  width: 100%;
+
+  margin-top: auto;
+  padding-top: 15px;
+
+  border-top: 1px solid var(--jpe-line);
+
+  font-size: 11px;
+  line-height: 1.65;
+
+  color: var(--jpe-accent);
+}
+
+@media (hover: hover) {
+
+  .jpe-section .jpe-expense-card:hover {
+    background: #191919;
+    border-color: rgba(178, 164, 142, 0.4);
+  }
+
+}
+
+
+/* =========================================
+   Responsive styling
+========================================= */
+
+@media (max-width: 700px) {
+
+  .jpe-section {
+    margin: 35px 0;
+    padding-top: 25px;
+  }
+
+  .jpe-section .jpe-studio-comparison,
+  .jpe-section .jpe-talent-card {
+    padding: 22px;
+  }
+
+  .jpe-section .jpe-studio-price {
+    font-size: 32px;
+  }
+
+  .jpe-section .jpe-talent-item {
+    padding-inline: 14px;
+  }
+
+  .jpe-section .jpe-expense-grid {
+    gap: 10px;
+  }
+
+  .jpe-section .jpe-expense-card {
+    padding: 20px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .jpe-section .jpe-comparison-header {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .jpe-section .jpe-studio-comparison,
+  .jpe-section .jpe-talent-card {
+    padding: 18px;
+  }
+
+  .jpe-section .jpe-studio-price {
+    font-size: 29px;
+  }
+
+  .post-body .jpe-section .jpe-studio-name {
+    font-size: 13px;
+  }
+
+  .jpe-section .jpe-hourly-rate {
+    font-size: 10px;
+  }
+
+  .jpe-section .jpe-bar-axis {
+    font-size: 9px;
+  }
+
+  .jpe-section .jpe-talent-main > svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .jpe-section .jpe-talent-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .jpe-section .jpe-talent-item {
+    padding: 18px 0 0;
+
+    border-left: 0;
+    border-top: 1px solid var(--jpe-line);
+  }
+
+  .jpe-section .jpe-talent-item:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .jpe-section .jpe-expense-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .jpe-section .jpe-advice {
+    padding: 18px;
+  }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  .jpe-section .jpe-expense-card {
+    transition: none;
+  }
+
+}
+
+
+/* =========================================
+   JOURNAL — COMPARING PHOTOGRAPHY QUOTES
+========================================= */
+
+.jpq-step {
+  --jpq-text: #f2eee3;
+  --jpq-muted: #c4c2bc;
+  --jpq-accent: #b2a48e;
+  --jpq-line: rgba(242, 238, 227, 0.15);
+
+  width: 100%;
+  min-width: 0;
+  margin: 42px 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--jpq-line);
+}
+
+.jpq-step,
+.jpq-step * {
+  box-sizing: border-box;
+}
+
+.jpq-step .jpq-eyebrow {
+  display: block;
+  margin: 0 0 12px;
+
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+
+  color: var(--jpq-accent);
+}
+
+.post-body .jpq-step h3 {
+  margin: 0 0 22px;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(30px, 2.8vw, 42px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+
+  color: var(--jpq-text);
+}
+
+
+/* =========================================
+   SAMPLE PHOTOGRAPHY BRIEF
+========================================= */
+
+.jpq-step .jpq-brief {
+  margin: 30px 0;
+  padding: clamp(24px, 3vw, 38px);
+
+  background: #161616;
+  border: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-brief-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-brief-header svg {
+  flex-shrink: 0;
+  color: var(--jpq-accent);
+}
+
+.post-body .jpq-step .jpq-brief-header h4 {
+  margin: 0;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(26px, 2.4vw, 36px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+
+  color: var(--jpq-text);
+}
+
+.jpq-step .jpq-brief-fields {
+  margin: 10px 0 0;
+  padding: 0;
+}
+
+.jpq-step .jpq-brief-fields > div {
+  display: grid;
+  grid-template-columns: 32% minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-brief-fields dt {
+  margin: 0;
+
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+
+  color: var(--jpq-accent);
+}
+
+.jpq-step .jpq-brief-fields dd {
+  margin: 0;
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+
+  color: var(--jpq-text);
+}
+
+.jpq-step .jpq-brief-request {
+  margin-top: 25px;
+  padding: 20px 22px;
+
+  background: rgba(242, 238, 227, 0.03);
+  border-left: 2px solid var(--jpq-accent);
+}
+
+.post-body .jpq-step .jpq-brief-request p {
+  margin: 0;
+  max-width: none;
+
+  font-size: 14px;
+  line-height: 1.75;
+
+  color: var(--jpq-text);
+}
+
+
+/* =========================================
+   QUOTE COMPARISON PANEL
+========================================= */
+
+.jpq-step .jpq-comparison {
+  width: 100%;
+  min-width: 0;
+
+  margin: 30px 0;
+  padding: clamp(20px, 2.5vw, 34px);
+
+  background: #141414;
+  border: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-comparison-heading {
+  margin-bottom: 28px;
+}
+
+.post-body .jpq-step .jpq-comparison-heading h4 {
+  margin: 0 0 10px;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(26px, 2.5vw, 36px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+
+  color: var(--jpq-text);
+}
+
+.post-body .jpq-step .jpq-comparison-heading p {
+  margin: 0;
+
+  font-size: 13px;
+  line-height: 1.6;
+
+  color: var(--jpq-muted);
+}
+
+
+/* =========================================
+   PHOTOGRAPHER QUOTE CARDS
+========================================= */
+
+.jpq-step .jpq-quote-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.jpq-step .jpq-quote-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: clamp(18px, 2vw, 28px);
+
+  background: #191919;
+  border: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-quote-featured {
+  border-color: rgba(178, 164, 142, 0.6);
+}
+
+.jpq-step .jpq-initial-price {
+  margin: 8px 0;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(32px, 3vw, 46px);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -0.04em;
+
+  color: var(--jpq-text);
+}
+
+.jpq-step .jpq-price-caption {
+  display: block;
+
+  font-size: 11px;
+  line-height: 1.6;
+
+  color: var(--jpq-muted);
+}
+
+.jpq-step .jpq-quote-breakdown {
+  margin: 23px 0;
+  padding: 15px 0 0;
+
+  border-top: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-quote-breakdown > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 10px;
+
+  padding: 10px 0;
+}
+
+.jpq-step .jpq-quote-breakdown dt,
+.jpq-step .jpq-quote-breakdown dd {
+  margin: 0;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.jpq-step .jpq-quote-breakdown dt {
+  color: var(--jpq-muted);
+}
+
+.jpq-step .jpq-quote-breakdown dd {
+  font-weight: 500;
+  text-align: right;
+
+  color: var(--jpq-text);
+}
+
+.jpq-step .jpq-quote-total {
+  margin-top: auto;
+  padding: 23px 0;
+
+  border-top: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-quote-total > strong {
+  display: block;
+  margin: 10px 0;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(34px, 3.4vw, 52px);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -0.045em;
+
+  color: var(--jpq-text);
+}
+
+.jpq-step .jpq-quote-featured
+.jpq-quote-total > strong {
+  color: var(--jpq-accent);
+}
+
+.jpq-step .jpq-per-image {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+
+  padding-top: 15px;
+  border-top: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-per-image > span {
+  font-size: 10px;
+  line-height: 1.6;
+
+  color: var(--jpq-muted);
+}
+
+.jpq-step .jpq-per-image > strong {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  color: var(--jpq-text);
+}
+
+
+/* =========================================
+   COMPARABLE COST CHART
+========================================= */
+
+.jpq-step .jpq-cost-chart {
+  margin-top: 32px;
+  padding: 25px 0 10px;
+
+  border-top: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-chart-row {
+  margin-top: 22px;
+}
+
+.jpq-step .jpq-chart-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin-bottom: 10px;
+}
+
+.jpq-step .jpq-chart-label > span {
+  font-size: 12px;
+  line-height: 1.5;
+
+  color: var(--jpq-muted);
+}
+
+.jpq-step .jpq-chart-label > strong {
+  font-size: 14px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+
+  color: var(--jpq-text);
+}
+
+.jpq-step .jpq-chart-track {
+  width: 100%;
+  height: 8px;
+
+  overflow: hidden;
+  background: rgba(242, 238, 227, 0.08);
+}
+
+.jpq-step .jpq-chart-bar {
+  height: 100%;
+}
+
+.jpq-step .jpq-chart-bar-a {
+  background: #77736b;
+}
+
+.jpq-step .jpq-chart-bar-b {
+  background: var(--jpq-accent);
+}
+
+
+/* =========================================
+   QUOTE COMPARISON RESULTS
+========================================= */
+
+.jpq-step .jpq-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  margin: 28px 0 0;
+  padding: 25px 0 5px;
+
+  border-top: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-result {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  padding: 0 20px;
+  border-left: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-result:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.jpq-step .jpq-result:last-child {
+  padding-right: 0;
+}
+
+.jpq-step .jpq-result > strong {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(32px, 3.5vw, 54px);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -0.04em;
+
+  color: var(--jpq-text);
+}
+
+.jpq-step .jpq-result > span {
+  font-size: 11px;
+  line-height: 1.5;
+
+  color: var(--jpq-muted);
+}
+
+
+/* =========================================
+   SOURCE AND CALCULATION NOTES
+========================================= */
+
+.post-body .jpq-step .jpq-source-note {
+  max-width: none;
+
+  margin: 25px 0 0;
+  padding-top: 17px;
+
+  border-top: 1px solid var(--jpq-line);
+
+  font-size: 11px;
+  line-height: 1.7;
+
+  color: var(--jpq-muted);
+  opacity: 0.8;
+}
+
+
+/* =========================================
+   FINAL BOOKING DECISION
+========================================= */
+
+.jpq-step .jpq-decision-list {
+  margin: 25px 0 30px;
+
+  border-top: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-decision-item {
+  display: grid;
+  grid-template-columns: 55px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+
+  padding: 25px 0;
+
+  border-bottom: 1px solid var(--jpq-line);
+}
+
+.jpq-step .jpq-decision-number {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1;
+
+  color: var(--jpq-accent);
+}
+
+.post-body .jpq-step .jpq-decision-item h4 {
+  margin: 0 0 10px;
+
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(23px, 2.2vw, 30px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+
+  color: var(--jpq-text);
+}
+
+.post-body .jpq-step .jpq-decision-item p {
+  max-width: none;
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  color: var(--jpq-muted);
+}
+
+
+/* =========================================
+   RESPONSIVE STYLING
+========================================= */
+
+@media (max-width: 700px) {
+
+  .jpq-step {
+    margin: 32px 0;
+    padding-top: 25px;
+  }
+
+  .jpq-step .jpq-brief,
+  .jpq-step .jpq-comparison {
+    padding: 20px;
+  }
+
+  .jpq-step .jpq-quote-card {
+    padding: 17px;
+  }
+
+  .jpq-step .jpq-quote-total > strong {
+    font-size: 36px;
+  }
+
+  .jpq-step .jpq-result {
+    padding-inline: 12px;
+  }
+
+  .jpq-step .jpq-result > strong {
+    font-size: 36px;
+  }
+
+}
+
+
+@media (max-width: 520px) {
+
+  .jpq-step .jpq-brief,
+  .jpq-step .jpq-comparison {
+    padding: 17px;
+  }
+
+  .jpq-step .jpq-brief-fields > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+    padding: 14px 0;
+  }
+
+  .jpq-step .jpq-brief-header svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .jpq-step .jpq-quote-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .jpq-step .jpq-quote-card {
+    padding: 22px;
+  }
+
+  .jpq-step .jpq-initial-price {
+    font-size: 42px;
+  }
+
+  .jpq-step .jpq-quote-total > strong {
+    font-size: 46px;
+  }
+
+  .jpq-step .jpq-quote-breakdown dt,
+  .jpq-step .jpq-quote-breakdown dd {
+    font-size: 12px;
+  }
+
+  .jpq-step .jpq-results {
+    gap: 8px;
+  }
+
+  .jpq-step .jpq-result {
+    padding-inline: 8px;
+  }
+
+  .jpq-step .jpq-result > strong {
+    font-size: 30px;
+  }
+
+  .jpq-step .jpq-result > span {
+    font-size: 10px;
+  }
+
+  .jpq-step .jpq-decision-item {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .jpq-step .jpq-decision-number {
+    font-size: 29px;
+  }
+
+}

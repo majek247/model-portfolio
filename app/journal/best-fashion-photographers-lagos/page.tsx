@@ -420,7 +420,7 @@ export default function JournalArticle() {
             <tr>
 
               <td>
-                Mini Fashion Shoot
+                Mini Lookbook
               </td>
 
               <td>
@@ -432,8 +432,7 @@ export default function JournalArticle() {
               </td>
 
               <td>
-                3 looks, 1 model and
-                6 retouched images
+                Up to 4 looks, 1 model and 8 retouched images
               </td>
 
               <td>
@@ -445,7 +444,7 @@ export default function JournalArticle() {
             <tr>
 
               <td>
-                Half-Day Shoot
+                Collection Lookbook
               </td>
 
               <td>
@@ -457,8 +456,7 @@ export default function JournalArticle() {
               </td>
 
               <td>
-                6 looks, up to 2 models
-                and 12 retouched images
+                Up to 8 looks, up to 2 models and 16 retouched images
               </td>
 
               <td>
@@ -470,7 +468,7 @@ export default function JournalArticle() {
             <tr>
 
               <td>
-                Full-Day Shoot
+                Fashion Campaign
               </td>
 
               <td>
@@ -482,8 +480,7 @@ export default function JournalArticle() {
               </td>
 
               <td>
-                10 looks, creative direction
-                and 20 retouched images
+                Up to 12 looks, creative direction and 30 retouched images
               </td>
 
               <td>

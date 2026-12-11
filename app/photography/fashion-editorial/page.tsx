@@ -42,65 +42,59 @@ category: 'Lagos-inspired fashion editorial',
   },
 ];
 
+
+
 const packages = [
   {
     number: '01',
-    category: 'Small projects',
-    title: 'Mini Fashion Shoot',
+    category: 'Capsule collections',
+    title: 'Mini Lookbook',
     price: '₦85,000',
     duration: 'Up to 2 hours',
     featured: false,
-
- features: [
-  'Up to 3 fashion looks',
-  '6 professionally retouched images',
-  'Photography of one model',
-  'One lighting setup',
-  'Model and posing direction',
-  'High-resolution digital files',
-  'Delivery within 5–7 working days',
-],
-
-
+    features: [
+      'Up to 4 fashion looks',
+      '8 professionally retouched images',
+      'Photography of one model',
+      'One lighting setup',
+      'Model and posing direction',
+      'High-resolution digital files',
+      'Delivery within 5–7 working days',
+    ],
   },
   {
     number: '02',
-    category: 'Collections',
-    title: 'Half-Day Shoot',
+    category: 'Seasonal collections',
+    title: 'Collection Lookbook',
     price: '₦150,000',
     duration: 'Up to 4 hours',
     featured: true,
-
-
- features: [
-  'Up to 6 fashion looks',
-  '12 professionally retouched images',
-  'Photography of up to two models',
-  'Moodboard and shot list',
-  'Creative and model direction',
-  'High-resolution digital files',
-  'Delivery within 7 working days',
-],
-  
-},
+    features: [
+      'Up to 8 fashion looks',
+      '16 professionally retouched images',
+      'Photography of up to two models',
+      'Moodboard and shot list',
+      'Creative and model direction',
+      'Web and social media-ready files',
+      'Delivery within 7 working days',
+    ],
+  },
   {
     number: '03',
-    category: 'Campaigns',
-    title: 'Full-Day Shoot',
+    category: 'Advertising & Launches',
+    title: 'Fashion Campaign',
     price: '₦280,000',
     duration: 'Up to 8 hours',
     featured: false,
-features: [
-  'Up to 10 fashion looks',
-  '20 professionally retouched images',
-  'Creative concept development',
-  'Creative and model direction',
-  'Pre-production planning',
-  'Digital and print-ready files',
-  'Delivery within 10 working days',
-],
-
-
+    features: [
+      'Up to 12 fashion looks',
+      '30 professionally retouched images',
+      'Creative concept development',
+      'Creative and model direction',
+      'Pre-production planning',
+      'Hero and supporting campaign images',
+      'Delivery within 10 working days',
+    ],
   },
 ];
 
@@ -144,10 +138,12 @@ const questions: [string, string, string?, string?][] = [
     'What should I look for when hiring a fashion photographer in Lagos?',
     'I’d start by looking through their portfolio. Can you picture your collection being photographed in a similar way? Pay attention to how they capture the clothes, the styling and the models. It’s also worth having a conversation about your ideas, what’s included in their fee and how soon you’ll receive the finished photographs.',
   ],
-  [
-    'How much does a fashion photographer in Lagos charge?',
-    'My rates start at ₦85,000 for a two-hour fashion shoot, ₦150,000 for a half-day and ₦280,000 for a full day. Each package includes photography, model direction and a set number of retouched images. Studio rental, models, makeup and styling are paid for separately, depending on what you need for the shoot.',
-  ],
+
+[
+  'How much does a fashion photographer in Lagos charge?',
+  'My fashion photography packages start at ₦85,000 for up to four looks and eight retouched images. For ₦150,000, I can photograph up to eight looks and deliver 16 finished images, while my ₦280,000 campaign package covers up to 12 looks and 30 images. Studio hire, model fees, makeup and styling are quoted separately.',
+],
+
   [
     'What is the difference between fashion editorial and lookbook photography?',
     'A lookbook helps customers see how your clothes fit, look and can be styled. An editorial gives us more room to experiment with lighting, locations, poses and storytelling. If you’re launching a collection, you might want a combination of both: clear photographs of each outfit and more creative images for your campaign.',
@@ -172,10 +168,13 @@ const questions: [string, string, string?, string?][] = [
     'How far in advance should I book a fashion photographer in Lagos?',
     'Ideally, get in touch one to two weeks before a straightforward fashion shoot. If we need to arrange models, styling, studio bookings or develop a campaign concept, allow three to six weeks. If you’re working towards a collection launch, tell me the launch date so we can plan the shoot accordingly.',
   ],
-  [
-    'How long does it take to receive the final fashion photographs?',
-    'For a mini fashion shoot, I aim to deliver within five to seven working days. Half-day shoots take around seven working days, and full-day shoots take around ten. If you need the images sooner for a collection launch or publication deadline, let me know before booking so we can discuss availability.',
-  ],
+
+[
+  'How long does it take to receive the final fashion photographs?',
+  'I deliver Mini Lookbook photographs within five to seven working days, Collection Lookbook images within seven working days and Fashion Campaign images within ten working days. If you’re working towards a collection launch or publication deadline and need the photographs sooner, let me know before booking.',
+],
+
+
   [
     'Are you available for fashion photography assignments outside Lagos?',
     'Yes. Although I’m based in Lagos, I’m available for shoots across Nigeria and internationally. We can handle the initial brief, moodboard and production planning remotely before I travel. Share your proposed location and shoot dates, and I’ll put together a quote that accounts for any additional travel and accommodation costs.',
@@ -198,38 +197,30 @@ export default function FashionEditorialPage() {
 hasOfferCatalog: {
   '@type': 'OfferCatalog',
   name: 'Fashion Photography Packages',
-  itemListElement: [
-    {
-      '@type': 'Offer',
-      name: 'Mini Fashion Shoot',
-      price: '85000',
-      priceCurrency: 'NGN',
-      description:
-        'Up to two hours of fashion photography with six retouched images.',
-      url:
-        'https://www.muizthomas.com/photography/fashion-editorial#services',
+
+  itemListElement: packages.map((item) => ({
+    '@type': 'Offer',
+
+    name: item.title,
+
+    price: item.price.replace(/[^\d]/g, ''),
+
+    priceCurrency: 'NGN',
+
+    url:
+      'https://www.muizthomas.com/photography/fashion-editorial#services',
+
+    itemOffered: {
+      '@type': 'Service',
+
+      name: item.title,
+
+      description: [
+        item.duration,
+        ...item.features,
+      ].join('. '),
     },
-    {
-      '@type': 'Offer',
-      name: 'Half-Day Shoot',
-      price: '150000',
-      priceCurrency: 'NGN',
-      description:
-        'Up to four hours of fashion photography with twelve retouched images.',
-      url:
-        'https://www.muizthomas.com/photography/fashion-editorial#services',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Full-Day Shoot',
-      price: '280000',
-      priceCurrency: 'NGN',
-      description:
-        'Up to eight hours of fashion photography with twenty retouched images.',
-      url:
-        'https://www.muizthomas.com/photography/fashion-editorial#services',
-    },
-  ],
+  })),
 },
 
   
@@ -445,9 +436,15 @@ hasOfferCatalog: {
       Fashion Photography Packages.
     </h2>
 
-    <p className="fe-investment-description">
- Whether you're shooting a few pieces or launching an entire collection, there's a package to suit the scale of your shoot.
-    </p>
+<p
+  className="fe-investment-description"
+  style={{ maxWidth: 1050 }}
+>
+  Whether you’re launching a small capsule collection, refreshing
+  your online store or developing a fashion campaign, I offer
+  three packages based on the number of looks and the creative
+  requirements of your shoot.
+</p>
 
   </div>
 
@@ -563,15 +560,14 @@ hasOfferCatalog: {
 
     <div className="fe-investment-note-copy">
 
-      <h3>Additional production costs</h3>
+<h3>Have a larger collection or something more ambitious in mind?</h3>
 
-      <p>
-     Studio rental, talent fees, makeup, styling, props and
-  travel are quoted separately and agreed before production.
-  Additional retouched images are available on request.
-   
-   
-      </p>
+<p className="fe-custom-package-description">
+  If you have more an 12 looks, need multiple locations
+  or have a more involved creative brief, I can put together
+  a custom package. Studio hire, talent, styling, makeup,
+  props and travel are quoted separately. 
+</p>
 
     </div>
 
@@ -772,6 +768,18 @@ hasOfferCatalog: {
 }
 
 const styles = `
+
+.fe-page .fe-investment-note-copy {
+  max-width: 800px !important;
+  width: 100%;
+  min-width: 0;
+  flex: 1;
+}
+
+.fe-page .fe-custom-package-description {
+  max-width: 1250px !important;
+  width: 100% !important;
+}
 
 /* ========================================
    Fashion editorial — page layout

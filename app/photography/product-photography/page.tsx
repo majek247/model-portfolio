@@ -13,7 +13,7 @@ export const metadata: Metadata = {
       'Product Photographer in Lagos, Nigeria | Muiz Thomas',
   },
   description:
-    'Hire a product photographer in Lagos for e-commerce photography, skincare, food and commercial product campaigns. Photography packages from ₦85,000.',
+    'Hire a product photographer in Lagos for e-commerce catalogue photography, skincare, food and commercial product campaigns. Photography packages from ₦60,000.',
   alternates: {
     canonical: pageUrl,
   },
@@ -69,55 +69,58 @@ const packages = [
   {
     number: '01',
     category: 'E-commerce',
-    title: 'Product Essentials',
-    price: '₦85,000',
-    duration: 'Up to 2 hours',
+    title: 'Catalogue Essentials',
+    price: '₦60,000',
+    duration: 'Up to 10 products',
     featured: false,
     features: [
-      'Up to 3 products (SKUs)',
-      '6 professionally retouched images',
-      'Plain or neutral background',
-      'Front and product detail shots',
-      'One lighting setup',
+      'Up to 10 products (SKUs)',
+      '10 professionally retouched images',
+      'One angle per product',
+      'White or neutral background',
+      'Consistent lighting and colour correction',
       'High-resolution and web-ready files',
-      'Delivery within 5–7 working days',
+      'Delivery within 5 working days',
     ],
   },
   {
     number: '02',
-    category: 'Brand content',
-    title: 'Creative Product Shoot',
-    price: '₦180,000',
-    duration: 'Up to 4 hours',
+    category: 'E-commerce & Social',
+    title: 'Catalogue Plus',
+    price: '₦120,000',
+    duration: 'Up to 20 products',
     featured: true,
     features: [
-      'Up to 4 products (SKUs)',
-      '10 professionally retouched images',
-      'Up to 3 creative setups',
-      'Moodboard and shot list',
-      'Product styling and composition',
-      'Digital and print-ready files',
-      'Delivery within 7 working days',
+      'Up to 20 products (SKUs)',
+      '25 professionally retouched images',
+      '20 catalogue and 5 styled product images',
+      'Basic product styling and composition',
+      'White or neutral catalogue backgrounds',
+      'Website and social media-ready files',
+      'Delivery within 5–7 working days',
     ],
   },
   {
     number: '03',
-    category: 'Commercial campaigns',
+    category: 'Advertising & Launches',
     title: 'Product Campaign',
     price: '₦320,000',
     duration: 'Up to 8 hours',
     featured: false,
     features: [
-      'Up to 6 products (SKUs)',
-      '15 professionally retouched images',
+      'Up to 10 products (SKUs)',
+      '20 professionally retouched images',
       'Original campaign concept',
       'Creative direction and moodboard',
-      'Production and shot planning',
+      'Production planning and product styling',
       'Hero and supporting campaign images',
       'Delivery within 10 working days',
     ],
   },
 ];
+
+
+
 
 const process = [
   {
@@ -162,10 +165,12 @@ const questions: [string, string, string?, string?][] = [
     'What should I look for when hiring a product photographer in Lagos?',
     'Look at their previous work, especially with products similar to yours. Can they work with your brand guidelines? Can they develop creative ideas if your team needs help with that? Before you book, also ask about their turnaround time, how many edited images you’ll get and what’s included in the price.',
   ],
-  [
-    'How much does a product photographer in Lagos charge?',
-    'I charge ₦85,000 for six edited images, ₦180,000 for ten and ₦320,000 for fifteen. How much your shoot costs will depend on the number of products and the kind of images you need. If we need to hire a studio, bring in models or source special props, I’ll include those costs separately in your quote.',
-  ],
+
+ [
+  'How much does a product photographer in Lagos charge?',
+  'My e-commerce photography packages start at ₦60,000 for up to 10 products. For ₦120,000, I can photograph up to 20 products and deliver 25 finished images, including five styled photographs. Creative product campaigns start at ₦320,000. Studio hire, external talent and specialist production costs are quoted separately.',
+],
+
   [
     'What types of products do you photograph?',
     'I work with skincare, beauty, food and drink, footwear, fashion accessories and other consumer brands. Whether you need simple product shots for your online store or something more creative for your next campaign, we can plan the shoot around what your marketing team needs.',
@@ -174,10 +179,12 @@ const questions: [string, string, string?, string?][] = [
     'Can I send my products to you without attending the shoot?',
     'Yes. You don’t need to be there on the day. We can go through the brief and agree on the creative direction remotely before you send the products over. I’ll share the photographs with your team for review and arrange to have your products returned after the shoot.',
   ],
-  [
-    'How many products can you photograph in one session?',
-    'I can photograph up to three products in a two-hour session, four in a half-day session and six in a full-day session. Some products take longer to style and photograph than others. If you have a larger range or an entire catalogue to shoot, send me your product list and I’ll put together a quote.',
-  ],
+
+[
+  'How many products can you photograph in one session?',
+  'My catalogue packages accommodate up to 10 or 20 products, while my creative campaign package covers up to 10 products. Straightforward catalogue photography generally takes less time than styled campaign imagery. If you have 30, 50 or even 100 products to photograph, send me your product list and I’ll prepare a volume-based quote.',
+],
+
   [
     'Can you help develop a creative concept for my product campaign?',
     'Yes. You don’t need to have the whole campaign figured out before getting in touch. Tell me about your product, what you’re launching and what you want the campaign to achieve. I can develop a few visual ideas, put together a moodboard and work through them with your marketing team.',
@@ -410,8 +417,11 @@ export default function ProductPhotographyPage() {
   Product Photography Packages.
 </h2>
 
-<p className="fe-investment-description" style={{ maxWidth: 800 }}>
-From simple product shots to full creative campaigns, I offer three packages depending on what you’re shooting and how many images you need.
+<p className="fe-investment-description" style={{ maxWidth: 900 }}>
+  Whether you’re photographing an entire product catalogue or
+  developing a campaign around your next launch, you can choose
+  a package based on your product range and the kind of images
+  your brand needs.
 </p>
   </div>
 
@@ -527,11 +537,14 @@ From simple product shots to full creative campaigns, I offer three packages dep
 
 <div className="fe-investment-note-copy">
 
-  <h3>Studio hire, props and larger shoots.</h3>
+<h3>Have a larger product catalogue?</h3>
 
-  <p>
-You’re welcome to provide your own studio and props, or I can source them for you at an additional cost. If you have a larger catalogue, I can tailor a package around your collection.
-  </p>
+<p>
+  If you have more than 20 products to photograph,
+  get in touch for a volume-based quote. I can also
+  help organise studio hire, specialist props and
+  external talent if your shoot requires them.
+</p>
 
 </div>
     <a href="#booking" className="fe-custom-quote">
@@ -688,10 +701,10 @@ You’re welcome to provide your own studio and props, or I can source them for 
       Before you book.
     </h2>
 
-    <p className="fe-section-description">
-      Everything you need to know about commissioning
-      a fashion or editorial photography shoot in Lagos.
-    </p>
+<p className="fe-section-description">
+  A few things worth knowing before booking
+  your next product photography shoot.
+</p>
 
   </div>
 
