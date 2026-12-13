@@ -13,7 +13,7 @@ const services = [
     description:
       'From independent designers to established fashion brands, I photograph collections for lookbooks, campaigns and editorial publications.',
     image:
-      '/images/photography/fashion-editorial/canva-portfolio/editorial1.png',
+      '/images/photography/fashion-editorial/ojo-ayo/ojoayo-cover.png',
     alt: 'Fashion editorial photography by Muiz Thomas',
     href: '/photography/fashion-editorial',
     position: '50% 40%',

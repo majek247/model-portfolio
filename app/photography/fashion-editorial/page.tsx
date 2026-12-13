@@ -1,4 +1,4 @@
-import MuizPortfolioViewer from '@/components/MuizPortfolioViewer';
+
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Photo from '@/components/Photo';
@@ -381,40 +381,241 @@ hasOfferCatalog: {
   className="fe-section-description"
   style={{ maxWidth: '900px', width: '100%' }}
 >
-  From studio portraits to fashion stories on the streets of Lagos, here’s a selection of my editorial work.
+  A selection of my fashion editorials, exploring personal style, Nigerian culture and visual storytelling.
 </p>
 
   </div>
 
-  <MuizPortfolioViewer grid="muiz-fashion-grid" />
-  <div className="muiz-fashion-grid">
-<div className="mf-row mf-r0">
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/editorial1.png" aria-label="Open Fashion editorial photograph 1 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/editorial1.png" alt="Fashion editorial photograph 1 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/editorial2.png" aria-label="Open Fashion editorial photograph 2 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/editorial2.png" alt="Fashion editorial photograph 2 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame mf-danfo" href="/photography/fashion-editorial/danfo"><Image src="/images/photography/fashion-editorial/double-take.webp" style={{ objectPosition: "50% 18%" }} alt="Model reflected in the yellow paint of a Lagos bus" fill sizes="(max-width: 760px) 100vw, 54vw" /><span>View series ↗</span></a>
-</div>
-<div className="mf-row mf-r1">
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/editorial3.png" aria-label="Open Fashion editorial photograph 3 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/editorial3.png" alt="Fashion editorial photograph 3 by Muiz Thomas" fill sizes="(max-width: 760px) 100vw, 50vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/editorial4.png" aria-label="Open Fashion editorial photograph 4 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/editorial4.png" alt="Fashion editorial photograph 4 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/5.png" aria-label="Open Fashion editorial photograph 5 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/5.png" alt="Fashion editorial photograph 5 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/6.png" aria-label="Open Fashion editorial photograph 6 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/6.png" alt="Fashion editorial photograph 6 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/7.png" aria-label="Open Fashion editorial photograph 7 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/7.png" alt="Fashion editorial photograph 7 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-</div>
-<div className="mf-row mf-r2">
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/8.png" aria-label="Open Fashion editorial photograph 8 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/8.png" alt="Fashion editorial photograph 8 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/9.png" aria-label="Open Fashion editorial photograph 9 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/9.png" alt="Fashion editorial photograph 9 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/10.png" aria-label="Open Fashion editorial photograph 10 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/10.png" alt="Fashion editorial photograph 10 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/11.png" aria-label="Open Fashion editorial photograph 11 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/11.png" alt="Fashion editorial photograph 11 by Muiz Thomas" fill sizes="(max-width: 760px) 50vw, 30vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/12.png" aria-label="Open Fashion editorial photograph 12 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/12.png" alt="Fashion editorial photograph 12 by Muiz Thomas" fill sizes="(max-width: 760px) 100vw, 50vw" /></a>
-</div>
-<div className="mf-row mf-r3">
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/13.png" aria-label="Open Fashion editorial photograph 13 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/13.png" alt="Fashion editorial photograph 13 by Muiz Thomas" fill sizes="(max-width: 760px) 100vw, 50vw" /></a>
-<a className="mf-frame" href="/images/photography/fashion-editorial/canva-portfolio/14.png" aria-label="Open Fashion editorial photograph 14 by Muiz Thomas"><Image src="/images/photography/fashion-editorial/canva-portfolio/14.png" alt="Fashion editorial photograph 14 by Muiz Thomas" fill sizes="(max-width: 760px) 100vw, 50vw" /></a>
-</div>
+  
+  
+<div className="muiz-editorial-projects">
+
+  {/* 01 / OJO AYO */}
+
+  <a
+    className="mep-project"
+    href="/photography/fashion-editorial/ojo-ayo"
+    aria-label="View Ọjọ́ Ayọ̀ fashion editorial"
+  >
+    <div className="mep-image mep-ojo">
+
+      <Image
+        src="/images/photography/fashion-editorial/ojo-ayo/ojoayo-fashion-cover.png"
+        alt="Ọjọ́ Ayọ̀, a traditional Yoruba wedding fashion editorial by Muiz Thomas"
+        fill
+        sizes="(max-width: 760px) 100vw, 50vw"
+        style={{ objectPosition: '50% 50%' }}
+      />
+
+      <div className="mep-overlay">
+
+        <span className="mep-category">
+          Fashion &amp; Culture / 2026
+        </span>
+
+        <h3>Ọjọ́ Ayọ̀</h3>
+
+        <p>A Day of Joy</p>
+
+      </div>
+
+    </div>
+
+    <div className="mep-bottom">
+
+      <span>View series</span>
+
+      <span aria-hidden="true">↗</span>
+
+    </div>
+  </a>
+
+
+  {/* 02 / DOUBLE TAKE */}
+
+  <a
+    className="mep-project"
+    href="/photography/fashion-editorial/danfo"
+    aria-label="View Double Take fashion editorial"
+  >
+    <div className="mep-image">
+
+      <Image
+        src="/images/photography/fashion-editorial/double-take.webp"
+        alt="Fashion model in black reflected in the yellow paint of a Lagos bus"
+        fill
+        sizes="(max-width: 760px) 100vw, 50vw"
+        style={{ objectPosition: '50% 18%' }}
+      />
+
+      <div className="mep-overlay">
+
+        <span className="mep-category">
+          Fashion Editorial
+        </span>
+
+        <h3>Double Take</h3>
+
+        <p>Lagos, Nigeria</p>
+
+      </div>
+
+    </div>
+
+    <div className="mep-bottom">
+
+      <span>View series</span>
+
+      <span aria-hidden="true">↗</span>
+
+    </div>
+  </a>
+
 </div>
 
 
-<style>{"\n.muiz-fashion-grid{display:grid;gap:7px;margin-top:32px}\n.muiz-fashion-grid .mf-row{display:grid;gap:7px;grid-template-columns:repeat(4,minmax(0,1fr))}\n.muiz-fashion-grid .mf-r0{grid-template-columns: .8fr .8fr 1fr}\n.muiz-fashion-grid .mf-frame{display:block;position:relative;overflow:hidden;aspect-ratio:4/5;min-width:0;background:#171717}\n.muiz-fashion-grid .mf-danfo{aspect-ratio:1}\n.muiz-fashion-grid .mf-frame img{object-fit:cover;transition:transform .4s ease}\n.muiz-fashion-grid .mf-frame:focus-visible{outline:2px solid white;outline-offset:2px}\n.muiz-fashion-grid .mf-danfo span{position:absolute;inset:auto 0 0;padding:36px 16px 14px;color:white;background:linear-gradient(transparent,#000a);font-size:16px}\n@media(min-width:761px){\n.muiz-fashion-grid .mf-r1>a:first-child{grid-column:1/3;grid-row:1/3}\n.muiz-fashion-grid .mf-r2>a:last-child{grid-column:3/5;grid-row:1/3}\n.muiz-fashion-grid .mf-r3{grid-template-columns:1fr 1fr}\n.muiz-fashion-grid .mf-r1>a:first-child,.muiz-fashion-grid .mf-r2>a:last-child{aspect-ratio:auto}\n}\n@media(hover:hover) and (prefers-reduced-motion:no-preference){.muiz-fashion-grid .mf-frame:hover img{transform:scale(1.025)}}\n@media(max-width:760px){.muiz-fashion-grid,.muiz-fashion-grid .mf-row{gap:4px}.muiz-fashion-grid .mf-row{grid-template-columns:repeat(2,minmax(0,1fr))}.muiz-fashion-grid .mf-danfo,.muiz-fashion-grid .mf-r1>a:first-child,.muiz-fashion-grid .mf-r2>a:last-child{grid-column:1/-1}}\n"}</style>
+<style>{`
+  .muiz-editorial-projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 36px;
+    margin-bottom: 20px;
+  }
+
+  .mep-project {
+    display: block;
+    min-width: 0;
+    color: #f2eee5;
+    text-decoration: none;
+  }
+
+  .mep-image {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #171717;
+    isolation: isolate;
+  }
+
+  .mep-image img {
+    object-fit: cover;
+    transition: transform .6s ease;
+  }
+
+  .mep-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      transparent 45%,
+      rgba(0,0,0,.15) 60%,
+      rgba(0,0,0,.8) 100%
+    );
+    pointer-events: none;
+  }
+
+  .mep-overlay {
+    position: absolute;
+    z-index: 2;
+    left: 30px;
+    right: 30px;
+    bottom: 30px;
+  }
+
+  .mep-category {
+    display: block;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+  }
+
+  .mep-overlay h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(42px, 4.5vw, 76px);
+    font-weight: 400;
+    line-height: .98;
+    letter-spacing: -.035em;
+    color: #f2eee5;
+    margin: 0;
+  }
+
+  .mep-overlay p {
+    margin: 10px 0 0;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(19px, 2vw, 29px);
+    font-style: italic;
+    line-height: 1.2;
+    color: #e1d9cb;
+  }
+
+  .mep-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 19px 0;
+    font-size: 16px;
+    font-family: Inter, Arial, sans-serif;
+    border-bottom: 1px solid rgba(255,255,255,.2);
+  }
+
+  .mep-bottom span:last-child {
+    font-size: 24px;
+    transition: transform .3s ease;
+  }
+
+  .mep-project:focus-visible {
+    outline: 2px solid #f2eee5;
+    outline-offset: 5px;
+  }
+
+  @media (hover: hover) and
+         (prefers-reduced-motion: no-preference) {
+
+    .mep-project:hover .mep-image img {
+      transform: scale(1.035);
+    }
+
+    .mep-project:hover .mep-bottom span:last-child {
+      transform: translate(3px, -3px);
+    }
+
+  }
+
+  @media (max-width: 760px) {
+
+    .muiz-editorial-projects {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 35px;
+      margin-top: 24px;
+    }
+
+    .mep-overlay {
+      left: 22px;
+      right: 22px;
+      bottom: 22px;
+    }
+
+    .mep-overlay h3 {
+      font-size: clamp(40px, 10vw, 62px);
+    }
+
+    .mep-bottom {
+      font-size: 15px;
+      padding: 16px 0;
+    }
+
+  }
+`}</style>
+
+
+
+
 </section>
 
       {/* Photography services */}
