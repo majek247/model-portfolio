@@ -6791,3 +6791,83 @@ html[data-nav-solid="true"] body:has(.mt-photo) .header::after{
   }
 
 }
+
+/* ESTILETTA GLOBAL NAV START */
+
+/* Remove the separate header strip */
+
+html:has(#estiletta-hero) body {
+  padding-top: 0 !important;
+}
+
+body:has(#estiletta-hero) main#main {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+/* Place navigation above the photograph */
+
+body:has(#estiletta-hero) .header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+/* Transparent navigation at the top */
+
+html:not([data-nav-solid="true"])
+body:has(#estiletta-hero) .header {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove additional header overlays */
+
+html:not([data-nav-solid="true"])
+body:has(#estiletta-hero) .header::before,
+
+html:not([data-nav-solid="true"])
+body:has(#estiletta-hero) .header::after {
+  background: transparent !important;
+  opacity: 0 !important;
+}
+
+/* Standard black navigation after scrolling */
+
+html[data-nav-solid="true"]
+body:has(#estiletta-hero) .header {
+  background: #3d1e20 !important;
+  background-image: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* ESTILETTA GLOBAL NAV END */
+
+/* OBJECTS OF DESIRE — PROJECT FOOTER */
+
+body:has(#estiletta-hero) footer {
+  background: #3d1e20 !important;
+  background-image: none !important;
+  color: #f3e9de !important;
+  border-top: 1px solid rgba(243, 233, 222, .2);
+
+  /* extend burgundy across the entire viewport */
+  box-shadow: 0 0 0 100vmax #3d1e20;
+  clip-path: inset(0 -100vmax);
+}
+
+body:has(#estiletta-hero) footer a {
+  color: #f3e9de !important;
+}
+
+body:has(#estiletta-hero) footer a:hover {
+  color: #d9b99b !important;
+}

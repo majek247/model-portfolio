@@ -11,7 +11,7 @@ export default function HeaderScroll() {
   useEffect(() => {
     const root = document.documentElement;
     const hero = document.querySelector(
-  '.dual-home-hero, .hero, #nutzy-campaign-hero'
+  '.dual-home-hero, .hero, #nutzy-campaign-hero, #estiletta-hero'
 );
     const header = document.querySelector('.header');
 

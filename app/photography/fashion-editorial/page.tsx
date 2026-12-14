@@ -388,9 +388,53 @@ hasOfferCatalog: {
 
   
   
+
 <div className="muiz-editorial-projects">
 
-  {/* 01 / OJO AYO */}
+  {/* 01 / OBJECTS OF DESIRE */}
+
+  <a
+    className="mep-project"
+    href="/photography/fashion-editorial/objects-of-desire"
+    aria-label="View Objects of Desire jewellery editorial"
+  >
+    <div className="mep-image mep-objects">
+      <Image
+        src="/images/photography/fashion-editorial/estiletta/portrait.webp"
+        alt="Esttielewa wearing crystal jewellery and a red dress in Objects of Desire"
+        fill
+        sizes="(max-width: 760px) 100vw, 50vw"
+        style={{ objectPosition: '50% 35%' }}
+      />
+    </div>
+
+    <div className="mep-info">
+
+      <div className="mep-title-row">
+        <h3>Objects of Desire</h3>
+
+        <span className="mep-arrow" aria-hidden="true">
+          ↗
+        </span>
+      </div>
+
+      <div className="mep-meta">
+        <span>Jewellery / Studio editorial</span>
+        <span>2026</span>
+      </div>
+
+      <p className="mep-description">
+        A studio jewellery editorial with Esttielewa,
+        styled in red and silver, featuring intimate
+        portraits and close-up details of statement
+        accessories.
+      </p>
+
+    </div>
+  </a>
+
+
+  {/* 02 / OJO AYO */}
 
   <a
     className="mep-project"
@@ -398,7 +442,6 @@ hasOfferCatalog: {
     aria-label="View Ọjọ́ Ayọ̀ fashion editorial"
   >
     <div className="mep-image mep-ojo">
-
       <Image
         src="/images/photography/fashion-editorial/ojo-ayo/ojoayo-fashion-cover.png"
         alt="Ọjọ́ Ayọ̀, a traditional Yoruba wedding fashion editorial by Muiz Thomas"
@@ -406,40 +449,41 @@ hasOfferCatalog: {
         sizes="(max-width: 760px) 100vw, 50vw"
         style={{ objectPosition: '50% 50%' }}
       />
-
-      <div className="mep-overlay">
-
-        <span className="mep-category">
-          Fashion &amp; Culture / 2026
-        </span>
-
-        <h3>Ọjọ́ Ayọ̀</h3>
-
-        <p>A Day of Joy</p>
-
-      </div>
-
     </div>
 
-    <div className="mep-bottom">
+    <div className="mep-info">
 
-      <span>View series</span>
+      <div className="mep-title-row">
+        <h3>Ọjọ́ Ayọ̀</h3>
 
-      <span aria-hidden="true">↗</span>
+        <span className="mep-arrow" aria-hidden="true">
+          ↗
+        </span>
+      </div>
+
+      <div className="mep-meta">
+        <span>Fashion &amp; culture</span>
+        <span>2026</span>
+      </div>
+
+      <p className="mep-description">
+        A fashion editorial documenting traditional Yoruba
+        wedding attire, with coordinated textiles,
+        sculptural gele and coral bead accessories.
+      </p>
 
     </div>
   </a>
 
 
-  {/* 02 / DOUBLE TAKE */}
+  {/* 03 / DOUBLE TAKE */}
 
   <a
     className="mep-project"
     href="/photography/fashion-editorial/danfo"
     aria-label="View Double Take fashion editorial"
   >
-    <div className="mep-image">
-
+    <div className="mep-image mep-double">
       <Image
         src="/images/photography/fashion-editorial/double-take.webp"
         alt="Fashion model in black reflected in the yellow paint of a Lagos bus"
@@ -447,26 +491,28 @@ hasOfferCatalog: {
         sizes="(max-width: 760px) 100vw, 50vw"
         style={{ objectPosition: '50% 18%' }}
       />
-
-      <div className="mep-overlay">
-
-        <span className="mep-category">
-          Fashion Editorial
-        </span>
-
-        <h3>Double Take</h3>
-
-        <p>Lagos, Nigeria</p>
-
-      </div>
-
     </div>
 
-    <div className="mep-bottom">
+    <div className="mep-info">
 
-      <span>View series</span>
+      <div className="mep-title-row">
+        <h3>Double Take</h3>
 
-      <span aria-hidden="true">↗</span>
+        <span className="mep-arrow" aria-hidden="true">
+          ↗
+        </span>
+      </div>
+
+      <div className="mep-meta">
+        <span>Fashion editorial</span>
+        <span>Lagos, Nigeria</span>
+      </div>
+
+      <p className="mep-description">
+        A Lagos street fashion editorial built around
+        reflections, graphic styling and the distinctive
+        yellow of the city&apos;s commercial buses.
+      </p>
 
     </div>
   </a>
@@ -475,12 +521,19 @@ hasOfferCatalog: {
 
 
 <style>{`
+
+  /* =========================================
+     MUIZ — EDITORIAL PROJECT PORTFOLIO
+  ========================================= */
+
   .muiz-editorial-projects {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 36px;
-    margin-bottom: 20px;
+    align-items: start;
+    column-gap: 24px;
+    row-gap: clamp(48px, 6vw, 90px);
+    margin-top: 42px;
+    margin-bottom: 30px;
   }
 
   .mep-project {
@@ -490,8 +543,11 @@ hasOfferCatalog: {
     text-decoration: none;
   }
 
+  /* Large, uninterrupted photographs */
+
   .mep-image {
     position: relative;
+    width: 100%;
     aspect-ratio: 4 / 5;
     overflow: hidden;
     background: #171717;
@@ -500,79 +556,79 @@ hasOfferCatalog: {
 
   .mep-image img {
     object-fit: cover;
-    transition: transform .6s ease;
+    transition: transform .7s cubic-bezier(.2,.65,.3,1);
   }
 
-  .mep-image::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      180deg,
-      transparent 45%,
-      rgba(0,0,0,.15) 60%,
-      rgba(0,0,0,.8) 100%
-    );
-    pointer-events: none;
+  .mep-ojo {
+    aspect-ratio: 3 / 4;
   }
 
-  .mep-overlay {
-    position: absolute;
-    z-index: 2;
-    left: 30px;
-    right: 30px;
-    bottom: 30px;
+  .mep-double {
+    aspect-ratio: 4 / 5;
   }
 
-  .mep-category {
-    display: block;
-    font-family: Inter, Arial, sans-serif;
-    font-size: 10px;
-    font-weight: 400;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-    margin-bottom: 13px;
+  /* Project information */
+
+  .mep-info {
+    padding-top: 22px;
   }
 
-  .mep-overlay h3 {
+  .mep-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .mep-title-row h3 {
     font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(42px, 4.5vw, 76px);
+    font-size: clamp(36px, 3.4vw, 58px);
     font-weight: 400;
-    line-height: .98;
+    line-height: 1.08;
     letter-spacing: -.035em;
     color: #f2eee5;
     margin: 0;
   }
 
-  .mep-overlay p {
-    margin: 10px 0 0;
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(19px, 2vw, 29px);
-    font-style: italic;
-    line-height: 1.2;
-    color: #e1d9cb;
-  }
-
-  .mep-bottom {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    padding: 19px 0;
-    font-size: 16px;
-    font-family: Inter, Arial, sans-serif;
-    border-bottom: 1px solid rgba(255,255,255,.2);
-  }
-
-  .mep-bottom span:last-child {
-    font-size: 24px;
+  .mep-arrow {
+    flex-shrink: 0;
+    font-size: 25px;
+    color: #f2eee5;
     transition: transform .3s ease;
   }
 
-  .mep-project:focus-visible {
-    outline: 2px solid #f2eee5;
-    outline-offset: 5px;
+  .mep-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(242,238,229,.18);
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: #b7afa4;
   }
+
+  .mep-description {
+    font-family: inherit;
+    font-size: clamp(16px, 1.2vw, 19px);
+    font-weight: 400;
+    line-height: 1.75;
+    color: #c1bdb5;
+    max-width: 580px;
+    margin: 18px 0 0;
+    text-wrap: pretty;
+  }
+
+  .mep-project:focus-visible {
+    outline: 1px solid #c9b89d;
+    outline-offset: 7px;
+  }
+
+  /* Subtle hover effects */
 
   @media (hover: hover) and
          (prefers-reduced-motion: no-preference) {
@@ -581,37 +637,50 @@ hasOfferCatalog: {
       transform: scale(1.035);
     }
 
-    .mep-project:hover .mep-bottom span:last-child {
-      transform: translate(3px, -3px);
+    .mep-project:hover .mep-arrow {
+      transform: translate(4px, -4px);
     }
 
   }
+
+  /* Mobile layout */
 
   @media (max-width: 760px) {
 
     .muiz-editorial-projects {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 35px;
-      margin-top: 24px;
+      grid-template-columns: 1fr;
+      gap: 45px;
+      margin-top: 30px;
     }
 
-    .mep-overlay {
-      left: 22px;
-      right: 22px;
-      bottom: 22px;
+    .mep-image,
+    .mep-ojo,
+    .mep-double {
+      aspect-ratio: 4 / 5;
     }
 
-    .mep-overlay h3 {
-      font-size: clamp(40px, 10vw, 62px);
+    .mep-title-row h3 {
+      font-size: clamp(36px, 8vw, 48px);
     }
 
-    .mep-bottom {
-      font-size: 15px;
-      padding: 16px 0;
+    .mep-info {
+      padding-top: 18px;
+    }
+
+    .mep-description {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .mep-meta {
+      font-size: 10px;
+      letter-spacing: .08em;
     }
 
   }
+
 `}</style>
+
 
 
 
